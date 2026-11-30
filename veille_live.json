@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-11-30T16:34:09.740911+00:00",
-  "article_count": 35,
+  "last_updated": "2026-11-30T18:03:39.449226+00:00",
+  "article_count": 33,
   "attention_points": [
     {
       "id": "attention-73e91a460289614c",
       "article_id": "1796056449_0",
       "url": "https://www.freshplaza.es/article/9897411/la-demanda-de-exoticos-aumenta-y-se-adelanta-la-campana-de-naranja-sanguina/",
       "source": "FreshPlaza ES",
-      "title": "Croissance de la demande pour les produits exotiques",
+      "title": "Croissance de la demande de produits exotiques",
       "summary": "Les mangues arrivent sur le marché alors que les oranges débutent",
       "origin_code": "ITA",
       "origin_label": "Italie",
@@ -20,7 +20,7 @@
         "mango",
         "orange"
       ],
-      "age_hours": 0
+      "age_hours": 2
     },
     {
       "id": "attention-9430b9ce0ee7c191",
@@ -37,7 +37,7 @@
       "signal_label": "Volumes",
       "icon": "volume",
       "products": [],
-      "age_hours": 3
+      "age_hours": 5
     },
     {
       "id": "attention-c604555bcd272cc9",
@@ -56,7 +56,7 @@
       "products": [
         "grape"
       ],
-      "age_hours": 4
+      "age_hours": 5
     },
     {
       "id": "attention-a85fff8fd5f00d7b",
@@ -75,14 +75,32 @@
       "products": [
         "avocat"
       ],
-      "age_hours": 4
+      "age_hours": 6
     }
   ],
   "articles": [
     {
+      "id": "1796061819_0",
+      "timestamp": "2026-11-30T18:03:39.449226+00:00",
+      "title": "Lancement de la récolte d&#x27;agrumes en Sicile : une qualité optimale -- 30/11/2026 13:35",
+      "category": "CONCURRENCE ORIGINES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [
+        "orange"
+      ],
+      "origins": [
+        "ITA"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Lancement de la récolte d&#x27;agrumes en Sicile : une qualité optimale -- <span class=\"news-date\">30/11/2026 13:35</span></div><div class=\"news-body\">La récolte d&#x27;agrumes a commencé dans la province de Catane en Sicile avec des fruits de qualité excellente. Malgré des températures supérieures aux moyennes, les volumes de production sont jugés satisfaisants pour cette première phase de la saison. <span class=\"news-reason\">L&#x27;article annonce le début de la campagne des oranges en Sicile, origine concurrente majeure, avec des détails sur la qualité et les volumes.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9897370/the-product-is-there-and-it-s-good-the-market-needs-to-make-the-most-of-it/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">COMPETING ORIGINS</div><div class=\"news-title\">Start of the citrus harvest in Sicily: optimal quality -- <span class=\"news-date\">30/11/2026 13:35</span></div><div class=\"news-body\">The citrus harvest has begun in the province of Catania in Sicily with excellent quality fruit. Despite temperatures above average, production volumes are considered satisfactory for this first phase of the season. <span class=\"news-reason\">The article announces the start of the orange season in Sicily, a major competing origin, with details on quality and volumes.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9897370/the-product-is-there-and-it-s-good-the-market-needs-to-make-the-most-of-it/\" target=\"_blank\">FreshPlaza -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מקורות מתחרים</div><div class=\"news-title\">תחילת קטיף ההדרים בסיציליה: איכות אופטימלית -- <span class=\"news-date\">30/11/2026 13:35</span></div><div class=\"news-body\">קטיף ההדרים החל במחוז קטניה שבסיציליה עם פירות באיכות מעולה. למרות טמפרטורות גבוהות מהממוצע, היקפי הייצור נחשבים למשביעי רצון בשלב ראשון זה של העונה. <span class=\"news-reason\">הכתבה מבשרת על תחילת עונת התפוזים בסיציליה, מקור תחרותי מרכזי, עם פרטים על האיכות והכמויות.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9897370/the-product-is-there-and-it-s-good-the-market-needs-to-make-the-most-of-it/\" target=\"_blank\">FreshPlaza -- קרא את הכתבה</a></div></div>"
+    },
+    {
       "id": "1796056449_0",
       "timestamp": "2026-11-30T16:34:09.740911+00:00",
-      "title": "Croissance de la demande pour les produits exotiques et les agrumes en Europe",
+      "title": "Croissance de la demande de produits exotiques et d&#x27;agrumes en Europe",
       "category": "CONCURRENCE ORIGINES",
       "commercials": [
         "Nadia",
@@ -96,7 +114,7 @@
         "ITA",
         "PER"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Croissance de la demande pour les produits exotiques et les agrumes en Europe -- <span class=\"news-date\">30/11/2026 16:46</span></div><div class=\"news-body\">Le marché de gros de Munich observe une reprise d&#x27;activité avec une forte demande pour les fruits exotiques. Les mangues Kent du Pérou importées par avion sont désormais disponibles dans tous les calibres. En parallèle, la campagne des oranges sanguines Moro en provenance d&#x27;Italie débute avec deux semaines d&#x27;avance par rapport à la saison précédente. <span class=\"news-reason\">Information sur la disponibilité des mangues Kent du Pérou et le démarrage précoce de la campagne des oranges sanguines.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9897411/la-demanda-de-exoticos-aumenta-y-se-adelanta-la-campana-de-naranja-sanguina/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Croissance de la demande de produits exotiques et d&#x27;agrumes en Europe -- <span class=\"news-date\">30/11/2026 16:46</span></div><div class=\"news-body\">Le marché de gros de Munich observe une reprise d&#x27;activité avec une forte demande pour les fruits exotiques. Les mangues Kent du Pérou importées par avion sont désormais disponibles dans tous les calibres. En parallèle, la campagne des oranges sanguines Moro en provenance d&#x27;Italie débute avec deux semaines d&#x27;avance par rapport à la saison précédente. <span class=\"news-reason\">Information sur la disponibilité des mangues Kent du Pérou et le démarrage précoce de la campagne des oranges sanguines.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9897411/la-demanda-de-exoticos-aumenta-y-se-adelanta-la-campana-de-naranja-sanguina/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">COMPETITION ORIGINS</div><div class=\"news-title\">Increasing demand for exotic products and citrus fruits in Europe -- <span class=\"news-date\">30/11/2026 16:46</span></div><div class=\"news-body\">The Munich wholesale market is seeing a recovery in activity with strong demand for exotic fruits. Kent mangoes from Peru imported by air are now available in all sizes. At the same time, the Moro blood orange campaign from Italy is starting two weeks earlier than the previous season. <span class=\"news-reason\">Information on the availability of Kent mangoes from Peru and the early start of the blood orange campaign.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9897411/la-demanda-de-exoticos-aumenta-y-se-adelanta-la-campana-de-naranja-sanguina/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות מקורות</div><div class=\"news-title\">עלייה בביקוש למוצרים אקזוטיים ופירות הדר באירופה -- <span class=\"news-date\">30/11/2026 16:46</span></div><div class=\"news-body\">שוק הסיטונאות של מינכן מזהה התאוששות בפעילות עם ביקוש גבוה לפירות אקזוטיים. מנגו קנט מפרו המיובא בהובלה אווירית זמין כעת בכל הגדלים. במקביל, עונת תפוזי הדם מסוג מורו מאיטליה נפתחת שבועיים מוקדם יותר בהשוואה לעונה הקודמת. <span class=\"news-reason\">מידע על זמינות מנגו קנט מפרו ותחילתה המוקדמת של עונת תפוזי הדם.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9897411/la-demanda-de-exoticos-aumenta-y-se-adelanta-la-campana-de-naranja-sanguina/\" target=\"_blank\">FreshPlaza ES -- קרא את הכתבה</a></div></div>"
     },
@@ -616,7 +634,7 @@
     {
       "id": "1795883701_0",
       "timestamp": "2026-11-28T16:35:01.653168+00:00",
-      "title": "Baisse des ventes de clémentines en Europe sous l&#x27;effet de l&#x27;érosion du pouvoir d&#x27;achat",
+      "title": "Recul des ventes de clémentines en Europe sous l&#x27;effet de l&#x27;érosion du pouvoir d&#x27;achat",
       "category": "CONCURRENCE ORIGINES",
       "commercials": [
         "Nadia"
@@ -625,7 +643,7 @@
         "mandarine"
       ],
       "origins": [],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Baisse des ventes de clémentines en Europe sous l&#x27;effet de l&#x27;érosion du pouvoir d&#x27;achat -- <span class=\"news-date\">25/11/2026 06:05</span></div><div class=\"news-body\">La transition saisonnière est en cours sur le marché européen. Si les clémentines espagnoles Oronules sont disponibles, la demande persiste pour les variétés d&#x27;importation Nadorcott et Orri. Cependant, une baisse générale du pouvoir d&#x27;achat freine actuellement le volume des transactions commerciales. <span class=\"news-reason\">Analyse du marché européen des clémentines mentionnant spécifiquement les variétés Nadorcott et Orri.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9894289/il-calo-del-potere-d-acquisto-sta-incidendo-sulle-vendite/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Recul des ventes de clémentines en Europe sous l&#x27;effet de l&#x27;érosion du pouvoir d&#x27;achat -- <span class=\"news-date\">25/11/2026 06:05</span></div><div class=\"news-body\">La transition saisonnière est en cours sur le marché européen. Si les clémentines espagnoles Oronules sont disponibles, la demande persiste pour les variétés d&#x27;importation Nadorcott et Orri. Cependant, une baisse générale du pouvoir d&#x27;achat freine actuellement le volume des transactions commerciales. <span class=\"news-reason\">Analyse du marché européen des clémentines mentionnant spécifiquement les variétés Nadorcott et Orri.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9894289/il-calo-del-potere-d-acquisto-sta-incidendo-sulle-vendite/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">Decline in clementine sales linked to purchasing power in Europe -- <span class=\"news-date\">25/11/2026 06:05</span></div><div class=\"news-body\">The seasonal transition is underway in the European market. While Spanish Oronules clementines are available, demand persists for imported Nadorcott and Orri varieties. However, a general decline in purchasing power is currently slowing down the volume of commercial transactions. <span class=\"news-reason\">Analysis of the European clementine market specifically mentioning Nadorcott and Orri varieties.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9894289/il-calo-del-potere-d-acquisto-sta-incidendo-sulle-vendite/\" target=\"_blank\">FreshPlaza IT -- Read article</a></div></div>",
       "content_he": "<div class=\"news-item\" dir=\"rtl\"><div class=\"news-cat\">תחרות מקורות</div><div class=\"news-title\">ירידה במכירות קלמנטינות בשל כוח הקנייה באירופה -- <span class=\"news-date\">25/11/2026 06:05</span></div><div class=\"news-body\">המעבר העונתי בעיצומו בשוק האירופי. בעוד שקלמנטינות ספרדיות מזן אורונולס זמינות, הביקוש נמשך לזני הייבוא נאדורקוט ואור. עם זאת, ירידה כללית בכוח הקנייה בולמת כעת את היקף העסקאות המסחריות. <span class=\"news-reason\">ניתוח של שוק הקלמנטינות האירופי המזכיר ספציפית את הזנים נאדורקוט ואור.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9894289/il-calo-del-potere-d-acquisto-sta-incidendo-sulle-vendite/\" target=\"_blank\">FreshPlaza IT -- לקריאת הכתבה</a></div></div>"
     },
@@ -647,54 +665,6 @@
       "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Le Mexique accroît ses superficies de culture d&#x27;avocats certifiées pour l&#x27;exportation -- <span class=\"news-date\">27/11/2026 13:18</span></div><div class=\"news-body\">L&#x27;association Aseajal Packers prévoit une croissance continue de la production d&#x27;avocats dans l&#x27;État de Jalisco, au Mexique. La région compte environ 43 000 hectares consacrés à l&#x27;avocat, dont 23 000 sont déjà certifiés pour l&#x27;exportation. Bien que les États-Unis restent le marché prioritaire, les exportateurs ciblent le Japon et le Canada pour écouler les volumes croissants. <span class=\"news-reason\">Expansion de la production et des surfaces certifiées dans une origine concurrente majeure pour l&#x27;avocat.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9896907/jalisco-looks-to-expand-its-certified-avocado-acreage-for-the-u-s-and-open-new-markets/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Mexico increases its certified avocado cultivation areas for export -- <span class=\"news-date\">27/11/2026 13:18</span></div><div class=\"news-body\">The Aseajal Packers association anticipates continued growth in avocado production in the state of Jalisco, Mexico. The region has approximately 43,000 hectares dedicated to avocados, of which 23,000 are already certified for export. While the United States remains the priority market, exporters are targeting Japan and Canada to sell the increasing volumes. <span class=\"news-reason\">Expansion of production and certified areas in a major competing origin for avocados.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9896907/jalisco-looks-to-expand-its-certified-avocado-acreage-for-the-u-s-and-open-new-markets/\" target=\"_blank\">FreshPlaza -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים &amp; כמויות</div><div class=\"news-title\">מקסיקו מגדילה את שטחי גידול האבוקדו המאושרים לייצוא -- <span class=\"news-date\">27/11/2026 13:18</span></div><div class=\"news-body\">איגוד האורזים Aseajal צופה צמיחה מתמשכת בייצור האבוקדו במדינת חליסקו שבמקסיקו. באזור כ-43,000 הקטרים המוקדשים לאבוקדו, מתוכם 23,000 כבר מאושרים לייצוא. למרות שארצות הברית נותרה שוק היעד העיקרי, היצואנים מכוונים ליפן ולקנדה כדי לשווק את הכמויות הגדלות. <span class=\"news-reason\">התרחבות הייצור והשטחים המאושרים במקור מתחרה מרכזי לאבוקדו.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9896907/jalisco-looks-to-expand-its-certified-avocado-acreage-for-the-u-s-and-open-new-markets/\" target=\"_blank\">FreshPlaza -- קרא את הכתבה</a></div></div>"
-    },
-    {
-      "id": "1795797361_2",
-      "timestamp": "2026-11-27T16:36:01.060436+00:00",
-      "title": "L&#x27;importance de la sélection des agrumes au Maroc face aux volumes limités -- 27/11/2026 13:18",
-      "category": "ALERTES SUPPLY",
-      "commercials": [
-        "Nadia"
-      ],
-      "products": [],
-      "origins": [
-        "MAR"
-      ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">L&#x27;importance de la sélection des agrumes au Maroc face aux volumes limités -- <span class=\"news-date\">27/11/2026 13:18</span></div><div class=\"news-body\">La campagne marocaine d&#x27;agrumes est marquée par des volumes restreints cette saison. Selon l&#x27;exportateur Beni Mellal Citrus, cette limitation de l&#x27;offre impose une sélection extrêmement rigoureuse en station de conditionnement pour garantir la qualité. L&#x27;entreprise continue d&#x27;exporter ses produits certifiés BRCGS depuis la région de Béni Mellal malgré ces contraintes de disponibilité. <span class=\"news-reason\">Article sur la campagne d&#x27;agrumes au Maroc (origine concurrente) traitant de la baisse des volumes et de la gestion de la qualité.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9896799/when-volumes-are-limited-selection-at-the-packhouse-matters-more/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
-      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">The importance of citrus selection in Morocco in the face of limited volumes -- <span class=\"news-date\">27/11/2026 13:18</span></div><div class=\"news-body\">The Moroccan citrus campaign is marked by restricted volumes this season. According to exporter Beni Mellal Citrus, this supply limitation imposes an extremely rigorous selection in the packing station to guarantee quality. The company continues to export its BRCGS-certified products from the Beni Mellal region despite these availability constraints. <span class=\"news-reason\">Article on the citrus campaign in Morocco (competing origin) dealing with the decrease in volumes and quality management.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9896799/when-volumes-are-limited-selection-at-the-packhouse-matters-more/\" target=\"_blank\">FreshPlaza -- Read the article</a></div></div>",
-      "content_he": "<div class=\"news-item\" dir=\"rtl\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">חשיבות בחירת פירות ההדר במרוקו לנוכח הכמויות המוגבלות -- <span class=\"news-date\">27/11/2026 13:18</span></div><div class=\"news-body\">עונת פירות ההדר במרוקו מתאפיינת בכמויות מוגבלות העונה. לדברי היצואן Beni Mellal Citrus, הגבלה זו בהיצע מחייבת מיון קפדני ביותר בבית האריזה כדי להבטיח את האיכות. החברה ממשיכה לייצא את מוצריה בעלי הסמכת BRCGS מאזור בני מלאל למרות מגבלות הזמינות הללו. <span class=\"news-reason\">מאמר על עונת פירות ההדר במרוקו (מקור מתחרה) העוסק בירידה בכמויות ובניהול האיכות.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9896799/when-volumes-are-limited-selection-at-the-packhouse-matters-more/\" target=\"_blank\">FreshPlaza -- לקריאת הכתבה</a></div></div>"
-    },
-    {
-      "id": "1795797361_1",
-      "timestamp": "2026-11-27T16:36:01.060436+00:00",
-      "title": "L&#x27;Organisation mondiale des agrumes prévoit une saison 2026/27 en croissance -- 27/11/2026 00:17",
-      "category": "PRIX &amp VOLUMES",
-      "commercials": [
-        "Nadia"
-      ],
-      "products": [],
-      "origins": [],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">L&#x27;Organisation mondiale des agrumes prévoit une saison 2026/27 en croissance -- <span class=\"news-date\">27/11/2026 00:17</span></div><div class=\"news-body\">L&#x27;Organisation mondiale des agrumes (WCO) a publié ses prévisions annuelles pour la production d&#x27;agrumes dans l&#x27;hémisphère nord pour la saison 2026/27. Les données préliminaires, basées sur les informations des associations nationales de producteurs, indiquent une saison globalement plus forte malgré des défis persistants. Ce rapport offre une vision globale des volumes attendus pour les différentes variétés d&#x27;agrumes sur les marchés mondiaux. <span class=\"news-reason\">Prévisions globales de production pour la saison en cours impactant les origines Mehadrin de l&#x27;hémisphère nord.</span></div><div class=\"news-source\"><a href=\"https://www.producereport.com/article/press-release-wcos-northern-hemisphere-citrus-production-forecast-points-stronger-season\" target=\"_blank\">Produce Report -- Lire l article</a></div></div>",
-      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICE &amp; VOLUMES</div><div class=\"news-title\">The World Citrus Organization forecasts a growing 2026/27 season -- <span class=\"news-date\">27/11/2026 00:17</span></div><div class=\"news-body\">The World Citrus Organization (WCO) has published its annual production forecasts for citrus in the northern hemisphere for the 2026/27 season. Preliminary data, based on information from national producer associations, indicate an overall stronger season despite persistent challenges. This report offers a global vision of the volumes expected for different citrus varieties on world markets. <span class=\"news-reason\">Global production forecasts for the current season impacting Mehadrin origins in the northern hemisphere.</span></div><div class=\"news-source\"><a href=\"https://www.producereport.com/article/press-release-wcos-northern-hemisphere-citrus-production-forecast-points-stronger-season\" target=\"_blank\">Produce Report -- Read the article</a></div></div>",
-      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">ארגון ההדרים העולמי צופה צמיחה בעונת 2026/27 -- <span class=\"news-date\">27/11/2026 00:17</span></div><div class=\"news-body\">ארגון ההדרים העולמי (WCO) פרסם את התחזית השנתית שלו לייצור הדרים בחצי הכדור הצפוני לעונת 2026/27. הנתונים הראשוניים, המבוססים על מידע מהתאחדויות מגדלים לאומיות, מצביעים על עונה חזקה יותר באופן כללי למרות אתגרים מתמשכים. דוח זה מציע סקירה גלובלית של הכמויות הצפויות עבור זני ההדרים השונים בשווקים העולמיים. <span class=\"news-reason\">תחזיות ייצור גלובליות לעונה הנוכחית המשפיעות על מקורות מהדרין בחצי הכדור הצפוני.</span></div><div class=\"news-source\"><a href=\"https://www.producereport.com/article/press-release-wcos-northern-hemisphere-citrus-production-forecast-points-stronger-season\" target=\"_blank\">Produce Report -- לקריאת הכתבה</a></div></div>"
-    },
-    {
-      "id": "1795797361_0",
-      "timestamp": "2026-11-27T16:36:01.060436+00:00",
-      "title": "La production péruvienne d&#x27;avocats Hass pourrait chuter de 45 % en 2027",
-      "category": "PRIX &amp VOLUMES",
-      "commercials": [
-        "Ophélie"
-      ],
-      "products": [
-        "avocat"
-      ],
-      "origins": [
-        "PER"
-      ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">La production péruvienne d&#x27;avocats Hass pourrait chuter de 45 % en 2027 -- <span class=\"news-date\">27/11/2026 10:36</span></div><div class=\"news-body\">Selon les premières estimations de ProHass, la production péruvienne d&#x27;avocats pourrait enregistrer une baisse allant jusqu&#x27;à 45 % en 2027 par rapport à l&#x27;année 2026. Cette prévision alarmante est attribuée aux effets climatiques du phénomène El Niño. Alors que la campagne d&#x27;exportation 2026 touche à sa fin, les producteurs et exportateurs s&#x27;inquiètent déjà de la disponibilité des volumes pour la saison prochaine. <span class=\"news-reason\">Annonce d&#x27;une baisse massive de production de 45 % pour une origine concurrente majeure sur un produit stratégique.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9896902/el-nino-bedroht-perus-hass-avocadosaison-2027/\" target=\"_blank\">FreshPlaza DE -- Lire l article</a></div></div>",
-      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICE &amp; VOLUMES</div><div class=\"news-title\">Peruvian Hass avocado production could record a 45% decline in 2027 -- <span class=\"news-date\">27/11/2026 10:36</span></div><div class=\"news-body\">According to initial estimates from ProHass, Peruvian avocado production could record a decrease of up to 45% in 2027 compared to the year 2026. This alarming forecast is attributed to the climatic effects of the El Niño phenomenon. As the 2026 export campaign comes to an end, producers and exporters are already concerned about the availability of volumes for next season. <span class=\"news-reason\">Announcement of a massive 45% production decrease for a major competing origin on a strategic product.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9896902/el-nino-bedroht-perus-hass-avocadosaison-2027/\" target=\"_blank\">FreshPlaza DE -- Read the article</a></div></div>",
-      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">ייצור האבוקדו מזן האס בפרו עלול לרשום ירידה של 45% בשנת 2027 -- <span class=\"news-date\">27/11/2026 10:36</span></div><div class=\"news-body\">לפי הערכות ראשוניות של ProHass, ייצור האבוקדו בפרו עלול לרשום ירידה של עד 45% בשנת 2027 בהשוואה לשנת 2026. תחזית מדאיגה זו מיוחסת להשפעות האקלימיות של תופעת אל ניניו. בעוד עונת הייצוא לשנת 2026 מתקרבת לסיומה, יצרנים ויצואנים כבר מודאגים מזמינות הכמויות לעונה הבאה. <span class=\"news-reason\">הכרזה על ירידה מאסיבית בייצור של 45% עבור מקור מתחרה מרכזי במוצר אסטרטגי.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9896902/el-nino-bedroht-perus-hass-avocadosaison-2027/\" target=\"_blank\">FreshPlaza DE -- קרא את הכתבה</a></div></div>"
     }
   ]
 }
