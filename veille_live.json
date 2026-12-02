@@ -1,23 +1,25 @@
 {
-  "last_updated": "2026-12-02T07:33:36.087352+00:00",
-  "article_count": 47,
+  "last_updated": "2026-12-02T13:35:53.166061+00:00",
+  "article_count": 49,
   "attention_points": [
     {
-      "id": "attention-3e15bce479b65ec0",
-      "article_id": "1796196816_0",
-      "url": "https://www.freshplaza.it/article/9896480/stagione-agrumicola-argentina-tra-eccesso-di-offerta-e-aumento-dei-costi/",
-      "source": "FreshPlaza IT",
-      "title": "Campagne des agrumes en Argentine sous pression",
-      "summary": "Le marché agrumicole argentin subit une saturation due aux volumes massifs provenant d'autres exportateurs.",
-      "origin_code": "ZAF",
-      "origin_label": "Afrique du Sud",
-      "published_at": "2026-12-02T06:00:00+01:00",
+      "id": "attention-90c16fc538a62f28",
+      "article_id": "1796218553_1",
+      "url": "https://www.freshplaza.com/article/9898705/greek-pomegranate-harvest-rebounds-but-prices-climb/",
+      "source": "FreshPlaza",
+      "title": "Progression de la récolte de grenades en Grèce",
+      "summary": "La production de grenades progresse malgré une hausse des prix de vente",
+      "origin_code": "GRC",
+      "origin_label": "Grèce",
+      "published_at": "2026-12-02T13:32:00+01:00",
       "published_at_source": "rss",
       "signal_type": "availability",
       "signal_label": "Disponibilité",
       "icon": "availability",
-      "products": [],
-      "age_hours": 2
+      "products": [
+        "pomegranate"
+      ],
+      "age_hours": 1
     },
     {
       "id": "attention-de93368fe4b94852",
@@ -36,7 +38,7 @@
       "products": [
         "mandarine"
       ],
-      "age_hours": 2
+      "age_hours": 8
     },
     {
       "id": "attention-8a39f5f8ce8d8958",
@@ -55,7 +57,7 @@
       "products": [
         "avocat"
       ],
-      "age_hours": 17
+      "age_hours": 23
     },
     {
       "id": "attention-850020a030649c4c",
@@ -75,14 +77,51 @@
         "mango",
         "orange"
       ],
-      "age_hours": 18
+      "age_hours": 24
     }
   ],
   "articles": [
     {
+      "id": "1796218553_1",
+      "timestamp": "2026-12-02T13:35:53.166061+00:00",
+      "title": "Progression de la récolte de grenades en Grèce malgré des prix élevés -- 02/12/2026 13:32",
+      "category": "CONCURRENCE ORIGINES",
+      "commercials": [
+        "Jessica"
+      ],
+      "products": [
+        "pomegranate"
+      ],
+      "origins": [
+        "GRC"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Progression de la récolte de grenades en Grèce malgré des prix élevés -- <span class=\"news-date\">02/12/2026 13:32</span></div><div class=\"news-body\">La récolte de grenades en Grèce s&#x27;est achevée avec des volumes nettement supérieurs à ceux de la saison dernière. Malgré un retard dans la formation des fruits dû aux conditions météorologiques, le directeur de l&#x27;ASOP Agios Athanasios dans la région de Drama rapporte une saison bien meilleure. Toutefois, les prix de vente sur le marché sont en augmentation. <span class=\"news-reason\">L&#x27;article concerne la fin de campagne des grenades en Grèce, une origine concurrente, avec des informations sur les volumes et les prix.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9898705/greek-pomegranate-harvest-rebounds-but-prices-climb/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">COMPETITION ORIGINS</div><div class=\"news-title\">Growth in the pomegranate harvest in Greece despite high prices -- <span class=\"news-date\">02/12/2026 13:32</span></div><div class=\"news-body\">The pomegranate harvest in Greece has ended with volumes significantly higher than last season. Despite a delay in fruit formation due to weather conditions, the director of ASOP Agios Athanasios in the Drama region reports a much better season. However, market sales prices are increasing. <span class=\"news-reason\">The article concerns the end of the pomegranate season in Greece, a competing origin, with information on volumes and prices.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9898705/greek-pomegranate-harvest-rebounds-but-prices-climb/\" target=\"_blank\">FreshPlaza -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות מקורות</div><div class=\"news-title\">התקדמות בקטיף הרימונים ביוון למרות מחירים גבוהים -- <span class=\"news-date\">02/12/2026 13:32</span></div><div class=\"news-body\">קטיף הרימונים ביוון הסתיים עם כמויות גבוהות משמעותית מאלה של העונה שעברה. למרות עיכוב בהיווצרות הפירות עקב תנאי מזג האוויר, מנהל ASOP Agios Athanasios באזור דרמה מדווח על עונה טובה בהרבה. עם זאת, מחירי המכירה בשוק נמצאים בעלייה. <span class=\"news-reason\">המאמר עוסק בסיום עונת הרימונים ביוון, מקור מתחרה, עם מידע על כמויות ומחירים.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9898705/greek-pomegranate-harvest-rebounds-but-prices-climb/\" target=\"_blank\">FreshPlaza -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1796218553_0",
+      "timestamp": "2026-12-02T13:35:53.166061+00:00",
+      "title": "Analyse de la production d&#x27;avocats en Andalousie : volumes et revenus -- 02/12/2026 07:45",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [
+        "Jessica",
+        "Ophélie"
+      ],
+      "products": [
+        "avocat"
+      ],
+      "origins": [
+        "ESP"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Analyse de la production d&#x27;avocats en Andalousie : volumes et revenus -- <span class=\"news-date\">02/12/2026 07:45</span></div><div class=\"news-body\">L&#x27;Andalousie assure 64 % de la production espagnole d&#x27;avocats, suivie par Valence (22 %) et les Canaries (14 %). Malaga domine la région avec 64 % de la récolte, devant Grenade (27 %) et Cadix (15 %). La production andalouse a atteint 91 millions de kilos pour une valeur de 202 millions d&#x27;euros cette saison. <span class=\"news-reason\">Article factuel avec chiffres de production et valeur pour l&#x27;avocat en Espagne, origine clé.</span></div><div class=\"news-source\"><a href=\"https://hortoinfo.es/analisis-de-la-produccion-de-aguacate-en-andalucia-con-91-millones-de-kilos-y-202-millones-de-euros-en-la-campana/\" target=\"_blank\">Hortoinfo -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Analysis of avocado production in Andalusia: volumes and income -- <span class=\"news-date\">02/12/2026 07:45</span></div><div class=\"news-body\">Andalusia accounts for 64% of Spanish avocado production, followed by Valencia (22%) and the Canary Islands (14%). Malaga dominates the region with 64% of the harvest, ahead of Granada (27%) and Cadiz (15%). Andalusian production reached 91 million kilos for a value of 202 million euros this season. <span class=\"news-reason\">Factual article with production and value figures for avocados in Spain, a key origin.</span></div><div class=\"news-source\"><a href=\"https://hortoinfo.es/analisis-de-la-produccion-de-aguacate-en-andalucia-con-91-millones-de-kilos-y-202-millones-de-euros-en-la-campana/\" target=\"_blank\">Hortoinfo -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים &amp; כמויות</div><div class=\"news-title\">ניתוח ייצור האבוקדו באנדלוסיה: כמויות והכנסות -- <span class=\"news-date\">02/12/2026 07:45</span></div><div class=\"news-body\">אנדלוסיה אחראית ל-64% מייצור האבוקדו הספרדי, אחריה ולנסיה (22%) והאיים הקנריים (14%). מאלגה מובילה את האזור עם 64% מהיבול, לפני גרנדה (27%) וקדיס (15%). הייצור באנדלוסיה הגיע ל-91 מיליון קילו בשווי של 202 מיליון אירו העונה. <span class=\"news-reason\">מאמר עובדתי עם נתוני ייצור וערך עבור האבוקדו בספרד, מקור מרכזי.</span></div><div class=\"news-source\"><a href=\"https://hortoinfo.es/analisis-de-la-produccion-de-aguacate-en-andalucia-con-91-millones-de-kilos-y-202-millones-de-euros-en-la-campana/\" target=\"_blank\">Hortoinfo -- קרא את הכתבה</a></div></div>"
+    },
+    {
       "id": "1796196816_0",
       "timestamp": "2026-12-02T07:33:36.087352+00:00",
-      "title": "La campagne des agrumes en Argentine sous pression face à l&#x27;offre sud-africaine",
+      "title": "La campagne argentine des agrumes sous pression face à l&#x27;offre sud-africaine",
       "category": "CONCURRENCE ORIGINES",
       "commercials": [
         "Nadia"
@@ -92,7 +131,7 @@
         "ZAF",
         "ARG"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">La campagne des agrumes en Argentine sous pression face à l&#x27;offre sud-africaine -- <span class=\"news-date\">02/12/2026 06:00</span></div><div class=\"news-body\">Le marché agrumicole argentin subit une saturation due aux volumes massifs provenant d&#x27;autres exportateurs, notamment l&#x27;Afrique du Sud. Cette situation entraîne une baisse des prix sur les marchés internationaux et une pression accrue sur les coûts de production des exportateurs. <span class=\"news-reason\">Information sur la concurrence entre l&#x27;Afrique du Sud (origine Mehadrin) et l&#x27;Argentine sur le marché des agrumes.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9896480/stagione-agrumicola-argentina-tra-eccesso-di-offerta-e-aumento-dei-costi/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">La campagne argentine des agrumes sous pression face à l&#x27;offre sud-africaine -- <span class=\"news-date\">02/12/2026 06:00</span></div><div class=\"news-body\">Le marché agrumicole argentin subit une saturation due aux volumes massifs provenant d&#x27;autres exportateurs, notamment l&#x27;Afrique du Sud. Cette situation entraîne une baisse des prix sur les marchés internationaux et une pression accrue sur les coûts de production des exportateurs. <span class=\"news-reason\">Information sur la concurrence entre l&#x27;Afrique du Sud (origine Mehadrin) et l&#x27;Argentine sur le marché des agrumes.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9896480/stagione-agrumicola-argentina-tra-eccesso-di-offerta-e-aumento-dei-costi/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">Argentine citrus season under pressure from South African supply -- <span class=\"news-date\">02/12/2026 06:00</span></div><div class=\"news-body\">The Argentine citrus market is experiencing saturation due to massive volumes from other exporters, particularly South Africa. This situation is leading to a decline in prices on international markets and increased pressure on production costs for exporters. <span class=\"news-reason\">Information on the competition between South Africa (Mehadrin origin) and Argentina in the citrus market.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9896480/stagione-agrumicola-argentina-tra-eccesso-di-offerta-e-aumento-dei-costi/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות מקורות</div><div class=\"news-title\">עונת ההדרים בארגנטינה תחת לחץ בשל ההיצע מדרום אפריקה -- <span class=\"news-date\">02/12/2026 06:00</span></div><div class=\"news-body\">שוק ההדרים בארגנטינה סובל מרוויה עקב כמויות עצומות המגיעות מיצואנים אחרים, במיוחד מדרום אפריקה. מצב זה מוביל לירידת מחירים בשווקים הבינלאומיים וללחץ גובר על עלויות הייצור של היצואנים. <span class=\"news-reason\">מידע על התחרות בין דרום אפריקה (מקור מהדרין) לבין ארגנטינה בשוק ההדרים.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9896480/stagione-agrumicola-argentina-tra-eccesso-di-offerta-e-aumento-dei-costi/\" target=\"_blank\">FreshPlaza IT -- קראו את הכתבה</a></div></div>"
     },
@@ -255,7 +294,7 @@
     {
       "id": "1796137531_3",
       "timestamp": "2026-12-01T15:05:31.862887+00:00",
-      "title": "L&#x27;Uruguay clôture sa campagne d&#x27;agrumes avec des exportations record de mandarines",
+      "title": "L&#x27;Uruguay clôt sa campagne d&#x27;agrumes avec des exportations record de mandarines",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Nadia"
@@ -266,7 +305,7 @@
       "origins": [
         "USA"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">L&#x27;Uruguay clôture sa campagne d&#x27;agrumes avec des exportations record de mandarines -- <span class=\"news-date\">01/12/2026 15:31</span></div><div class=\"news-body\">La saison des agrumes 2026 en Uruguay se termine sur un bilan positif en termes de volumes, portés principalement par les mandarines. Malgré des défis logistiques persistants et une forte dépendance commerciale vis-à-vis du marché des États-Unis, le secteur affiche des résultats records. <span class=\"news-reason\">Information sur les volumes records de mandarines d&#x27;une origine concurrente pour la campagne 2026.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9898160/uruguay-cierra-la-campana-citricola-con-exportaciones-record-de-mandarina/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">L&#x27;Uruguay clôt sa campagne d&#x27;agrumes avec des exportations record de mandarines -- <span class=\"news-date\">01/12/2026 15:31</span></div><div class=\"news-body\">La saison des agrumes 2026 en Uruguay se termine sur un bilan positif en termes de volumes, portés principalement par les mandarines. Malgré des défis logistiques persistants et une forte dépendance commerciale vis-à-vis du marché des États-Unis, le secteur affiche des résultats records. <span class=\"news-reason\">Information sur les volumes records de mandarines d&#x27;une origine concurrente pour la campagne 2026.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9898160/uruguay-cierra-la-campana-citricola-con-exportaciones-record-de-mandarina/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Uruguay closes its citrus campaign with record mandarin exports -- <span class=\"news-date\">01/12/2026 15:31</span></div><div class=\"news-body\">The 2026 citrus season in Uruguay concludes with a positive balance in terms of volumes, driven mainly by mandarins. Despite persistent logistical challenges and a heavy commercial dependence on the United States market, the sector shows record results. <span class=\"news-reason\">Information on record mandarin volumes from a competing origin for the 2026 campaign.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9898160/uruguay-cierra-la-campana-citricola-con-exportaciones-record-de-mandarina/\" target=\"_blank\">FreshPlaza ES -- Read article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">אורוגוואי מסכמת את עונת פירות ההדר עם ייצוא שיא של מנדרינות -- <span class=\"news-date\">01/12/2026 15:31</span></div><div class=\"news-body\">עונת פירות ההדר 2026 באורוגוואי מסתיימת במאזן חיובי מבחינת כמויות, המונע בעיקר על ידי המנדרינות. למרות אתגרים לוגיסטיים מתמשכים ותלות מסחרית חזקה בשוק האמריקאי, המגזר מציג תוצאות שיא. <span class=\"news-reason\">מידע על כמויות שיא של מנדרינות ממקור מתחרה עבור עונת 2026.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9898160/uruguay-cierra-la-campana-citricola-con-exportaciones-record-de-mandarina/\" target=\"_blank\">FreshPlaza ES -- לקריאת הכתבה</a></div></div>"
     },
@@ -487,7 +526,7 @@
     {
       "id": "1796105055_3",
       "timestamp": "2026-12-01T06:04:15.129304+00:00",
-      "title": "Lancement anticipé de la campagne d&#x27;oranges en Égypte",
+      "title": "Lancement anticipé de la campagne des oranges en Égypte",
       "category": "ALERTES SUPPLY",
       "commercials": [
         "Nadia"
@@ -498,7 +537,7 @@
       "origins": [
         "EGY"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Lancement anticipé de la campagne d&#x27;oranges en Égypte -- <span class=\"news-date\">01/12/2026 06:05</span></div><div class=\"news-body\">La saison d&#x27;exportation des oranges égyptiennes 2026/27 a débuté le 25 novembre, soit vingt jours plus tôt que la campagne précédente qui avait commencé le 15 décembre. Cette décision des autorités de régulation vise à structurer le flux commercial dès le début de la campagne pour optimiser le positionnement de l&#x27;origine Égypte sur les marchés internationaux. <span class=\"news-reason\">Article stratégique sur le début de campagne d&#x27;un concurrent direct (Égypte) sur les agrumes avec des dates précises.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9896010/un-inizio-precoce-per-la-stagione-delle-arance-egiziana/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Lancement anticipé de la campagne des oranges en Égypte -- <span class=\"news-date\">01/12/2026 06:05</span></div><div class=\"news-body\">La saison d&#x27;exportation des oranges égyptiennes 2026/27 a débuté le 25 novembre, soit vingt jours plus tôt que la campagne précédente qui avait commencé le 15 décembre. Cette décision des autorités de régulation vise à structurer le flux commercial dès le début de la campagne pour optimiser le positionnement de l&#x27;origine Égypte sur les marchés internationaux. <span class=\"news-reason\">Article stratégique sur le début de campagne d&#x27;un concurrent direct (Égypte) sur les agrumes avec des dates précises.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9896010/un-inizio-precoce-per-la-stagione-delle-arance-egiziana/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Early start to the orange season in Egypt -- <span class=\"news-date\">01/12/2026 06:05</span></div><div class=\"news-body\">The 2026/27 Egyptian orange export season began on November 25, twenty days earlier than the previous campaign which started on December 15. This decision by regulatory authorities aims to structure the trade flow from the beginning of the campaign to optimize Egypt's positioning in international markets. <span class=\"news-reason\">Strategic article on the start of the campaign of a direct competitor (Egypt) in citrus with precise dates.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9896010/un-inizio-precoce-per-la-stagione-delle-arance-egiziana/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">תחילתה המוקדמת של עונת התפוזים במצרים -- <span class=\"news-date\">01/12/2026 06:05</span></div><div class=\"news-body\">עונת יצוא התפוזים המצרית 2026/27 החלה ב-25 בנובמבר, כעשרים יום מוקדם יותר מהעונה הקודמת שהחלה ב-15 בדצמבר. החלטה זו של רשויות הרגולציה נועדה לארגן את זרם הסחר כבר מתחילת העונה כדי לייעל את המיצוי של המקור המצרי בשווקים הבינלאומיים. <span class=\"news-reason\">כתבה אסטרטגית על תחילת העונה של מתחרה ישיר (מצרים) בתחום פירות ההדר עם תאריכים מדויקים.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9896010/un-inizio-precoce-per-la-stagione-delle-arance-egiziana/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
     },
@@ -567,7 +606,7 @@
     {
       "id": "1796067286_1",
       "timestamp": "2026-11-30T19:34:46.516943+00:00",
-      "title": "Analyse du marché mondial des mandarines et des clémentines",
+      "title": "Analyse du marché mondial de la mandarine et de la clémentine",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Nadia"
@@ -578,7 +617,7 @@
       "origins": [
         "ESP"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Analyse du marché mondial des mandarines et des clémentines -- <span class=\"news-date\">30/11/2026 06:00</span></div><div class=\"news-body\">Le marché mondial des mandarines et clémentines entame sa transition vers les productions de l&#x27;hémisphère nord. En Europe, l&#x27;offre est en croissance, ce qui exerce une pression directe sur les prix. La production espagnole s&#x27;élargit progressivement malgré une demande encore lente, tandis que les producteurs italiens font face à un environnement de marché de plus en plus concurrentiel. <span class=\"news-reason\">L&#x27;article traite des volumes croissants et de la pression sur les prix des agrumes en Europe et en Espagne.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9896893/focus-sul-mercato-mondiale-dei-mandarini/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Analyse du marché mondial de la mandarine et de la clémentine -- <span class=\"news-date\">30/11/2026 06:00</span></div><div class=\"news-body\">Le marché mondial des mandarines et clémentines entame sa transition vers les productions de l&#x27;hémisphère nord. En Europe, l&#x27;offre est en croissance, ce qui exerce une pression directe sur les prix. La production espagnole s&#x27;élargit progressivement malgré une demande encore lente, tandis que les producteurs italiens font face à un environnement de marché de plus en plus concurrentiel. <span class=\"news-reason\">L&#x27;article traite des volumes croissants et de la pression sur les prix des agrumes en Europe et en Espagne.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9896893/focus-sul-mercato-mondiale-dei-mandarini/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Global market analysis for mandarins and clementines -- <span class=\"news-date\">30/11/2026 06:00</span></div><div class=\"news-body\">The global market for mandarins and clementines is beginning its transition towards Northern Hemisphere production. In Europe, supply is growing, which is exerting direct pressure on prices. Spanish production is gradually expanding despite still sluggish demand, while Italian producers face an increasingly competitive market environment. <span class=\"news-reason\">The article discusses growing volumes and price pressure for citrus in Europe and Spain.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9896893/focus-sul-mercato-mondiale-dei-mandarini/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">ניתוח שוק המנדרינות והקלמנטינות העולמי -- <span class=\"news-date\">30/11/2026 06:00</span></div><div class=\"news-body\">שוק המנדרינות והקלמנטינות העולמי מתחיל את המעבר לייצור בחצי הכדור הצפוני. באירופה, ההיצע גדל, דבר המפעיל לחץ ישיר על המחירים. הייצור הספרדי מתרחב בהדרגה למרות ביקוש איטי עדיין, בעוד המגדלים האיטלקים מתמודדים עם סביבת שוק תחרותית יותר ויותר. <span class=\"news-reason\">המאמר עוסק בנפחי הייצור הגדלים ובלחץ על מחירי ההדרים באירופה ובספרד.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9896893/focus-sul-mercato-mondiale-dei-mandarini/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
     },
