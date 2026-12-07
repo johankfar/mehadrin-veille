@@ -1,22 +1,41 @@
 {
-  "last_updated": "2026-12-07T09:02:08.570956+00:00",
-  "article_count": 21,
+  "last_updated": "2026-12-07T10:31:03.456262+00:00",
+  "article_count": 23,
   "attention_points": [
     {
-      "id": "attention-4320806de7cf3223",
-      "article_id": "1796634128_0",
-      "url": "https://www.agrimaroc.ma/au-royaume-uni-les-lmr-europeennes-sappliqueront-des-mars-2028/",
+      "id": "attention-52207682c5e6f81f",
+      "article_id": "1796639463_1",
+      "url": "https://www.agrimaroc.ma/index-phytosanitaire-du-30-novembre-deux-entrees-trois-sorties/",
       "source": "AgriMaroc",
-      "title": "Alignement des limites de résidus britanniques",
-      "summary": "Les règles sur les résidus chimiques s'harmoniseront avec les standards commerciaux internationaux",
+      "title": "Maroc : mise à jour de l'index phytosanitaire",
+      "summary": "L'ONSSA a mis à jour l'index phytosanitaire au 30 novembre 2026.",
       "origin_code": "MAR",
       "origin_label": "Maroc",
-      "published_at": "2026-12-07T09:01:48+00:00",
+      "published_at": "2026-12-07T10:09:06+00:00",
       "published_at_source": "rss",
-      "signal_type": "alert",
-      "signal_label": "Alerte",
-      "icon": "alert",
+      "signal_type": "availability",
+      "signal_label": "Disponibilité",
+      "icon": "availability",
       "products": [],
+      "age_hours": 0
+    },
+    {
+      "id": "attention-ac6d283bf710986e",
+      "article_id": "1796639463_0",
+      "url": "https://www.fruchthandel.de/news/aepfel-und-easy-peeler-machen-nikolaus-teller-etwas-teurer",
+      "source": "Fruchthandel",
+      "title": "Allemagne : hausse du prix des petits agrumes",
+      "summary": "Le prix des petits agrumes augmente pour les fêtes sur le marché allemand",
+      "origin_code": "DEU",
+      "origin_label": "Allemagne",
+      "published_at": "2026-12-07T10:00:34+00:00",
+      "published_at_source": "rss",
+      "signal_type": "price",
+      "signal_label": "Prix",
+      "icon": "price",
+      "products": [
+        "orange"
+      ],
       "age_hours": 0
     },
     {
@@ -36,7 +55,7 @@
       "products": [
         "date"
       ],
-      "age_hours": 64
+      "age_hours": 65
     },
     {
       "id": "attention-7626897a192c5012",
@@ -55,29 +74,42 @@
       "products": [
         "avocat"
       ],
-      "age_hours": 65
-    },
-    {
-      "id": "attention-cb1852e26c1069b5",
-      "article_id": "1796396707_0",
-      "url": "https://www.freshplaza.fr/article/9898944/les-oranges-blondes-espagnoles-de-la-variete-navelina-ont-domine-le-marche/",
-      "source": "FreshPlaza FR",
-      "title": "Domination des oranges Navelina espagnoles sur le marché",
-      "summary": "Les oranges Navelina espagnoles dominent le marché avec des prix italiens élevés",
-      "origin_code": "ZAF",
-      "origin_label": "Afrique du Sud",
-      "published_at": "2026-12-04T15:01:00+01:00",
-      "published_at_source": "rss",
-      "signal_type": "price",
-      "signal_label": "Prix",
-      "icon": "price",
-      "products": [
-        "orange"
-      ],
-      "age_hours": 67
+      "age_hours": 66
     }
   ],
   "articles": [
+    {
+      "id": "1796639463_1",
+      "timestamp": "2026-12-07T10:31:03.456262+00:00",
+      "title": "Maroc : mise à jour de l&#x27;index phytosanitaire pour les agrumes -- 07/12/2026 10:09",
+      "category": "ALERTES SUPPLY",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [],
+      "origins": [
+        "MAR"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Maroc : mise à jour de l&#x27;index phytosanitaire pour les agrumes -- <span class=\"news-date\">07/12/2026 10:09</span></div><div class=\"news-body\">L&#x27;ONSSA a mis à jour l&#x27;index phytosanitaire au 30 novembre 2026. Pour la filière agrumes, un nouveau fongicide de post-récolte et un acaricide ont été homologués. Parallèlement, le produit ECORTILA arrive à échéance et le VELISTO de BASF est retiré de la liste des produits autorisés sans explication complémentaire. <span class=\"news-reason\">Information sur les produits phytosanitaires autorisés pour le traitement post-récolte des agrumes au Maroc, impactant la qualité export.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/index-phytosanitaire-du-30-novembre-deux-entrees-trois-sorties/\" target=\"_blank\">AgriMaroc -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Morocco: update of the phytosanitary index for citrus fruits -- <span class=\"news-date\">07/12/2026 10:09</span></div><div class=\"news-body\">ONSSA has updated the phytosanitary index as of November 30, 2026. For the citrus sector, a new post-harvest fungicide and an acaricide have been approved. At the same time, the product ECORTILA is reaching its expiry and BASF&#x27;s VELISTO is being removed from the list of authorized products without further explanation. <span class=\"news-reason\">Information on phytosanitary products authorized for post-harvest treatment of citrus fruits in Morocco, impacting export quality.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/index-phytosanitaire-du-30-novembre-deux-entrees-trois-sorties/\" target=\"_blank\">AgriMaroc -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">מרוקו: עדכון המדד הפיטוסניטרי עבור פירות הדר -- <span class=\"news-date\">07/12/2026 10:09</span></div><div class=\"news-body\">ה-ONSSA עדכן את המדד הפיטוסניטרי ל-30 בנובמבר 2026. עבור ענף פירות ההדר, אושרו קוטל פטריות חדש לטיפול לאחר קטיף וקוטל אקריות. במקביל, תוקף המוצר ECORTILA פג והמוצר VELISTO של BASF הוסר מרשימת המוצרים המותרים ללא הסבר נוסף. <span class=\"news-reason\">מידע על מוצרים פיטוסניטריים המותרים לטיפול בפירות הדר לאחר הקטיף במרוקו, המשפיע על איכות הייצוא.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/index-phytosanitaire-du-30-novembre-deux-entrees-trois-sorties/\" target=\"_blank\">AgriMaroc -- לקריאת הכתבה</a></div></div>"
+    },
+    {
+      "id": "1796639463_0",
+      "timestamp": "2026-12-07T10:31:03.456262+00:00",
+      "title": "Allemagne : hausse du prix des petits agrumes pour la Saint-Nicolas -- 07/12/2026 10:00",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [],
+      "origins": [
+        "DEU"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Allemagne : hausse du prix des petits agrumes pour la Saint-Nicolas -- <span class=\"news-date\">07/12/2026 10:00</span></div><div class=\"news-body\">Selon les experts de l&#x27;AMI, les prix à la consommation pour les agrumes de type petits fruits sont en hausse cette année en Allemagne. Cette analyse se base sur les prix moyens pratiqués et les tarifs promotionnels relevés pour la période de la Saint-Nicolas, rendant la composition du plateau traditionnel plus coûteuse que les années précédentes. <span class=\"news-reason\">L&#x27;article traite de l&#x27;évolution des prix à la consommation des petits agrumes (Easy Peelers) en saison sur le marché allemand.</span></div><div class=\"news-source\"><a href=\"https://www.fruchthandel.de/news/aepfel-und-easy-peeler-machen-nikolaus-teller-etwas-teurer\" target=\"_blank\">Fruchthandel -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Germany: price increase for small citrus fruits for Saint Nicholas Day -- <span class=\"news-date\">07/12/2026 10:00</span></div><div class=\"news-body\">According to AMI experts, consumer prices for small citrus fruits are on the rise this year in Germany. This analysis is based on the average prices and promotional rates recorded for the Saint Nicholas period, making the composition of the traditional platter more expensive than in previous years. <span class=\"news-reason\">The article discusses the evolution of consumer prices for seasonal small citrus fruits (Easy Peelers) on the German market.</span></div><div class=\"news-source\"><a href=\"https://www.fruchthandel.de/news/aepfel-und-easy-peeler-machen-nikolaus-teller-etwas-teurer\" target=\"_blank\">Fruchthandel -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">גרמניה: עלייה במחירי פירות הדר קטנים לכבוד יום ניקולאוס הקדוש -- <span class=\"news-date\">07/12/2026 10:00</span></div><div class=\"news-body\">לפי מומחי AMI, המחירים לצרכן עבור פירות הדר קטנים נמצאים בעלייה השנה בגרמניה. ניתוח זה מתבסס על המחירים הממוצעים ומחירי המבצע שנרשמו בתקופת יום ניקולאוס הקדוש, מה שהופך את הרכב המגש המסורתי ליקר יותר מאשר בשנים קודמות. <span class=\"news-reason\">הכתבה עוסקת בהתפתחות המחירים לצרכן של פירות הדר קטנים (Easy Peelers) בעונה בשוק הגרמני.</span></div><div class=\"news-source\"><a href=\"https://www.fruchthandel.de/news/aepfel-und-easy-peeler-machen-nikolaus-teller-etwas-teurer\" target=\"_blank\">Fruchthandel -- לקריאת הכתבה</a></div></div>"
+    },
     {
       "id": "1796634128_0",
       "timestamp": "2026-12-07T09:02:08.570956+00:00",
