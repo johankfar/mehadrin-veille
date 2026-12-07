@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T10:31:03.456262+00:00",
-  "article_count": 23,
+  "last_updated": "2026-12-07T12:01:57.810055+00:00",
+  "article_count": 24,
   "attention_points": [
     {
       "id": "attention-52207682c5e6f81f",
@@ -17,7 +17,7 @@
       "signal_label": "Disponibilité",
       "icon": "availability",
       "products": [],
-      "age_hours": 0
+      "age_hours": 1
     },
     {
       "id": "attention-ac6d283bf710986e",
@@ -36,26 +36,26 @@
       "products": [
         "orange"
       ],
-      "age_hours": 0
+      "age_hours": 2
     },
     {
-      "id": "attention-9aeb09e429f274e3",
-      "article_id": "1796402130_1",
-      "url": "https://www.agrimaroc.ma/congelee-a-%e2%88%9210-c-la-mejhoul-garde-moins-de-defauts-qua-%e2%88%9218-c/",
-      "source": "AgriMaroc",
-      "title": "Stockage optimal des dattes à moins dix",
-      "summary": "Une température de moins dix degrés améliore la qualité des dattes stockées",
-      "origin_code": null,
-      "origin_label": null,
-      "published_at": "2026-12-04T17:00:47+00:00",
+      "id": "attention-fc2923fedd7b3fe1",
+      "article_id": "1796644917_0",
+      "url": "https://east-fruit.com/en/news/rapid-growth-propels-egypt-into-polands-top-10-produce-suppliers/",
+      "source": "EastFruit",
+      "title": "L'Égypte devient le dixième fournisseur de fruits",
+      "summary": "Les importations de produits égyptiens ont atteint cent trente-huit millions de dollars",
+      "origin_code": "EGY",
+      "origin_label": "Égypte",
+      "published_at": "2026-12-07T07:48:25+00:00",
       "published_at_source": "rss",
       "signal_type": "weather",
       "signal_label": "Météo",
       "icon": "weather",
       "products": [
-        "date"
+        "sweet_potato"
       ],
-      "age_hours": 65
+      "age_hours": 4
     },
     {
       "id": "attention-7626897a192c5012",
@@ -74,10 +74,29 @@
       "products": [
         "avocat"
       ],
-      "age_hours": 66
+      "age_hours": 68
     }
   ],
   "articles": [
+    {
+      "id": "1796644917_0",
+      "timestamp": "2026-12-07T12:01:57.810055+00:00",
+      "title": "L&#x27;Égypte devient le dixième fournisseur de fruits et légumes de la Pologne -- 07/12/2026 07:48",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [
+        "Nadia",
+        "Ophélie"
+      ],
+      "products": [
+        "sweet_potato"
+      ],
+      "origins": [
+        "EGY"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">L&#x27;Égypte devient le dixième fournisseur de fruits et légumes de la Pologne -- <span class=\"news-date\">07/12/2026 07:48</span></div><div class=\"news-body\">En 2025, l&#x27;Egypte est devenue le dixième plus grand fournisseur de fruits et légumes frais et surgelés de la Pologne. Les importations polonaises de produits égyptiens ont atteint 138 millions de dollars en 2025, marquant une multiplication par 2,9 par rapport à 2021. Cette croissance rapide positionne favorablement l&#x27;origine égyptienne pour les saisons à venir. <span class=\"news-reason\">L&#x27;Egypte est un concurrent direct sur les agrumes et patates douces en Europe de l&#x27;Est (Pologne).</span></div><div class=\"news-source\"><a href=\"https://east-fruit.com/en/news/rapid-growth-propels-egypt-into-polands-top-10-produce-suppliers/\" target=\"_blank\">EastFruit -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Egypt becomes Poland&#x27;s tenth largest supplier of fruits and vegetables -- <span class=\"news-date\">07/12/2026 07:48</span></div><div class=\"news-body\">In 2025, Egypt became the tenth largest supplier of fresh and frozen fruits and vegetables to Poland. Polish imports of Egyptian products reached $138 million in 2025, marking a 2.9-fold increase compared to 2021. This rapid growth favorably positions Egyptian origin for the coming seasons. <span class=\"news-reason\">Egypt is a direct competitor in citrus fruits and sweet potatoes in Eastern Europe (Poland).</span></div><div class=\"news-source\"><a href=\"https://east-fruit.com/en/news/rapid-growth-propels-egypt-into-polands-top-10-produce-suppliers/\" target=\"_blank\">EastFruit -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\" dir=\"rtl\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">מצרים הופכת לספקית הפירות והירקות העשירית של פולין -- <span class=\"news-date\">07/12/2026 07:48</span></div><div class=\"news-body\">בשנת 2025, מצרים הפכה לספקית העשירית בגודלה של פירות וירקות טריים וקפואים לפולין. היבוא הפולני של מוצרים מצריים הגיע ל-138 מיליון דולר בשנת 2025, נתון המהווה גידול של פי 2.9 בהשוואה לשנת 2021. צמיחה מהירה זו מציבה את המקור המצרי בעמדה נוחה לקראת העונות הבאות. <span class=\"news-reason\">מצרים היא מתחרה ישירה בתחום פירות ההדר והבטטות במזרח אירופה (פולין).</span></div><div class=\"news-source\"><a href=\"https://east-fruit.com/en/news/rapid-growth-propels-egypt-into-polands-top-10-produce-suppliers/\" target=\"_blank\">EastFruit -- קרא את הכתבה</a></div></div>"
+    },
     {
       "id": "1796639463_1",
       "timestamp": "2026-12-07T10:31:03.456262+00:00",
