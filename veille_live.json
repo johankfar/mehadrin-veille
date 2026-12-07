@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-07T06:02:29.206328+00:00",
-  "article_count": 20,
+  "last_updated": "2026-12-07T09:02:08.570956+00:00",
+  "article_count": 21,
   "attention_points": [
     {
-      "id": "attention-4f218ff56e43c236",
-      "article_id": "1796623349_0",
-      "url": "https://www.agrimaroc.ma/berkane-attend-396-000-t-dagrumes-a-rebours-du-recul-national/",
+      "id": "attention-4320806de7cf3223",
+      "article_id": "1796634128_0",
+      "url": "https://www.agrimaroc.ma/au-royaume-uni-les-lmr-europeennes-sappliqueront-des-mars-2028/",
       "source": "AgriMaroc",
-      "title": "Berkane prévoit 396 000 tonnes d'agrumes",
-      "summary": "La récolte d'agrumes à Berkane augmente malgré une baisse nationale marocaine",
+      "title": "Alignement des limites de résidus britanniques",
+      "summary": "Les règles sur les résidus chimiques s'harmoniseront avec les standards commerciaux internationaux",
       "origin_code": "MAR",
       "origin_label": "Maroc",
-      "published_at": "2026-12-06T12:04:53+00:00",
+      "published_at": "2026-12-07T09:01:48+00:00",
       "published_at_source": "rss",
-      "signal_type": "volume",
-      "signal_label": "Volumes",
-      "icon": "volume",
+      "signal_type": "alert",
+      "signal_label": "Alerte",
+      "icon": "alert",
       "products": [],
-      "age_hours": 17
+      "age_hours": 0
     },
     {
       "id": "attention-9aeb09e429f274e3",
@@ -36,7 +36,7 @@
       "products": [
         "date"
       ],
-      "age_hours": 61
+      "age_hours": 64
     },
     {
       "id": "attention-7626897a192c5012",
@@ -55,7 +55,7 @@
       "products": [
         "avocat"
       ],
-      "age_hours": 62
+      "age_hours": 65
     },
     {
       "id": "attention-cb1852e26c1069b5",
@@ -74,10 +74,26 @@
       "products": [
         "orange"
       ],
-      "age_hours": 64
+      "age_hours": 67
     }
   ],
   "articles": [
+    {
+      "id": "1796634128_0",
+      "timestamp": "2026-12-07T09:02:08.570956+00:00",
+      "title": "Alignement des limites de résidus britanniques sur les normes européennes -- 07/12/2026 09:01",
+      "category": "CONCURRENCE ORIGINES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [],
+      "origins": [
+        "MAR"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Alignement des limites de résidus britanniques sur les normes européennes -- <span class=\"news-date\">07/12/2026 09:01</span></div><div class=\"news-body\">Le Royaume-Uni harmonisera ses limites maximales de résidus avec la réglementation européenne à partir de mars 2028. Ce changement réglementaire simplifiera les exportations d&#x27;agrumes marocains vers le marché britannique en imposant une grille sanitaire unique et des contrôles phytosanitaires calqués sur le modèle de Bruxelles. <span class=\"news-reason\">L&#x27;article traite de la réglementation phytosanitaire (LMR) impactant l&#x27;exportation d&#x27;agrumes du Maroc vers le Royaume-Uni.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/au-royaume-uni-les-lmr-europeennes-sappliqueront-des-mars-2028/\" target=\"_blank\">AgriMaroc -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">Alignment of British residue limits with European standards -- <span class=\"news-date\">07/12/2026 09:01</span></div><div class=\"news-body\">The United Kingdom will harmonize its maximum residue limits with European regulations starting in March 2028. This regulatory change will simplify Moroccan citrus exports to the British market by imposing a single sanitary grid and phytosanitary controls modeled on the Brussels framework. <span class=\"news-reason\">The article discusses phytosanitary regulations (MRL) impacting citrus exports from Morocco to the United Kingdom.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/au-royaume-uni-les-lmr-europeennes-sappliqueront-des-mars-2028/\" target=\"_blank\">AgriMaroc -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\" dir=\"rtl\"><div class=\"news-cat\">תחרות ומקורות</div><div class=\"news-title\">התאמת גבולות השאריות הבריטיים לתקנים האירופיים -- <span class=\"news-date\">07/12/2026 09:01</span></div><div class=\"news-body\">בריטניה תתאים את גבולות השאריות המרביים שלה לתקנות האירופיות החל ממרץ 2028. שינוי רגולטורי זה יפשט את יצוא פירות ההדר המרוקאים לשוק הבריטי על ידי החלת מערך סניטרי אחיד ובדיקות פיטוסניטריות המבוססות על המודל של בריסל. <span class=\"news-reason\">המאמר עוסק ברגולציה הפיטוסניטרית (MRL) המשפיעה על יצוא פירות הדר ממרוקו לבריטניה.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/au-royaume-uni-les-lmr-europeennes-sappliqueront-des-mars-2028/\" target=\"_blank\">AgriMaroc -- קרא את הכתבה</a></div></div>"
+    },
     {
       "id": "1796623349_3",
       "timestamp": "2026-12-07T06:02:29.206328+00:00",
