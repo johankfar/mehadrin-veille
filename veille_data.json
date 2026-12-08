@@ -1,6 +1,39 @@
 {
-  "last_generated": "2026-12-08T15:02:55.840208+00:00",
+  "last_generated": "2026-12-08T16:31:53.977335+00:00",
   "articles": [
+    {
+      "id": "1796747513_1",
+      "timestamp": "2026-12-08T16:31:53.977335+00:00",
+      "title": "Les exportations égyptiennes de produits frais vers la Pologne ont quasiment triplé -- 08/12/2026 13:22",
+      "title_hash": "exportations égyptiennes produits frais vers pologne ont quasiment triplé",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [],
+      "products": [],
+      "origins": [
+        "EGY"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Les exportations égyptiennes de produits frais vers la Pologne ont quasiment triplé -- <span class=\"news-date\">08/12/2026 13:22</span></div><div class=\"news-body\">Entre 2021 et 2025, les exportations égyptiennes de fruits et légumes vers la Pologne ont été multipliées par 2,9 pour atteindre 138 millions de dollars. L&#x27;Égypte occupe désormais la dixième place des fournisseurs du marché polonais. Pour les neuf premiers mois de 2026, la valeur des importations s&#x27;élève déjà à 133 millions de dollars selon l&#x27;analyste Yevhen Kuzin. <span class=\"news-reason\">Volumes d&#x27;exportation d&#x27;une origine concurrente majeure vers un marché européen avec chiffres précis.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9900472/egyptian-produce-exports-to-poland-nearly-triple-between-2021-and-2025/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Egyptian fresh produce exports to Poland have nearly tripled -- <span class=\"news-date\">08/12/2026 13:22</span></div><div class=\"news-body\">Between 2021 and 2025, Egyptian fruit and vegetable exports to Poland increased 2.9-fold to reach 138 million dollars. Egypt now occupies tenth place among suppliers to the Polish market. For the first nine months of 2026, the value of imports already stands at 133 million dollars according to analyst Yevhen Kuzin. <span class=\"news-reason\">Export volumes from a major competing origin to a European market with specific figures.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9900472/egyptian-produce-exports-to-poland-nearly-triple-between-2021-and-2025/\" target=\"_blank\">FreshPlaza -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\" dir=\"rtl\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">היצוא המצרי של תוצרת טרייה לפולין כמעט שילש את עצמו -- <span class=\"news-date\">08/12/2026 13:22</span></div><div class=\"news-body\">בין השנים 2021 ל-2025, יצוא הפירות והירקות המצרי לפולין גדל פי 2.9 והגיע ל-138 מיליון דולר. מצרים תופסת כעת את המקום העשירי בין הספקיות לשוק הפולני. בתשעת החודשים הראשונים של שנת 2026, ערך היבוא כבר עומד על 133 מיליון דולר, לפי האנליסט יבהן קוזין. <span class=\"news-reason\">היקפי יצוא ממקור מתחרה מרכזי לשוק אירופי עם נתונים מדויקים.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9900472/egyptian-produce-exports-to-poland-nearly-triple-between-2021-and-2025/\" target=\"_blank\">FreshPlaza -- לקריאת הכתבה</a></div></div>",
+      "rss_metadata": {
+        "id": "rss-baed150c7c183893",
+        "title": "Egyptian produce exports to Poland nearly triple between 2021 and 2025",
+        "summary": "Egypt became Poland's tenth-largest supplier of fresh and frozen fruits and vegetables in 2025, with imports reaching US$138 million, a 2.9-fold increase compared with 2021. Imports reached US$133 million during the first nine months of 2026. According to international horticulture market analyst Yevhen…",
+        "url": "https://www.freshplaza.com/article/9900472/egyptian-produce-exports-to-poland-nearly-triple-between-2021-and-2025/",
+        "source": "FreshPlaza",
+        "published_at": "2026-12-08T13:22:00+01:00",
+        "language": "en",
+        "products": [],
+        "origins": [
+          "EGY"
+        ]
+      },
+      "attention_enrichment": {
+        "title_fr": "Exportations égyptiennes de fruits vers la Pologne",
+        "summary_fr": "Le volume des exportations égyptiennes vers la Pologne a presque triplé en cinq ans"
+      },
+      "gemini_score": 9
+    },
     {
       "id": "1796742175_2",
       "timestamp": "2026-12-08T15:02:55.840208+00:00",
@@ -1076,7 +1109,7 @@
       "gemini_score": 9
     }
   ],
-  "article_count": 29,
+  "article_count": 30,
   "attention_points": [
     {
       "id": "attention-fb75584fdaad373f",
@@ -1096,7 +1129,7 @@
         "avocat",
         "date"
       ],
-      "age_hours": 0
+      "age_hours": 1
     },
     {
       "id": "attention-729c55c0b042a6ff",
@@ -1115,7 +1148,7 @@
       "products": [
         "sweet_potato"
       ],
-      "age_hours": 2
+      "age_hours": 3
     },
     {
       "id": "attention-aadd23cbdaddf41d",
@@ -1134,26 +1167,24 @@
       "products": [
         "date"
       ],
-      "age_hours": 2
+      "age_hours": 4
     },
     {
-      "id": "attention-e4486e609d0135cb",
-      "article_id": "1796736751_1",
-      "url": "https://www.freshplaza.com/article/9900580/greek-navelinas-have-fallen-to-eur0-20kg-on-the-tree-yet-remain-unharvested/",
+      "id": "attention-baed150c7c183893",
+      "article_id": "1796747513_1",
+      "url": "https://www.freshplaza.com/article/9900472/egyptian-produce-exports-to-poland-nearly-triple-between-2021-and-2025/",
       "source": "FreshPlaza",
-      "title": "Effondrement des cours des oranges Navelinas grecques",
-      "summary": "Le prix des oranges grecques chute car la demande européenne est quasiment inexistante",
-      "origin_code": "GRC",
-      "origin_label": "Grèce",
+      "title": "Exportations égyptiennes de produits frais vers la Pologne",
+      "summary": "Entre 2021 et 2025 les exportations égyptiennes de fruits et légumes vers la Pologne.",
+      "origin_code": "EGY",
+      "origin_label": "Égypte",
       "published_at": "2026-12-08T13:22:00+01:00",
       "published_at_source": "rss",
-      "signal_type": "price",
-      "signal_label": "Prix",
-      "icon": "price",
-      "products": [
-        "orange"
-      ],
-      "age_hours": 2
+      "signal_type": "volume",
+      "signal_label": "Volumes",
+      "icon": "volume",
+      "products": [],
+      "age_hours": 4
     }
   ]
 }
