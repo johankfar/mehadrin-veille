@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-07T18:04:32.132245+00:00",
-  "article_count": 22,
+  "last_updated": "2026-12-08T12:03:11.077564+00:00",
+  "article_count": 23,
   "attention_points": [
+    {
+      "id": "attention-8033fd57d2a1c15a",
+      "article_id": "1796731391_1",
+      "url": "https://www.agf.nl/article/9900388/peruaanse-knoflookexport-keldert-door-uitblijven-van-koude-winter/",
+      "source": "AGF.nl",
+      "title": "Impact des fortes chaleurs et pertes de récolte",
+      "summary": "Les températures anormalement élevées provoquent d'importantes pertes de volumes pour la récolte",
+      "origin_code": "PER",
+      "origin_label": "Pérou",
+      "published_at": "2026-12-08T12:07:00+01:00",
+      "published_at_source": "rss",
+      "signal_type": "weather",
+      "signal_label": "Météo",
+      "icon": "weather",
+      "products": [
+        "avocat"
+      ],
+      "age_hours": 0
+    },
+    {
+      "id": "attention-a17c0100fdfb3e7f",
+      "article_id": "1796731391_0",
+      "url": "https://www.freshfruitportal.com/news/2026/12/08/westfalia-tanzania/",
+      "source": "Fresh Fruit Portal",
+      "title": "Westfalia Fruit étend sa production d'avocats",
+      "summary": "Le groupe Westfalia Fruit intègre trois cent cinquante nouveaux producteurs tanzaniens d'avocats.",
+      "origin_code": null,
+      "origin_label": null,
+      "published_at": "2026-12-08T08:00:35+00:00",
+      "published_at_source": "rss",
+      "signal_type": "availability",
+      "signal_label": "Disponibilité",
+      "icon": "availability",
+      "products": [
+        "avocat"
+      ],
+      "age_hours": 4
+    },
     {
       "id": "attention-854b7bef8a68a91a",
       "article_id": "1796666672_0",
@@ -19,24 +57,7 @@
       "products": [
         "orange"
       ],
-      "age_hours": 0
-    },
-    {
-      "id": "attention-08a33d01d43b7fa8",
-      "article_id": "1796650360_0",
-      "url": "https://www.freshplaza.fr/article/9899923/agrumes-le-maroc-pourrait-pallier-les-difficultes-d-approvisionnement-de-la-russie-liees-aux-perturbations-logistiques-en-turquie/",
-      "source": "FreshPlaza FR",
-      "title": "Maroc pourrait compenser la baisse des agrumes turcs",
-      "summary": "Le transport routier perturbé favorise les expéditions vers de nouveaux marchés",
-      "origin_code": "MAR",
-      "origin_label": "Maroc",
-      "published_at": "2026-12-07T13:45:00+01:00",
-      "published_at_source": "rss",
-      "signal_type": "availability",
-      "signal_label": "Disponibilité",
-      "icon": "availability",
-      "products": [],
-      "age_hours": 5
+      "age_hours": 18
     },
     {
       "id": "attention-2465ecc84c5f1d5a",
@@ -55,29 +76,44 @@
       "products": [
         "orange"
       ],
-      "age_hours": 5
-    },
-    {
-      "id": "attention-ac6d283bf710986e",
-      "article_id": "1796639463_0",
-      "url": "https://www.fruchthandel.de/news/aepfel-und-easy-peeler-machen-nikolaus-teller-etwas-teurer",
-      "source": "Fruchthandel",
-      "title": "Allemagne : hausse du prix des petits agrumes",
-      "summary": "Le prix des petits agrumes augmente pour les fêtes sur le marché allemand",
-      "origin_code": "DEU",
-      "origin_label": "Allemagne",
-      "published_at": "2026-12-07T10:00:34+00:00",
-      "published_at_source": "rss",
-      "signal_type": "price",
-      "signal_label": "Prix",
-      "icon": "price",
-      "products": [
-        "orange"
-      ],
-      "age_hours": 8
+      "age_hours": 23
     }
   ],
   "articles": [
+    {
+      "id": "1796731391_1",
+      "timestamp": "2026-12-08T12:03:11.077564+00:00",
+      "title": "Impact des fortes chaleurs et pertes de récolte pour l&#x27;avocat au Pérou -- 08/12/2026 12:07",
+      "category": "ALERTES SUPPLY",
+      "commercials": [
+        "Ophélie"
+      ],
+      "products": [
+        "avocat"
+      ],
+      "origins": [
+        "PER"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Impact des fortes chaleurs et pertes de récolte pour l&#x27;avocat au Pérou -- <span class=\"news-date\">08/12/2026 12:07</span></div><div class=\"news-body\">L&#x27;absence d&#x27;hiver froid et les précipitations intenses au Pérou pèsent sur les récoltes. Outre une chute massive des exportations d&#x27;ail, les températures élevées ont provoqué d&#x27;importantes pertes dans les cultures d&#x27;avocats situées dans le nord du pays. <span class=\"news-reason\">L&#x27;article rapporte des pertes importantes dans la production d&#x27;avocats au nord du Pérou en raison de températures élevées et de l&#x27;absence d&#x27;hiver froid.</span></div><div class=\"news-source\"><a href=\"https://www.agf.nl/article/9900388/peruaanse-knoflookexport-keldert-door-uitblijven-van-koude-winter/\" target=\"_blank\">AGF.nl -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Impact of high heat and crop losses for avocados in Peru -- <span class=\"news-date\">08/12/2026 12:07</span></div><div class=\"news-body\">The lack of a cold winter and intense rainfall in Peru are weighing on harvests. In addition to a massive drop in garlic exports, high temperatures have caused significant losses in avocado crops located in the north of the country. <span class=\"news-reason\">The article reports significant losses in avocado production in northern Peru due to high temperatures and the lack of a cold winter.</span></div><div class=\"news-source\"><a href=\"https://www.agf.nl/article/9900388/peruaanse-knoflookexport-keldert-door-uitblijven-van-koude-winter/\" target=\"_blank\">AGF.nl -- Read article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">השפעת החום הכבד ואובדן יבול האבוקדו בפרו -- <span class=\"news-date\">08/12/2026 12:07</span></div><div class=\"news-body\">היעדר חורף קר ומשקעים עזים בפרו מעיבים על היבולים. בנוסף לצניחה חדה בייצוא השום, הטמפרטורות הגבוהות גרמו לאובדן ניכר של יבולי אבוקדו בצפון המדינה. <span class=\"news-reason\">הכתבה מדווחת על הפסדים משמעותיים בייצור האבוקדו בצפון פרו עקב טמפרטורות גבוהות והיעדר חורף קר.</span></div><div class=\"news-source\"><a href=\"https://www.agf.nl/article/9900388/peruaanse-knoflookexport-keldert-door-uitblijven-van-koude-winter/\" target=\"_blank\">AGF.nl -- לקריאת הכתבה</a></div></div>"
+    },
+    {
+      "id": "1796731391_0",
+      "timestamp": "2026-12-08T12:03:11.077564+00:00",
+      "title": "Westfalia Fruit intègre 350 producteurs d&#x27;avocats tanzaniens à son programme -- 08/12/2026 08:00",
+      "category": "MOUVEMENTS ENSEIGNES",
+      "commercials": [
+        "Ophélie"
+      ],
+      "products": [
+        "avocat"
+      ],
+      "origins": [],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">MOUVEMENTS ENSEIGNES</div><div class=\"news-title\">Westfalia Fruit intègre 350 producteurs d&#x27;avocats tanzaniens à son programme -- <span class=\"news-date\">08/12/2026 08:00</span></div><div class=\"news-body\">Le groupe Westfalia Fruit a annoncé l&#x27;extension de son programme de production d&#x27;avocats en Tanzanie, incluant désormais plus de 350 exploitants. Cette initiative repose sur une éducation spécialisée et la mise en place d&#x27;infrastructures modernes afin d&#x27;accroître les rendements de qualité destinés à l&#x27;exportation. <span class=\"news-reason\">Expansion d&#x27;un concurrent majeur de l&#x27;avocat sur un axe d&#x27;exportation vers l&#x27;Europe.</span></div><div class=\"news-source\"><a href=\"https://www.freshfruitportal.com/news/2026/12/08/westfalia-tanzania/\" target=\"_blank\">Fresh Fruit Portal -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">RETAIL MOVEMENTS</div><div class=\"news-title\">Westfalia Fruit integrates 350 Tanzanian avocado producers into its program -- <span class=\"news-date\">08/12/2026 08:00</span></div><div class=\"news-body\">The Westfalia Fruit group has announced the extension of its avocado production program in Tanzania, now including more than 350 farmers. This initiative is based on specialized education and the implementation of modern infrastructure to increase quality yields intended for export. <span class=\"news-reason\">Expansion of a major avocado competitor on an export route to Europe.</span></div><div class=\"news-source\"><a href=\"https://www.freshfruitportal.com/news/2026/12/08/westfalia-tanzania/\" target=\"_blank\">Fresh Fruit Portal -- Read article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תנועות בענף הקמעונאות</div><div class=\"news-title\">Westfalia Fruit מצרפת 350 מגדלי אבוקדו מטנזניה לתוכנית שלה -- <span class=\"news-date\">08/12/2026 08:00</span></div><div class=\"news-body\">קבוצת Westfalia Fruit הודיעה על הרחבת תוכנית ייצור האבוקדו שלה בטנזניה, הכוללת כעת למעלה מ-350 מגדלים. יוזמה זו מבוססת על הכשרה מקצועית והקמת תשתיות מודרניות במטרה להגדיל את היבולים האיכותיים המיועדים לייצוא. <span class=\"news-reason\">התרחבות של מתחרה מרכזי בענף האבוקדו בציר ייצוא לאירופה.</span></div><div class=\"news-source\"><a href=\"https://www.freshfruitportal.com/news/2026/12/08/westfalia-tanzania/\" target=\"_blank\">Fresh Fruit Portal -- לקריאת הכתבה</a></div></div>"
+    },
     {
       "id": "1796666672_0",
       "timestamp": "2026-12-07T18:04:32.132245+00:00",
@@ -439,22 +475,6 @@
       "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Berkane prévoit 396 000 tonnes d&#x27;agrumes cette saison -- <span class=\"news-date\">06/12/2026 12:04</span></div><div class=\"news-body\">La région de la Moulouya à Berkane prévoit de récolter 396 000 tonnes d&#x27;agrumes cette saison, grâce au bon remplissage du barrage Mohammed V. Cette tendance régionale positive contraste avec les prévisions nationales marocaines qui annoncent une baisse globale de la récolte de 20 %. <span class=\"news-reason\">Volumes prévisionnels pour une origine concurrente majeure (Maroc) sur les agrumes.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/berkane-attend-396-000-t-dagrumes-a-rebours-du-recul-national/\" target=\"_blank\">AgriMaroc -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Berkane forecasts 396,000 tonnes of citrus this season -- <span class=\"news-date\">06/12/2026 12:04</span></div><div class=\"news-body\">The Moulouya region in Berkane expects to harvest 396,000 tonnes of citrus this season, thanks to the good filling of the Mohammed V dam. This positive regional trend contrasts with Moroccan national forecasts, which announce an overall 20% drop in harvest. <span class=\"news-reason\">Forecasted volumes for a major competing origin (Morocco) for citrus.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/berkane-attend-396-000-t-dagrumes-a-rebours-du-recul-national/\" target=\"_blank\">AgriMaroc -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">ברקן צופה 396,000 טון פירות הדר העונה -- <span class=\"news-date\">06/12/2026 12:04</span></div><div class=\"news-body\">אזור המולויה בברקן צופה לקטוף 396,000 טון פירות הדר העונה, הודות למילוי הטוב של סכר מוחמד החמישי. מגמה אזורית חיובית זו עומדת בניגוד לתחזיות הלאומיות של מרוקו המבשרות על ירידה כוללת של 20% ביבול. <span class=\"news-reason\">כמויות חזויות עבור מקור מתחרה משמעותי (מרוקו) בענף פירות ההדר.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/berkane-attend-396-000-t-dagrumes-a-rebours-du-recul-national/\" target=\"_blank\">AgriMaroc -- לקריאת הכתבה</a></div></div>"
-    },
-    {
-      "id": "1796466885_0",
-      "timestamp": "2026-12-05T10:34:45.484441+00:00",
-      "title": "Prévisions d&#x27;une baisse de 20 % de la récolte d&#x27;agrumes au Maroc -- 05/12/2026 10:09",
-      "category": "PRIX &amp VOLUMES",
-      "commercials": [
-        "Nadia"
-      ],
-      "products": [],
-      "origins": [
-        "MAR"
-      ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Prévisions d&#x27;une baisse de 20 % de la récolte d&#x27;agrumes au Maroc -- <span class=\"news-date\">05/12/2026 10:09</span></div><div class=\"news-body\">Le 2e Salon national des agrumes se tiendra à Sidi Kacem du 9 au 12 décembre 2026. À cette occasion, les organisations professionnelles ORMVA du Gharb et Maroc Citrus ont annoncé qu&#x27;une baisse de 20 % de la production est attendue pour la récolte actuelle. <span class=\"news-reason\">Information cruciale sur les volumes d&#x27;une origine concurrente majeure (Maroc) pour les agrumes, avec un chiffre précis.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/le-2e-salon-national-des-agrumes-ouvre-le-9-decembre-a-sidi-kacem/\" target=\"_blank\">AgriMaroc -- Lire l article</a></div></div>",
-      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Forecasts of a 20% drop in Morocco&#x27;s citrus harvest -- <span class=\"news-date\">05/12/2026 10:09</span></div><div class=\"news-body\">The 2nd National Citrus Fair will be held in Sidi Kacem from December 9 to 12, 2026. On this occasion, the professional organizations ORMVA of Gharb and Maroc Citrus announced that a 20% drop in production is expected for the current harvest. <span class=\"news-reason\">Crucial information on the volumes of a major competing origin (Morocco) for citrus fruits, with a precise figure.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/le-2e-salon-national-des-agrumes-ouvre-le-9-decembre-a-sidi-kacem/\" target=\"_blank\">AgriMaroc -- Read the article</a></div></div>",
-      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">תחזיות לירידה של 20% ביבול ההדרים במרוקו -- <span class=\"news-date\">05/12/2026 10:09</span></div><div class=\"news-body\">התערוכה הלאומית השנייה להדרים תתקיים בסידי קאסם בין ה-9 ל-12 בדצמבר 2026. בהזדמנות זו, הארגונים המקצועיים ORMVA של אל-ע'רב ו-Maroc Citrus הודיעו כי צפויה ירידה של 20% בייצור ביבול הנוכחי. <span class=\"news-reason\">מידע חיוני על הכמויות של מקור מתחרה מרכזי (מרוקו) עבור הדרים, עם נתון מדויק.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/le-2e-salon-national-des-agrumes-ouvre-le-9-decembre-a-sidi-kacem/\" target=\"_blank\">AgriMaroc -- קרא את הכתבה</a></div></div>"
     }
   ]
 }
