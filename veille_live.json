@@ -1,7 +1,24 @@
 {
-  "last_updated": "2026-12-09T10:33:38.787176+00:00",
-  "article_count": 35,
+  "last_updated": "2026-12-09T12:03:25.491002+00:00",
+  "article_count": 37,
   "attention_points": [
+    {
+      "id": "attention-8044ccd1de585145",
+      "article_id": "1796817805_0",
+      "url": "https://citrusindustry.net/2026/12/09/northern-hemisphere-citrus-production-forecast-issued/",
+      "source": "Citrus Industry",
+      "title": "Perspectives de croissance de la production d'agrumes",
+      "summary": "La récolte globale augmente durant la nouvelle campagne de commercialisation",
+      "origin_code": "USA",
+      "origin_label": "États-Unis",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "published_at_source": "rss",
+      "signal_type": "availability",
+      "signal_label": "Disponibilité",
+      "icon": "availability",
+      "products": [],
+      "age_hours": 0
+    },
     {
       "id": "attention-6b3d69c7a1d34d47",
       "article_id": "1796812418_1",
@@ -19,26 +36,7 @@
       "products": [
         "orange"
       ],
-      "age_hours": 0
-    },
-    {
-      "id": "attention-68ab69734f02caaf",
-      "article_id": "1796806966_1",
-      "url": "https://www.fruchthandel.de/news/chile-rechnet-mit-285000-t-avocados",
-      "source": "Fruchthandel",
-      "title": "Chili anticipe une production de 285 000 tonnes",
-      "summary": "Les volumes produits augmentent grâce à des conditions météorologiques et techniques favorables",
-      "origin_code": "CHL",
-      "origin_label": "Chili",
-      "published_at": "2026-12-09T08:05:26+00:00",
-      "published_at_source": "rss",
-      "signal_type": "availability",
-      "signal_label": "Disponibilité",
-      "icon": "availability",
-      "products": [
-        "avocat"
-      ],
-      "age_hours": 2
+      "age_hours": 1
     },
     {
       "id": "attention-ed0e6610a5adeb95",
@@ -55,7 +53,7 @@
       "signal_label": "Prix",
       "icon": "price",
       "products": [],
-      "age_hours": 5
+      "age_hours": 7
     },
     {
       "id": "attention-fb75584fdaad373f",
@@ -75,10 +73,47 @@
         "avocat",
         "date"
       ],
-      "age_hours": 19
+      "age_hours": 20
     }
   ],
   "articles": [
+    {
+      "id": "1796817805_2",
+      "timestamp": "2026-12-09T12:03:25.491002+00:00",
+      "title": "Inquiétudes quant à la production d&#x27;avocats au Pérou en 2027 -- 09/12/2026 12:13",
+      "category": "ALERTES SUPPLY",
+      "commercials": [
+        "Ophélie",
+        "Sébastien"
+      ],
+      "products": [
+        "avocat",
+        "grape"
+      ],
+      "origins": [
+        "PER",
+        "USA"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Inquiétudes quant à la production d&#x27;avocats au Pérou en 2027 -- <span class=\"news-date\">09/12/2026 12:13</span></div><div class=\"news-body\">Si les prix des raisins blancs péruviens affichent une hausse de 25 à 30 % aux États-Unis, le secteur s&#x27;inquiète pour la culture de l&#x27;avocat en 2027. De mauvaises conditions météorologiques dans le nord du Pérou font peser des menaces sur la production à venir, tandis que les récoltes de raisins se poursuivent normalement dans le sud du pays. <span class=\"news-reason\">Alerte sur les conditions météorologiques affectant la future récolte d&#x27;avocats au Pérou.</span></div><div class=\"news-source\"><a href=\"https://www.agf.nl/article/9900401/prijs-witte-peruaanse-druiven-30-hoger/\" target=\"_blank\">AGF.nl -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Concerns regarding avocado production in Peru in 2027 -- <span class=\"news-date\">09/12/2026 12:13</span></div><div class=\"news-body\">While prices for Peruvian white grapes are showing a 25 to 30% increase in the United States, the sector is concerned about avocado cultivation in 2027. Poor weather conditions in northern Peru are posing threats to future production, while grape harvests continue normally in the southern part of the country. <span class=\"news-reason\">Alert on weather conditions affecting the future avocado harvest in Peru.</span></div><div class=\"news-source\"><a href=\"https://www.agf.nl/article/9900401/prijs-witte-peruaanse-druiven-30-hoger/\" target=\"_blank\">AGF.nl -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">חששות בנוגע לייצור האבוקדו בפרו בשנת 2027 -- <span class=\"news-date\">09/12/2026 12:13</span></div><div class=\"news-body\">בעוד שמחירי הענבים הלבנים הפרואניים מציגים עלייה של 25% עד 30% בארצות הברית, המגזר מודאג לגבי גידול האבוקדו בשנת 2027. תנאי מזג אוויר קשים בצפון פרו מהווים איום על הייצור העתידי, בעוד שקטיף הענבים נמשך כסדרו בדרום המדינה. <span class=\"news-reason\">התראה על תנאי מזג האוויר המשפיעים על יבול האבוקדו העתידי בפרו.</span></div><div class=\"news-source\"><a href=\"https://www.agf.nl/article/9900401/prijs-witte-peruaanse-druiven-30-hoger/\" target=\"_blank\">AGF.nl -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1796817805_0",
+      "timestamp": "2026-12-09T12:03:25.491002+00:00",
+      "title": "Perspectives de croissance de la production d&#x27;agrumes dans l&#x27;hémisphère nord -- 09/12/2026 12:00",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [],
+      "origins": [
+        "USA"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Perspectives de croissance de la production d&#x27;agrumes dans l&#x27;hémisphère nord -- <span class=\"news-date\">09/12/2026 12:00</span></div><div class=\"news-body\">La World Citrus Organisation (WCO) prévoit une récolte de 29,25 millions de tonnes pour la saison 2026-2027 dans l&#x27;hémisphère nord, marquant une hausse de 10,72 % par rapport à la saison précédente. Ces données préliminaires, issues des associations de la région méditerranéenne et des États-Unis, soulignent une croissance globale malgré des disparités selon les bassins de production. <span class=\"news-reason\">Données chiffrées officielles de la WCO sur les volumes de la campagne d&#x27;agrumes en cours.</span></div><div class=\"news-source\"><a href=\"https://citrusindustry.net/2026/12/09/northern-hemisphere-citrus-production-forecast-issued/\" target=\"_blank\">Citrus Industry -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Growth prospects for citrus production in the Northern Hemisphere -- <span class=\"news-date\">09/12/2026 12:00</span></div><div class=\"news-body\">The World Citrus Organisation (WCO) forecasts a harvest of 29.25 million tonnes for the 2026-2027 season in the Northern Hemisphere, marking a 10.72% increase compared to the previous season. These preliminary data, sourced from associations in the Mediterranean region and the United States, highlight global growth despite disparities across production basins. <span class=\"news-reason\">Official numerical data from the WCO on volumes for the current citrus campaign.</span></div><div class=\"news-source\"><a href=\"https://citrusindustry.net/2026/12/09/northern-hemisphere-citrus-production-forecast-issued/\" target=\"_blank\">Citrus Industry -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים &amp; כמויות</div><div class=\"news-title\">תחזיות צמיחה לייצור הדרים בחצי הכדור הצפוני -- <span class=\"news-date\">09/12/2026 12:00</span></div><div class=\"news-body\">ארגון ההדרים העולמי (WCO) צופה יבול של 29.25 מיליון טונות לעונת 2026-2027 בחצי הכדור הצפוני, המהווה עלייה של 10.72% לעומת העונה הקודמת. נתונים ראשוניים אלה, המגיעים מהתאחדויות באזור הים התיכון ובארצות הברית, מדגישים צמיחה כוללת למרות הבדלים בין אזורי הייצור השונים. <span class=\"news-reason\">נתונים מספריים רשמיים של ה-WCO על כמויות עונת ההדרים הנוכחית.</span></div><div class=\"news-source\"><a href=\"https://citrusindustry.net/2026/12/09/northern-hemisphere-citrus-production-forecast-issued/\" target=\"_blank\">Citrus Industry -- קרא את הכתבה</a></div></div>"
+    },
     {
       "id": "1796812418_1",
       "timestamp": "2026-12-09T10:33:38.787176+00:00",
@@ -98,7 +133,7 @@
     {
       "id": "1796812418_0",
       "timestamp": "2026-12-09T10:33:38.787176+00:00",
-      "title": "Expansion de la gamme d&#x27;agrumes sur le marché belge",
+      "title": "Élargissement de la gamme d&#x27;agrumes sur le marché belge",
       "category": "CONCURRENCE ORIGINES",
       "commercials": [
         "Nadia"
@@ -108,7 +143,7 @@
         "orange"
       ],
       "origins": [],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Expansion de la gamme d&#x27;agrumes sur le marché belge -- <span class=\"news-date\">09/12/2026 06:00</span></div><div class=\"news-body\">La saison des agrumes s&#x27;intensifie chez le grossiste Sebrechts Groenten en Fruit avec l&#x27;arrivée des premières clémentines espagnoles et variétés italiennes. L&#x27;assortiment s&#x27;étendra prochainement aux oranges sanguines et à d&#x27;autres spécialités d&#x27;agrumes pour répondre à la demande hivernale en Belgique. <span class=\"news-reason\">Informations sur le calendrier de campagne et l&#x27;assortiment des agrumes espagnols et italiens en Europe.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9897815/la-gamma-di-agrumi-si-amplia-ma-a-volte-sono-necessarie-un-attenta-selezione-e-alcune-modifiche/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Élargissement de la gamme d&#x27;agrumes sur le marché belge -- <span class=\"news-date\">09/12/2026 06:00</span></div><div class=\"news-body\">La saison des agrumes s&#x27;intensifie chez le grossiste Sebrechts Groenten en Fruit avec l&#x27;arrivée des premières clémentines espagnoles et variétés italiennes. L&#x27;assortiment s&#x27;étendra prochainement aux oranges sanguines et à d&#x27;autres spécialités d&#x27;agrumes pour répondre à la demande hivernale en Belgique. <span class=\"news-reason\">Informations sur le calendrier de campagne et l&#x27;assortiment des agrumes espagnols et italiens en Europe.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9897815/la-gamma-di-agrumi-si-amplia-ma-a-volte-sono-necessarie-un-attenta-selezione-e-alcune-modifiche/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">COMPETITION ORIGINS</div><div class=\"news-title\">Expansion of the citrus range on the Belgian market -- <span class=\"news-date\">09/12/2026 06:00</span></div><div class=\"news-body\">The citrus season is intensifying at wholesaler Sebrechts Groenten en Fruit with the arrival of the first Spanish clementines and Italian varieties. The assortment will soon expand to blood oranges and other citrus specialties to meet winter demand in Belgium. <span class=\"news-reason\">Information on the campaign calendar and the assortment of Spanish and Italian citrus fruits in Europe.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9897815/la-gamma-di-agrumi-si-amplia-ma-a-volte-sono-necessarie-un-attenta-selezione-e-alcune-modifiche/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות ומקורות</div><div class=\"news-title\">הרחבת מגוון פירות ההדר בשוק הבלגי -- <span class=\"news-date\">09/12/2026 06:00</span></div><div class=\"news-body\">עונת פירות ההדר צוברת תאוצה אצל הסיטונאי Sebrechts Groenten en Fruit עם הגעתן של הקלמנטינות הספרדיות הראשונות והזנים האיטלקיים. המבחר יתרחב בקרוב לתפוזי דם ומומחיות פירות הדר אחרות כדי לענות על הביקוש החורפי בבלגיה. <span class=\"news-reason\">מידע על לוח הזמנים של הקמפיין ומבחר פירות ההדר הספרדיים והאיטלקיים באירופה.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9897815/la-gamma-di-agrumi-si-amplia-ma-a-volte-sono-necessarie-un-attenta-selezione-e-alcune-modifiche/\" target=\"_blank\">FreshPlaza IT -- לקריאת הכתבה</a></div></div>"
     },
