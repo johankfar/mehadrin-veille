@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-09T13:37:32.030467+00:00",
-  "article_count": 44,
+  "last_updated": "2026-12-09T15:05:48.310348+00:00",
+  "article_count": 46,
   "attention_points": [
+    {
+      "id": "attention-69a08f6daa212c4e",
+      "article_id": "1796828748_0",
+      "url": "https://www.freshplaza.es/article/9900992/las-inspecciones-de-aguacate-en-michoacan-se-reanudan-tras-breve-pausa-por-protestas/",
+      "source": "FreshPlaza ES",
+      "title": "Reprise des inspections d'avocats mexicains à la",
+      "summary": "Les contrôles reprennent au Michoacán après une suspension due à des protestations locales",
+      "origin_code": "MEX",
+      "origin_label": "Mexique",
+      "published_at": "2026-12-09T15:47:00+01:00",
+      "published_at_source": "rss",
+      "signal_type": "alert",
+      "signal_label": "Alerte",
+      "icon": "alert",
+      "products": [
+        "avocat"
+      ],
+      "age_hours": 0
+    },
     {
       "id": "attention-498f15331c212a29",
       "article_id": "1796823452_3",
@@ -19,7 +38,7 @@
       "products": [
         "mandarine"
       ],
-      "age_hours": 0
+      "age_hours": 2
     },
     {
       "id": "attention-f201fb836388c47e",
@@ -38,7 +57,7 @@
       "products": [
         "orange"
       ],
-      "age_hours": 0
+      "age_hours": 2
     },
     {
       "id": "attention-77b72f85b2be42e5",
@@ -55,29 +74,45 @@
       "signal_label": "Disponibilité",
       "icon": "availability",
       "products": [],
-      "age_hours": 0
-    },
-    {
-      "id": "attention-658b9030f7041c1c",
-      "article_id": "1796823452_0",
-      "url": "https://fyh.es/republica-dominicana-suspende-hasta-febrero-envio-de-algunas-variedades-de-mango-a-la-ue/",
-      "source": "Frutas y Hortalizas",
-      "title": "République Dominicaine suspend ses exportations de mangues",
-      "summary": "La République Dominicaine a annoncé la suspension de l'envoi de certaines variétés de mangues.",
-      "origin_code": "DOM",
-      "origin_label": "Republique dominicaine",
-      "published_at": "2026-12-09T08:00:51+00:00",
-      "published_at_source": "rss",
-      "signal_type": "alert",
-      "signal_label": "Alerte",
-      "icon": "alert",
-      "products": [
-        "mango"
-      ],
-      "age_hours": 5
+      "age_hours": 2
     }
   ],
   "articles": [
+    {
+      "id": "1796828748_1",
+      "timestamp": "2026-12-09T15:05:48.310348+00:00",
+      "title": "Les exportateurs grecs d&#x27;agrumes confrontés à des prix décevants -- 09/12/2026 13:28",
+      "category": "ALERTES SUPPLY",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [],
+      "origins": [
+        "GRC"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Les exportateurs grecs d&#x27;agrumes confrontés à des prix décevants -- <span class=\"news-date\">09/12/2026 13:28</span></div><div class=\"news-body\">La saison des agrumes en Grèce pâtit d&#x27;un temps chaud et pluvieux en novembre, entraînant une demande atone et des prix bas pour tous les calibres, malgré un début de campagne optimiste. <span class=\"news-reason\">Information sur la situation de marché et les prix d&#x27;un pays concurrent clé pour les agrumes.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9900944/greek-citrus-exporter-reports-disappointing-prices-across-all-sizes-and-qualities/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Greek citrus exporters facing disappointing prices -- <span class=\"news-date\">09/12/2026 13:28</span></div><div class=\"news-body\">The citrus season in Greece is suffering from warm and rainy weather in November, leading to sluggish demand and low prices for all sizes, despite an optimistic start to the campaign. <span class=\"news-reason\">Information on the market situation and prices of a key competitor country for citrus fruits.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9900944/greek-citrus-exporter-reports-disappointing-prices-across-all-sizes-and-qualities/\" target=\"_blank\">FreshPlaza -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">יצואני הדרים יווניים מתמודדים עם מחירים מאכזבים -- <span class=\"news-date\">09/12/2026 13:28</span></div><div class=\"news-body\">עונת ההדרים ביוון סובלת ממזג אוויר חם וגשום בנובמבר, מה שמוביל לביקוש חלש ומחירים נמוכים לכל הגדלים, למרות תחילת עונה אופטימית. <span class=\"news-reason\">מידע על מצב השוק והמחירים של מדינה מתחרה מרכזית בתחום ההדרים.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9900944/greek-citrus-exporter-reports-disappointing-prices-across-all-sizes-and-qualities/\" target=\"_blank\">FreshPlaza -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1796828748_0",
+      "timestamp": "2026-12-09T15:05:48.310348+00:00",
+      "title": "Reprise des inspections d&#x27;avocats mexicains à la suite des mouvements de protestation",
+      "category": "ALERTES SUPPLY",
+      "commercials": [
+        "Ophélie"
+      ],
+      "products": [
+        "avocat"
+      ],
+      "origins": [
+        "MEX",
+        "USA"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Reprise des inspections d&#x27;avocats mexicains à la suite des mouvements de protestation -- <span class=\"news-date\">09/12/2026 15:47</span></div><div class=\"news-body\">Le Département de l&#x27;Agriculture des États-Unis (USDA) a repris les inspections d&#x27;avocats dans le Michoacán, au Mexique, après une brève suspension due à des blocages routiers organisés par des producteurs réclamant de meilleurs prix. <span class=\"news-reason\">Information logistique sur une origine majeure de l&#x27;avocat impactant les flux de marché.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9900992/las-inspecciones-de-aguacate-en-michoacan-se-reanudan-tras-breve-pausa-por-protestas/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Mexican avocado inspections resume following protest movements -- <span class=\"news-date\">09/12/2026 15:47</span></div><div class=\"news-body\">The United States Department of Agriculture (USDA) has resumed avocado inspections in Michoacán, Mexico, after a brief suspension due to road blockades organized by producers demanding better prices. <span class=\"news-reason\">Logistics information on a major avocado origin impacting market flows.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9900992/las-inspecciones-de-aguacate-en-michoacan-se-reanudan-tras-breve-pausa-por-protestas/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">חידוש בדיקות האבוקדו המקסיקני בעקבות פעולות המחאה -- <span class=\"news-date\">09/12/2026 15:47</span></div><div class=\"news-body\">מחלקת החקלאות של ארצות הברית (USDA) חידשה את בדיקות האבוקדו במיצ'ואקאן, מקסיקו, לאחר השעיה קצרה עקב חסימות כבישים שאורגנו על ידי מגדלים הדורשים מחירים טובים יותר. <span class=\"news-reason\">מידע לוגיסטי על מקור עיקרי של אבוקדו המשפיע על זרימת השוק.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9900992/las-inspecciones-de-aguacate-en-michoacan-se-reanudan-tras-breve-pausa-por-protestas/\" target=\"_blank\">FreshPlaza ES -- קרא את הכתבה</a></div></div>"
+    },
     {
       "id": "1796823452_7",
       "timestamp": "2026-12-09T13:37:32.030467+00:00",
