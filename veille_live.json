@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-10T07:33:15.225206+00:00",
-  "article_count": 52,
+  "last_updated": "2026-12-10T09:03:44.151304+00:00",
+  "article_count": 54,
   "attention_points": [
+    {
+      "id": "attention-4d0d1b81af1ead5e",
+      "article_id": "1796893424_1",
+      "url": "https://revistamercados.com/la-naranja-egipcia-gana-terreno-en-la-ue-con-un-257-mas-de-importaciones/",
+      "source": "Revista Mercados",
+      "title": "L'orange égyptienne renforce sa présence en Europe malgré",
+      "summary": "Les volumes importés augmentent tandis que la valeur moyenne unitaire diminue fortement",
+      "origin_code": "EGY",
+      "origin_label": "Égypte",
+      "published_at": "2026-12-10T06:50:36+00:00",
+      "published_at_source": "rss",
+      "signal_type": "price",
+      "signal_label": "Prix",
+      "icon": "price",
+      "products": [
+        "orange"
+      ],
+      "age_hours": 2
+    },
     {
       "id": "attention-b8149c67c5ec3b6f",
       "article_id": "1796887995_1",
@@ -19,7 +38,7 @@
       "products": [
         "avocat"
       ],
-      "age_hours": 0
+      "age_hours": 2
     },
     {
       "id": "attention-ac55ecf24a7ca495",
@@ -38,14 +57,14 @@
       "products": [
         "sweet_potato"
       ],
-      "age_hours": 1
+      "age_hours": 3
     },
     {
       "id": "attention-69a08f6daa212c4e",
       "article_id": "1796828748_0",
       "url": "https://www.freshplaza.es/article/9900992/las-inspecciones-de-aguacate-en-michoacan-se-reanudan-tras-breve-pausa-por-protestas/",
       "source": "FreshPlaza ES",
-      "title": "Mexique : : reprise des inspections d'avocats",
+      "title": "Reprise des inspections d'avocats à la",
       "summary": "Les contrôles reprennent au Michoacán après une suspension due à des protestations locales",
       "origin_code": "MEX",
       "origin_label": "Mexique",
@@ -57,29 +76,64 @@
       "products": [
         "avocat"
       ],
-      "age_hours": 16
-    },
-    {
-      "id": "attention-498f15331c212a29",
-      "article_id": "1796823452_3",
-      "url": "https://www.freshplaza.fr/article/9898919/cette-annee-nous-avons-exporte-pres-de-25-de-mandarines-en-moins-car-nous-nous-sommes-davantage-concentres-sur-la-qualite/",
-      "source": "FreshPlaza FR",
-      "title": "Chute de 25 % des exportations de mandarines péruviennes",
-      "summary": "L'entreprise annonce une réduction des exportations pour privilégier la qualité des fruits",
-      "origin_code": "PER",
-      "origin_label": "Pérou",
-      "published_at": "2026-12-09T13:58:00+01:00",
-      "published_at_source": "rss",
-      "signal_type": "volume",
-      "signal_label": "Volumes",
-      "icon": "volume",
-      "products": [
-        "mandarine"
-      ],
       "age_hours": 18
     }
   ],
   "articles": [
+    {
+      "id": "1796893424_2",
+      "timestamp": "2026-12-10T09:03:44.151304+00:00",
+      "title": "L&#x27;orange égyptienne gagne des parts de marché au sein de l&#x27;UE grâce à des prix bas",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [
+        "orange"
+      ],
+      "origins": [
+        "EGY"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">L&#x27;orange égyptienne gagne des parts de marché au sein de l&#x27;UE grâce à des prix bas -- <span class=\"news-date\">09/12/2026 15:47</span></div><div class=\"news-body\">De janvier à septembre 2026, les importations d&#x27;oranges égyptiennes dans l&#x27;UE ont atteint 430 310 tonnes, soit une augmentation de 25,7 % (+88 100 tonnes) par rapport à 2025. Cette hausse s&#x27;accompagne d&#x27;une baisse des prix de 13,2 % sur le marché européen. <span class=\"news-reason\">Concerne les agrumes (orange), origine Egypte (concurrent clé), marché UE, avec des chiffres précis de volumes et prix.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9900979/la-naranja-egipcia-gana-cuota-en-la-ue-con-precios-un-13-2-mas-bajos/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">The Egyptian orange gains market share within the EU thanks to low prices -- <span class=\"news-date\">09/12/2026 15:47</span></div><div class=\"news-body\">From January to September 2026, Egyptian orange imports into the EU reached 430,310 tons, an increase of 25.7% (+88,100 tons) compared to 2025. This rise is accompanied by a 13.2% drop in prices on the European market. <span class=\"news-reason\">Concerns citrus fruits (orange), origin Egypt (key competitor), EU market, with precise volume and price figures.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9900979/la-naranja-egipcia-gana-cuota-en-la-ue-con-precios-un-13-2-mas-bajos/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">התפוז המצרי כובש נתחי שוק באיחוד האירופי הודות למחירים נמוכים -- <span class=\"news-date\">09/12/2026 15:47</span></div><div class=\"news-body\">בין ינואר לספטמבר 2026, יבוא התפוזים המצריים לאיחוד האירופי הגיע ל-430,310 טון, עלייה של 25.7% (88,100+ טון) בהשוואה ל-2025. עלייה זו מלווה בירידת מחירים של 13.2% בשוק האירופי. <span class=\"news-reason\">עוסק בפירות הדר (תפוז), מקור מצרים (מתחרה מרכזי), שוק האיחוד האירופי, עם נתונים מדויקים על כמויות ומחירים.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9900979/la-naranja-egipcia-gana-cuota-en-la-ue-con-precios-un-13-2-mas-bajos/\" target=\"_blank\">FreshPlaza ES -- לקריאת המאמר</a></div></div>"
+    },
+    {
+      "id": "1796893424_1",
+      "timestamp": "2026-12-10T09:03:44.151304+00:00",
+      "title": "L&#x27;orange égyptienne renforce sa présence en Europe malgré une baisse de valeur -- 10/12/2026 06:50",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [
+        "orange"
+      ],
+      "origins": [
+        "EGY"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">L&#x27;orange égyptienne renforce sa présence en Europe malgré une baisse de valeur -- <span class=\"news-date\">10/12/2026 06:50</span></div><div class=\"news-body\">De janvier à septembre, les importations d&#x27;oranges égyptiennes dans l&#x27;Union européenne ont progressé de 25,7 % en volume. Cette croissance s&#x27;accompagne d&#x27;une diminution de la valeur moyenne à l&#x27;entrée sur le marché. Cette situation inquiète les producteurs espagnols de Valence face à la compétitivité accrue de cette origine concurrente sur le segment des agrumes. <span class=\"news-reason\">L&#x27;article fournit des chiffres précis sur l&#x27;augmentation des volumes d&#x27;exportation d&#x27;oranges égyptiennes vers l&#x27;UE et la baisse des prix, impactant la concurrence pour Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://revistamercados.com/la-naranja-egipcia-gana-terreno-en-la-ue-con-un-257-mas-de-importaciones/\" target=\"_blank\">Revista Mercados -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">The Egyptian orange strengthens its presence in Europe despite a decrease in value -- <span class=\"news-date\">10/12/2026 06:50</span></div><div class=\"news-body\">From January to September, Egyptian orange imports into the European Union grew by 25.7% in volume. This growth is accompanied by a decrease in the average value at market entry. This situation worries Spanish producers in Valencia given the increased competitiveness of this competing origin in the citrus segment. <span class=\"news-reason\">The article provides precise figures on the increase in Egyptian orange export volumes to the EU and the drop in prices, impacting competition for Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://revistamercados.com/la-naranja-egipcia-gana-terreno-en-la-ue-con-un-257-mas-de-importaciones/\" target=\"_blank\">Revista Mercados -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">התפוז המצרי מחזק את נוכחותו באירופה למרות ירידה בערך -- <span class=\"news-date\">10/12/2026 06:50</span></div><div class=\"news-body\">מינואר עד ספטמבר, יבוא התפוזים המצריים לאיחוד האירופי עלה ב-25.7% בכמות. צמיחה זו מלווה בירידה בערך הממוצע בכניסה לשוק. מצב זה מדאיג את המגדלים הספרדים בוולנסיה נוכח התחרותיות הגוברת של מקור מתחרה זה במגזר פירות ההדר. <span class=\"news-reason\">המאמר מספק נתונים מדויקים על העלייה בכמויות היצוא של תפוזים מצריים לאיחוד האירופי ועל ירידת המחירים, המשפיעה על התחרות עבור מהדרין.</span></div><div class=\"news-source\"><a href=\"https://revistamercados.com/la-naranja-egipcia-gana-terreno-en-la-ue-con-un-257-mas-de-importaciones/\" target=\"_blank\">Revista Mercados -- לקריאת המאמר</a></div></div>"
+    },
+    {
+      "id": "1796893424_0",
+      "timestamp": "2026-12-10T09:03:44.151304+00:00",
+      "title": "Progression des importations d&#x27;oranges égyptiennes vers l&#x27;UE en 2026 -- 10/12/2026 02:28",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [
+        "orange"
+      ],
+      "origins": [
+        "EGY"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Progression des importations d&#x27;oranges égyptiennes vers l&#x27;UE en 2026 -- <span class=\"news-date\">10/12/2026 02:28</span></div><div class=\"news-body\">Entre janvier et septembre 2026, l&#x27;Union européenne a importé 430 310 tonnes d&#x27;oranges douces d&#x27;Égypte, soit une hausse de 25,7 %. Malgré cette augmentation des volumes, la valeur moyenne à l&#x27;entrée sur le marché européen a diminué de 13,2 % par rapport à l&#x27;année précédente. <span class=\"news-reason\">Article contenant des chiffres précis de volumes et de prix pour un produit Mehadrin (orange) et une origine concurrente (Egypte) vers le marché européen.</span></div><div class=\"news-source\"><a href=\"https://www.agrodigital.com/2026/12/10/importaciones-naranja-egipcia-ue/\" target=\"_blank\">Agrodigital -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Progression of Egyptian orange imports to the EU in 2026 -- <span class=\"news-date\">10/12/2026 02:28</span></div><div class=\"news-body\">Between January and September 2026, the European Union imported 430,310 tons of sweet oranges from Egypt, representing an increase of 25.7%. Despite this increase in volumes, the average value at entry into the European market decreased by 13.2% compared to the previous year. <span class=\"news-reason\">Article containing precise volume and price figures for a Mehadrin product (orange) and a competing origin (Egypt) to the European market.</span></div><div class=\"news-source\"><a href=\"https://www.agrodigital.com/2026/12/10/importaciones-naranja-egipcia-ue/\" target=\"_blank\">Agrodigital -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">עלייה ביבוא תפוזים מצריים לאיחוד האירופי בשנת 2026 -- <span class=\"news-date\">10/12/2026 02:28</span></div><div class=\"news-body\">בין ינואר לספטמבר 2026, האיחוד האירופי ייבא 430,310 טון תפוזים מתוקים ממצרים, עלייה של 25.7%. למרות העלייה בכמויות, הערך הממוצע בכניסה לשוק האירופי ירד ב-13.2% בהשוואה לשנה הקודמת. <span class=\"news-reason\">המאמר כולל נתונים מדויקים על כמויות ומחירים עבור מוצר מהדרין (תפוז) ומקור מתחרה (מצרים) לשוק האירופי.</span></div><div class=\"news-source\"><a href=\"https://www.agrodigital.com/2026/12/10/importaciones-naranja-egipcia-ue/\" target=\"_blank\">Agrodigital -- לקריאת המאמר</a></div></div>"
+    },
     {
       "id": "1796887995_1",
       "timestamp": "2026-12-10T07:33:15.225206+00:00",
@@ -117,7 +171,7 @@
     {
       "id": "1796882690_2",
       "timestamp": "2026-12-10T06:04:50.478326+00:00",
-      "title": "Le prix des oranges Navelina grecques chute à 0,20 euro le kilo",
+      "title": "Le cours de l&#x27;orange Navelina grecque chute à 0,20 euro le kilo",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Nadia"
@@ -128,14 +182,14 @@
       "origins": [
         "GRC"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Le prix des oranges Navelina grecques chute à 0,20 euro le kilo -- <span class=\"news-date\">09/12/2026 10:03</span></div><div class=\"news-body\">Le marché grec de l&#x27;orange fait face à d&#x27;importantes difficultés, avec des prix pour la variété Navelina qui sont tombés à 0,20 euro par kilo au champ. Cette baisse tarifaire ne suffit pas à stimuler la demande, car les fruits ne trouvent preneur ni sur le marché local, ni à l&#x27;exportation. Dans la région d&#x27;Ilia, une part importante de la récolte reste ainsi sur les arbres faute de débouchés commerciaux. <span class=\"news-reason\">Contient une cotation tarifaire précise pour un produit concurrent en saison et analyse la situation du marché.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9900693/griechische-navelinas-sind-auf-0-20-eur-kg-am-baum-gefallen-bleiben-aber-ungepfluckt/\" target=\"_blank\">FreshPlaza DE -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Le cours de l&#x27;orange Navelina grecque chute à 0,20 euro le kilo -- <span class=\"news-date\">09/12/2026 10:03</span></div><div class=\"news-body\">Le marché grec de l&#x27;orange fait face à d&#x27;importantes difficultés, avec des prix pour la variété Navelina qui sont tombés à 0,20 euro par kilo au champ. Cette baisse tarifaire ne suffit pas à stimuler la demande, car les fruits ne trouvent preneur ni sur le marché local, ni à l&#x27;exportation. Dans la région d&#x27;Ilia, une part importante de la récolte reste ainsi sur les arbres faute de débouchés commerciaux. <span class=\"news-reason\">Contient une cotation tarifaire précise pour un produit concurrent en saison et analyse la situation du marché.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9900693/griechische-navelinas-sind-auf-0-20-eur-kg-am-baum-gefallen-bleiben-aber-ungepfluckt/\" target=\"_blank\">FreshPlaza DE -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Price of Greek Navelina oranges drops to 0.20 euros per kilo -- <span class=\"news-date\">09/12/2026 10:03</span></div><div class=\"news-body\">The Greek orange market is facing significant difficulties, with prices for the Navelina variety falling to 0.20 euros per kilo at the field. This price drop is not enough to stimulate demand, as the fruit is not finding buyers on either the local or export markets. In the Ilia region, a significant portion of the harvest remains on the trees due to a lack of commercial outlets. <span class=\"news-reason\">Contains a precise price quote for a competing seasonal product and analyzes the market situation.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9900693/griechische-navelinas-sind-auf-0-20-eur-kg-am-baum-gefallen-bleiben-aber-ungepfluckt/\" target=\"_blank\">FreshPlaza DE -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים &amp; כמויות</div><div class=\"news-title\">מחיר תפוזי הנבלינה היווניים צונח ל-0.20 אירו לקילו -- <span class=\"news-date\">09/12/2026 10:03</span></div><div class=\"news-body\">שוק התפוזים היווני מתמודד עם קשיים משמעותיים, כאשר מחירי זן הנבלינה ירדו ל-0.20 אירו לקילו בשטח. ירידת מחירים זו אינה מספיקה כדי לעורר את הביקוש, שכן הפירות אינם מוצאים קונים לא בשוק המקומי ולא לייצוא. באזור איליה, חלק נכבד מהיבול נותר על העצים בשל היעדר אפיקי שיווק. <span class=\"news-reason\">מכיל הצעת מחיר מדויקת למוצר מתחרה בעונה ומנתח את מצב השוק.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9900693/griechische-navelinas-sind-auf-0-20-eur-kg-am-baum-gefallen-bleiben-aber-ungepfluckt/\" target=\"_blank\">FreshPlaza DE -- לקריאת הכתבה</a></div></div>"
     },
     {
       "id": "1796882690_1",
       "timestamp": "2026-12-10T06:04:50.478326+00:00",
-      "title": "Clôture de campagne et enjeux pour les agrumes argentins",
+      "title": "Fin de campagne et enjeux pour les agrumes argentins",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Nadia"
@@ -144,7 +198,7 @@
       "origins": [
         "ARG"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Clôture de campagne et enjeux pour les agrumes argentins -- <span class=\"news-date\">10/12/2026 06:05</span></div><div class=\"news-body\">La saison 2026 dans le nord-est de l&#x27;Argentine se termine avec des volumes potentiellement supérieurs de 10 % par rapport à l&#x27;année dernière. Malgré les gelées de 2025 et des tempêtes violentes, la production est restée stable. Cependant, les exportateurs font face à des coûts logistiques élevés, des droits de douane et une pression sur la rentabilité lors des exportations vers l&#x27;Europe. <span class=\"news-reason\">Fournit des informations sur les volumes (+10 %) et les défis logistiques d&#x27;une origine concurrente sur le marché européen.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9897956/dazi-logistica-e-costi-le-sfide-nell-esportazione-di-agrumi-dal-nord-est-dell-argentina/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Fin de campagne et enjeux pour les agrumes argentins -- <span class=\"news-date\">10/12/2026 06:05</span></div><div class=\"news-body\">La saison 2026 dans le nord-est de l&#x27;Argentine se termine avec des volumes potentiellement supérieurs de 10 % par rapport à l&#x27;année dernière. Malgré les gelées de 2025 et des tempêtes violentes, la production est restée stable. Cependant, les exportateurs font face à des coûts logistiques élevés, des droits de douane et une pression sur la rentabilité lors des exportations vers l&#x27;Europe. <span class=\"news-reason\">Fournit des informations sur les volumes (+10 %) et les défis logistiques d&#x27;une origine concurrente sur le marché européen.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9897956/dazi-logistica-e-costi-le-sfide-nell-esportazione-di-agrumi-dal-nord-est-dell-argentina/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">End of season and challenges for Argentine citrus -- <span class=\"news-date\">10/12/2026 06:05</span></div><div class=\"news-body\">The 2026 season in Northeast Argentina is ending with volumes potentially 10% higher than last year. Despite the 2025 frosts and violent storms, production has remained stable. However, exporters are facing high logistical costs, customs duties, and pressure on profitability when exporting to Europe. <span class=\"news-reason\">Provides information on volumes (+10%) and logistical challenges of a competing origin on the European market.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9897956/dazi-logistica-e-costi-le-sfide-nell-esportazione-di-agrumi-dal-nord-est-dell-argentina/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים &amp; כמויות</div><div class=\"news-title\">סוף עונה ואתגרים עבור פירות ההדר מארגנטינה -- <span class=\"news-date\">10/12/2026 06:05</span></div><div class=\"news-body\">עונת 2026 בצפון-מזרח ארגנטינה מסתיימת עם כמויות פוטנציאליות הגבוהות ב-10% לעומת אשתקד. למרות הקרה של 2025 וסופות עזות, הייצור נותר יציב. עם זאת, היצואנים מתמודדים עם עלויות לוגיסטיות גבוהות, מכסים ולחץ על הרווחיות בעת ייצוא לאירופה. <span class=\"news-reason\">מספק מידע על כמויות (+10%) ואתגרים לוגיסטיים של מקור מתחרה בשוק האירופי.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9897956/dazi-logistica-e-costi-le-sfide-nell-esportazione-di-agrumi-dal-nord-est-dell-argentina/\" target=\"_blank\">FreshPlaza IT -- לקריאת הכתבה</a></div></div>"
     },
@@ -263,7 +317,7 @@
     {
       "id": "1796828748_0",
       "timestamp": "2026-12-09T15:05:48.310348+00:00",
-      "title": "Mexique : reprise des inspections d&#x27;avocats suite aux mouvements de protestation",
+      "title": "Mexique : reprise des inspections d&#x27;avocats à la suite des mouvements de protestation",
       "category": "ALERTES SUPPLY",
       "commercials": [
         "Ophélie"
@@ -275,7 +329,7 @@
         "MEX",
         "USA"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Mexique : reprise des inspections d&#x27;avocats suite aux mouvements de protestation -- <span class=\"news-date\">09/12/2026 15:47</span></div><div class=\"news-body\">Le Département de l&#x27;Agriculture des États-Unis (USDA) a repris les inspections d&#x27;avocats dans le Michoacán, au Mexique, après une brève suspension due à des blocages routiers organisés par des producteurs réclamant de meilleurs prix. <span class=\"news-reason\">Information logistique sur une origine majeure de l&#x27;avocat impactant les flux de marché.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9900992/las-inspecciones-de-aguacate-en-michoacan-se-reanudan-tras-breve-pausa-por-protestas/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Mexique : reprise des inspections d&#x27;avocats à la suite des mouvements de protestation -- <span class=\"news-date\">09/12/2026 15:47</span></div><div class=\"news-body\">Le Département de l&#x27;Agriculture des États-Unis (USDA) a repris les inspections d&#x27;avocats dans le Michoacán, au Mexique, après une brève suspension due à des blocages routiers organisés par des producteurs réclamant de meilleurs prix. <span class=\"news-reason\">Information logistique sur une origine majeure de l&#x27;avocat impactant les flux de marché.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9900992/las-inspecciones-de-aguacate-en-michoacan-se-reanudan-tras-breve-pausa-por-protestas/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Mexican avocado inspections resume following protest movements -- <span class=\"news-date\">09/12/2026 15:47</span></div><div class=\"news-body\">The United States Department of Agriculture (USDA) has resumed avocado inspections in Michoacán, Mexico, after a brief suspension due to road blockades organized by producers demanding better prices. <span class=\"news-reason\">Logistics information on a major avocado origin impacting market flows.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9900992/las-inspecciones-de-aguacate-en-michoacan-se-reanudan-tras-breve-pausa-por-protestas/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">חידוש בדיקות האבוקדו המקסיקני בעקבות פעולות המחאה -- <span class=\"news-date\">09/12/2026 15:47</span></div><div class=\"news-body\">מחלקת החקלאות של ארצות הברית (USDA) חידשה את בדיקות האבוקדו במיצ'ואקאן, מקסיקו, לאחר השעיה קצרה עקב חסימות כבישים שאורגנו על ידי מגדלים הדורשים מחירים טובים יותר. <span class=\"news-reason\">מידע לוגיסטי על מקור עיקרי של אבוקדו המשפיע על זרימת השוק.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9900992/las-inspecciones-de-aguacate-en-michoacan-se-reanudan-tras-breve-pausa-por-protestas/\" target=\"_blank\">FreshPlaza ES -- קרא את הכתבה</a></div></div>"
     },
@@ -709,7 +763,7 @@
     {
       "id": "1796655822_3",
       "timestamp": "2026-12-07T15:03:42.418351+00:00",
-      "title": "Mexique : Grève illimitée des producteurs d&#x27;avocats du Michoacán",
+      "title": "Mexique : grève illimitée des producteurs d&#x27;avocats du Michoacán",
       "category": "ALERTES SUPPLY",
       "commercials": [
         "Ophélie"
@@ -720,7 +774,7 @@
       "origins": [
         "MEX"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Mexique : Grève illimitée des producteurs d&#x27;avocats du Michoacán -- <span class=\"news-date\">07/12/2026 15:25</span></div><div class=\"news-body\">Les Producteurs Unis de l&#x27;Avocat de Michoacán (PUAM) ont lancé une grève illimitée à partir du 7 décembre 2026. Ce mouvement suspend les récoltes dans plusieurs régions pour protester contre les prix de commercialisation jugés trop bas et le manque de réponse des autorités. <span class=\"news-reason\">Alerte sur la disponibilité d&#x27;un produit phare (avocat) en raison d&#x27;un arrêt des récoltes dans une origine majeure.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9900271/productores-de-aguacate-de-michoacan-convocan-paro-indefinido-de-cortes/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Mexique : grève illimitée des producteurs d&#x27;avocats du Michoacán -- <span class=\"news-date\">07/12/2026 15:25</span></div><div class=\"news-body\">Les Producteurs Unis de l&#x27;Avocat de Michoacán (PUAM) ont lancé une grève illimitée à partir du 7 décembre 2026. Ce mouvement suspend les récoltes dans plusieurs régions pour protester contre les prix de commercialisation jugés trop bas et le manque de réponse des autorités. <span class=\"news-reason\">Alerte sur la disponibilité d&#x27;un produit phare (avocat) en raison d&#x27;un arrêt des récoltes dans une origine majeure.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9900271/productores-de-aguacate-de-michoacan-convocan-paro-indefinido-de-cortes/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Mexico: indefinite strike by avocado producers in Michoacán -- <span class=\"news-date\">07/12/2026 15:25</span></div><div class=\"news-body\">The United Avocado Producers of Michoacán (PUAM) launched an indefinite strike starting December 7, 2026. This movement suspends harvests in several regions to protest against marketing prices deemed too low and the lack of response from the authorities. <span class=\"news-reason\">Alert on the availability of a flagship product (avocado) due to a harvest halt in a major origin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9900271/productores-de-aguacate-de-michoacan-convocan-paro-indefinido-de-cortes/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">מקסיקו: שביתה ללא הגבלת זמן של מגדלי האבוקדו במיצ&#x27;ואקאן -- <span class=\"news-date\">07/12/2026 15:25</span></div><div class=\"news-body\">ארגון מגדלי האבוקדו המאוחדים של מיצ&#x27;ואקאן (PUAM) פתח בשביתה ללא הגבלת זמן החל מה-7 בדצמבר 2026. מהלך זה משעה את הקטיף במספר אזורים במחאה על מחירי השיווק הנחשבים לנמוכים מדי ועל חוסר התגובה מצד הרשויות. <span class=\"news-reason\">התראה על זמינות מוצר דגל (אבוקדו) עקב הפסקת הקטיף במקור אספקה מרכזי.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9900271/productores-de-aguacate-de-michoacan-convocan-paro-indefinido-de-cortes/\" target=\"_blank\">FreshPlaza ES -- קרא את הכתבה</a></div></div>"
     },
@@ -950,22 +1004,6 @@
       "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Allemagne : hausse du prix des petits agrumes pour la Saint-Nicolas -- <span class=\"news-date\">07/12/2026 10:00</span></div><div class=\"news-body\">Selon les experts de l&#x27;AMI, les prix à la consommation pour les agrumes de type petits fruits sont en hausse cette année en Allemagne. Cette analyse se base sur les prix moyens pratiqués et les tarifs promotionnels relevés pour la période de la Saint-Nicolas, rendant la composition du plateau traditionnel plus coûteuse que les années précédentes. <span class=\"news-reason\">L&#x27;article traite de l&#x27;évolution des prix à la consommation des petits agrumes (Easy Peelers) en saison sur le marché allemand.</span></div><div class=\"news-source\"><a href=\"https://www.fruchthandel.de/news/aepfel-und-easy-peeler-machen-nikolaus-teller-etwas-teurer\" target=\"_blank\">Fruchthandel -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Germany: price increase for small citrus fruits for Saint Nicholas Day -- <span class=\"news-date\">07/12/2026 10:00</span></div><div class=\"news-body\">According to AMI experts, consumer prices for small citrus fruits are on the rise this year in Germany. This analysis is based on the average prices and promotional rates recorded for the Saint Nicholas period, making the composition of the traditional platter more expensive than in previous years. <span class=\"news-reason\">The article discusses the evolution of consumer prices for seasonal small citrus fruits (Easy Peelers) on the German market.</span></div><div class=\"news-source\"><a href=\"https://www.fruchthandel.de/news/aepfel-und-easy-peeler-machen-nikolaus-teller-etwas-teurer\" target=\"_blank\">Fruchthandel -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">גרמניה: עלייה במחירי פירות הדר קטנים לכבוד יום ניקולאוס הקדוש -- <span class=\"news-date\">07/12/2026 10:00</span></div><div class=\"news-body\">לפי מומחי AMI, המחירים לצרכן עבור פירות הדר קטנים נמצאים בעלייה השנה בגרמניה. ניתוח זה מתבסס על המחירים הממוצעים ומחירי המבצע שנרשמו בתקופת יום ניקולאוס הקדוש, מה שהופך את הרכב המגש המסורתי ליקר יותר מאשר בשנים קודמות. <span class=\"news-reason\">הכתבה עוסקת בהתפתחות המחירים לצרכן של פירות הדר קטנים (Easy Peelers) בעונה בשוק הגרמני.</span></div><div class=\"news-source\"><a href=\"https://www.fruchthandel.de/news/aepfel-und-easy-peeler-machen-nikolaus-teller-etwas-teurer\" target=\"_blank\">Fruchthandel -- לקריאת הכתבה</a></div></div>"
-    },
-    {
-      "id": "1796634128_0",
-      "timestamp": "2026-12-07T09:02:08.570956+00:00",
-      "title": "Alignement des limites de résidus britanniques sur les normes européennes -- 07/12/2026 09:01",
-      "category": "CONCURRENCE ORIGINES",
-      "commercials": [
-        "Nadia"
-      ],
-      "products": [],
-      "origins": [
-        "MAR"
-      ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Alignement des limites de résidus britanniques sur les normes européennes -- <span class=\"news-date\">07/12/2026 09:01</span></div><div class=\"news-body\">Le Royaume-Uni harmonisera ses limites maximales de résidus avec la réglementation européenne à partir de mars 2028. Ce changement réglementaire simplifiera les exportations d&#x27;agrumes marocains vers le marché britannique en imposant une grille sanitaire unique et des contrôles phytosanitaires calqués sur le modèle de Bruxelles. <span class=\"news-reason\">L&#x27;article traite de la réglementation phytosanitaire (LMR) impactant l&#x27;exportation d&#x27;agrumes du Maroc vers le Royaume-Uni.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/au-royaume-uni-les-lmr-europeennes-sappliqueront-des-mars-2028/\" target=\"_blank\">AgriMaroc -- Lire l article</a></div></div>",
-      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">Alignment of British residue limits with European standards -- <span class=\"news-date\">07/12/2026 09:01</span></div><div class=\"news-body\">The United Kingdom will harmonize its maximum residue limits with European regulations starting in March 2028. This regulatory change will simplify Moroccan citrus exports to the British market by imposing a single sanitary grid and phytosanitary controls modeled on the Brussels framework. <span class=\"news-reason\">The article discusses phytosanitary regulations (MRL) impacting citrus exports from Morocco to the United Kingdom.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/au-royaume-uni-les-lmr-europeennes-sappliqueront-des-mars-2028/\" target=\"_blank\">AgriMaroc -- Read the article</a></div></div>",
-      "content_he": "<div class=\"news-item\" dir=\"rtl\"><div class=\"news-cat\">תחרות ומקורות</div><div class=\"news-title\">התאמת גבולות השאריות הבריטיים לתקנים האירופיים -- <span class=\"news-date\">07/12/2026 09:01</span></div><div class=\"news-body\">בריטניה תתאים את גבולות השאריות המרביים שלה לתקנות האירופיות החל ממרץ 2028. שינוי רגולטורי זה יפשט את יצוא פירות ההדר המרוקאים לשוק הבריטי על ידי החלת מערך סניטרי אחיד ובדיקות פיטוסניטריות המבוססות על המודל של בריסל. <span class=\"news-reason\">המאמר עוסק ברגולציה הפיטוסניטרית (MRL) המשפיעה על יצוא פירות הדר ממרוקו לבריטניה.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/au-royaume-uni-les-lmr-europeennes-sappliqueront-des-mars-2028/\" target=\"_blank\">AgriMaroc -- קרא את הכתבה</a></div></div>"
     }
   ]
 }
