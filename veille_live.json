@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-10T15:06:38.294966+00:00",
-  "article_count": 52,
+  "last_updated": "2026-12-10T16:35:45.860752+00:00",
+  "article_count": 53,
   "attention_points": [
     {
       "id": "attention-baddf445916faae8",
@@ -19,14 +19,14 @@
       "products": [
         "mandarine"
       ],
-      "age_hours": 0
+      "age_hours": 1
     },
     {
       "id": "attention-b45ab1a4aa71fd6f",
       "article_id": "1796915198_4",
       "url": "https://www.freshplaza.es/article/9901488/michoacan-registra-nuevos-bloqueos-por-las-demandas-de-los-productores-de-aguacate/",
       "source": "FreshPlaza ES",
-      "title": "Michoacán : les producteurs d'avocats bloquent les routes",
+      "title": "Michoacán : les producteurs d’avocats bloquent les axes routiers",
       "summary": "Les producteurs bloquent les routes pour exiger une hausse des prix des fruits",
       "origin_code": "MEX",
       "origin_label": "Mexique",
@@ -38,7 +38,7 @@
       "products": [
         "avocat"
       ],
-      "age_hours": 0
+      "age_hours": 1
     },
     {
       "id": "attention-6478172acc230934",
@@ -55,7 +55,7 @@
       "signal_label": "Alerte",
       "icon": "alert",
       "products": [],
-      "age_hours": 2
+      "age_hours": 3
     },
     {
       "id": "attention-b8149c67c5ec3b6f",
@@ -74,10 +74,27 @@
       "products": [
         "avocat"
       ],
-      "age_hours": 8
+      "age_hours": 10
     }
   ],
   "articles": [
+    {
+      "id": "1796920545_1",
+      "timestamp": "2026-12-10T16:35:45.860752+00:00",
+      "title": "Les exportateurs d&#x27;agrumes égyptiens face à une campagne 2026/2027 complexe -- 10/12/2026 13:45",
+      "category": "ALERTES SUPPLY",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [],
+      "origins": [
+        "EGY",
+        "TUR"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Les exportateurs d&#x27;agrumes égyptiens face à une campagne 2026/2027 complexe -- <span class=\"news-date\">10/12/2026 13:45</span></div><div class=\"news-body\">La saison d&#x27;agrumes 2026/2027 en Égypte s&#x27;annonce difficile en raison des perturbations persistantes en mer Rouge et de la concurrence accrue de la Turquie. Rayan El Sawy, président d&#x27;Egyptian Emirati Import &amp; Export, souligne que ces facteurs géopolitiques et commerciaux pèsent lourdement sur les prévisions d&#x27;exportation pour l&#x27;année à venir. <span class=\"news-reason\">Analyse de la campagne d&#x27;agrumes d&#x27;une origine concurrente majeure (Égypte) mentionnant des risques logistiques et concurrentiels.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9901116/les-exportateurs-egyptiens-d-agrumes-s-attendent-a-une-saison-commercialement-difficile/\" target=\"_blank\">FreshPlaza FR -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Egyptian citrus exporters face a complex 2026/2027 campaign -- <span class=\"news-date\">10/12/2026 13:45</span></div><div class=\"news-body\">The 2026/2027 citrus season in Egypt is expected to be difficult due to persistent disruptions in the Red Sea and increased competition from Turkey. Rayan El Sawy, president of Egyptian Emirati Import &amp; Export, highlights that these geopolitical and commercial factors are weighing heavily on export forecasts for the coming year. <span class=\"news-reason\">Analysis of the citrus campaign from a major competing origin (Egypt) mentioning logistical and competitive risks.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9901116/les-exportateurs-egyptiens-d-agrumes-s-attendent-a-une-saison-commercialement-difficile/\" target=\"_blank\">FreshPlaza FR -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">יצואני ההדרים המצריים ניצבים בפני עונת 2026/2027 מורכבת -- <span class=\"news-date\">10/12/2026 13:45</span></div><div class=\"news-body\">עונת ההדרים 2026/2027 במצרים צפויה להיות קשה בשל שיבושים מתמשכים בים האדום ותחרות גוברת מצד טורקיה. ריאן אל סאווי, נשיא חברת Egyptian Emirati Import &amp; Export, מדגיש כי גורמים גיאופוליטיים ומסחריים אלו מכבידים על תחזיות הייצוא לשנה הקרובה. <span class=\"news-reason\">ניתוח של עונת ההדרים ממקור מתחרה מרכזי (מצרים) המציין סיכונים לוגיסטיים ותחרותיים.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9901116/les-exportateurs-egyptiens-d-agrumes-s-attendent-a-une-saison-commercialement-difficile/\" target=\"_blank\">FreshPlaza FR -- לקריאת הכתבה</a></div></div>"
+    },
     {
       "id": "1796915198_7",
       "timestamp": "2026-12-10T15:06:38.294966+00:00",
@@ -129,7 +146,7 @@
     {
       "id": "1796915198_4",
       "timestamp": "2026-12-10T15:06:38.294966+00:00",
-      "title": "Michoacán : les producteurs d&#x27;avocats bloquent les routes pour exiger une hausse des prix",
+      "title": "Michoacán : les producteurs d’avocats bloquent les axes routiers pour exiger une hausse des prix",
       "category": "ALERTES SUPPLY",
       "commercials": [
         "Ophélie"
@@ -140,7 +157,7 @@
       "origins": [
         "MEX"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Michoacán : les producteurs d&#x27;avocats bloquent les routes pour exiger une hausse des prix -- <span class=\"news-date\">10/12/2026 15:38</span></div><div class=\"news-body\">Les producteurs d&#x27;avocats au Michoacán ont entamé des blocages routiers et des actions de protestation pour réclamer une augmentation du prix d&#x27;achat des fruits. Ces tensions surviennent après l&#x27;échec de plusieurs négociations tarifaires au sein du secteur. <span class=\"news-reason\">Alerte logistique et de prix chez un concurrent majeur (Mexique) impactant la disponibilité mondiale.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9901488/michoacan-registra-nuevos-bloqueos-por-las-demandas-de-los-productores-de-aguacate/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Michoacán : les producteurs d’avocats bloquent les axes routiers pour exiger une hausse des prix -- <span class=\"news-date\">10/12/2026 15:38</span></div><div class=\"news-body\">Les producteurs d&#x27;avocats au Michoacán ont entamé des blocages routiers et des actions de protestation pour réclamer une augmentation du prix d&#x27;achat des fruits. Ces tensions surviennent après l&#x27;échec de plusieurs négociations tarifaires au sein du secteur. <span class=\"news-reason\">Alerte logistique et de prix chez un concurrent majeur (Mexique) impactant la disponibilité mondiale.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9901488/michoacan-registra-nuevos-bloqueos-por-las-demandas-de-los-productores-de-aguacate/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Michoacán: Roadblocks by avocado producers to demand price increases -- <span class=\"news-date\">10/12/2026 15:38</span></div><div class=\"news-body\">Avocado producers in Michoacán have begun road blocks and protest actions to demand an increase in the purchase price of the fruit. These tensions come after the failure of several price negotiations within the sector. <span class=\"news-reason\">Logistics and price alert from a major competitor (Mexico) impacting global availability.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9901488/michoacan-registra-nuevos-bloqueos-por-las-demandas-de-los-productores-de-aguacate/\" target=\"_blank\">FreshPlaza ES -- Read article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">מיצ'ואקאן: חסימות כבישים של מגדלי אבוקדו בדרישה להעלאת מחירים -- <span class=\"news-date\">10/12/2026 15:38</span></div><div class=\"news-body\">מגדלי אבוקדו במיצ'ואקאן החלו בחסימות כבישים ובפעולות מחאה בדרישה להעלאת מחיר הקנייה של הפירות. מתחים אלו נוצרים לאחר כישלון של מספר משא ומתן על תעריפים בענף. <span class=\"news-reason\">התראת לוגיסטיקה ומחירים אצל מתחרה מרכזי (מקסיקו) המשפיעה על הזמינות העולמית.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9901488/michoacan-registra-nuevos-bloqueos-por-las-demandas-de-los-productores-de-aguacate/\" target=\"_blank\">FreshPlaza ES -- קרא את הכתבה</a></div></div>"
     },
@@ -403,7 +420,7 @@
     {
       "id": "1796882690_1",
       "timestamp": "2026-12-10T06:04:50.478326+00:00",
-      "title": "Clôture de campagne et enjeux pour les agrumes argentins",
+      "title": "Fin de campagne et enjeux pour les agrumes argentins",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Nadia"
@@ -412,7 +429,7 @@
       "origins": [
         "ARG"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Clôture de campagne et enjeux pour les agrumes argentins -- <span class=\"news-date\">10/12/2026 06:05</span></div><div class=\"news-body\">La saison 2026 dans le nord-est de l&#x27;Argentine se termine avec des volumes potentiellement supérieurs de 10 % par rapport à l&#x27;année dernière. Malgré les gelées de 2025 et des tempêtes violentes, la production est restée stable. Cependant, les exportateurs font face à des coûts logistiques élevés, des droits de douane et une pression sur la rentabilité lors des exportations vers l&#x27;Europe. <span class=\"news-reason\">Fournit des informations sur les volumes (+10 %) et les défis logistiques d&#x27;une origine concurrente sur le marché européen.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9897956/dazi-logistica-e-costi-le-sfide-nell-esportazione-di-agrumi-dal-nord-est-dell-argentina/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Fin de campagne et enjeux pour les agrumes argentins -- <span class=\"news-date\">10/12/2026 06:05</span></div><div class=\"news-body\">La saison 2026 dans le nord-est de l&#x27;Argentine se termine avec des volumes potentiellement supérieurs de 10 % par rapport à l&#x27;année dernière. Malgré les gelées de 2025 et des tempêtes violentes, la production est restée stable. Cependant, les exportateurs font face à des coûts logistiques élevés, des droits de douane et une pression sur la rentabilité lors des exportations vers l&#x27;Europe. <span class=\"news-reason\">Fournit des informations sur les volumes (+10 %) et les défis logistiques d&#x27;une origine concurrente sur le marché européen.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9897956/dazi-logistica-e-costi-le-sfide-nell-esportazione-di-agrumi-dal-nord-est-dell-argentina/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">End of season and challenges for Argentine citrus -- <span class=\"news-date\">10/12/2026 06:05</span></div><div class=\"news-body\">The 2026 season in Northeast Argentina is ending with volumes potentially 10% higher than last year. Despite the 2025 frosts and violent storms, production has remained stable. However, exporters are facing high logistical costs, customs duties, and pressure on profitability when exporting to Europe. <span class=\"news-reason\">Provides information on volumes (+10%) and logistical challenges of a competing origin on the European market.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9897956/dazi-logistica-e-costi-le-sfide-nell-esportazione-di-agrumi-dal-nord-est-dell-argentina/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים &amp; כמויות</div><div class=\"news-title\">סוף עונה ואתגרים עבור פירות ההדר מארגנטינה -- <span class=\"news-date\">10/12/2026 06:05</span></div><div class=\"news-body\">עונת 2026 בצפון-מזרח ארגנטינה מסתיימת עם כמויות פוטנציאליות הגבוהות ב-10% לעומת אשתקד. למרות הקרה של 2025 וסופות עזות, הייצור נותר יציב. עם זאת, היצואנים מתמודדים עם עלויות לוגיסטיות גבוהות, מכסים ולחץ על הרווחיות בעת ייצוא לאירופה. <span class=\"news-reason\">מספק מידע על כמויות (+10%) ואתגרים לוגיסטיים של מקור מתחרה בשוק האירופי.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9897956/dazi-logistica-e-costi-le-sfide-nell-esportazione-di-agrumi-dal-nord-est-dell-argentina/\" target=\"_blank\">FreshPlaza IT -- לקריאת הכתבה</a></div></div>"
     },
@@ -771,7 +788,7 @@
     {
       "id": "1796796227_2",
       "timestamp": "2026-12-09T06:03:47.185426+00:00",
-      "title": "Italie : Incidence du froid sur les cours des agrumes",
+      "title": "Italie : impact du froid sur les cours des agrumes",
       "category": "CONCURRENCE ORIGINES",
       "commercials": [
         "Nadia"
@@ -780,7 +797,7 @@
       "origins": [
         "ITA"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Italie : Incidence du froid sur les cours des agrumes -- <span class=\"news-date\">09/12/2026 06:00</span></div><div class=\"news-body\">Les prix des agrumes sur les marchés de gros italiens enregistrent une baisse consécutive à l&#x27;arrivée des premières vagues de froid. Cette tendance est surveillée par les services d&#x27;analyse des marchés pour orienter les consommateurs vers des achats de saison plus durables durant la période hivernale. <span class=\"news-reason\">Information sur l&#x27;évolution des prix d&#x27;un produit Mehadrin (agrumes) sur un marché clé (Italie).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899704/prezzi-degli-agrumi-in-calo-con-il-primo-freddo/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Italie : impact du froid sur les cours des agrumes -- <span class=\"news-date\">09/12/2026 06:00</span></div><div class=\"news-body\">Les prix des agrumes sur les marchés de gros italiens enregistrent une baisse consécutive à l&#x27;arrivée des premières vagues de froid. Cette tendance est surveillée par les services d&#x27;analyse des marchés pour orienter les consommateurs vers des achats de saison plus durables durant la période hivernale. <span class=\"news-reason\">Information sur l&#x27;évolution des prix d&#x27;un produit Mehadrin (agrumes) sur un marché clé (Italie).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899704/prezzi-degli-agrumi-in-calo-con-il-primo-freddo/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">COMPETITION ORIGINS</div><div class=\"news-title\">Citrus prices fall in Italy due to cold weather -- <span class=\"news-date\">09/12/2026 06:00</span></div><div class=\"news-body\">Citrus prices on Italian wholesale markets are recording a decline following the arrival of the first cold snaps. This trend is being monitored by market analysis services to guide consumers towards more sustainable seasonal purchases during the winter period. <span class=\"news-reason\">Information on price developments for a Mehadrin product (citrus) in a key market (Italy).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899704/prezzi-degli-agrumi-in-calo-con-il-primo-freddo/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות מקורות</div><div class=\"news-title\">ירידת מחירי ההדרים באיטליה בהשפעת הקור -- <span class=\"news-date\">09/12/2026 06:00</span></div><div class=\"news-body\">מחירי ההדרים בשווקים הסיטונאיים באיטליה רושמים ירידה בעקבות הגעת גלי הקור הראשונים. מגמה זו מנוטרת על ידי שירותי ניתוח השוק כדי להכווין את הצרכנים לרכישות עונתיות בנות-קיימא יותר במהלך תקופת החורף. <span class=\"news-reason\">מידע על התפתחות המחירים של מוצר מהדרין (הדרים) בשוק מרכזי (איטליה).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899704/prezzi-degli-agrumi-in-calo-con-il-primo-freddo/\" target=\"_blank\">FreshPlaza IT -- לקריאת הכתבה</a></div></div>"
     },
