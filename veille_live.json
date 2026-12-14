@@ -1,7 +1,43 @@
 {
-  "last_updated": "2026-12-14T09:03:28.934187+00:00",
-  "article_count": 25,
+  "last_updated": "2026-12-14T10:32:33.569626+00:00",
+  "article_count": 27,
   "attention_points": [
+    {
+      "id": "attention-6f1de56019d6db92",
+      "article_id": "1797244353_1",
+      "url": "https://revistamercados.com/el-sector-citricola-tiene-que-aprender-a-vender-valor-no-solo-kilos/",
+      "source": "Revista Mercados",
+      "title": "Stratégie de valorisation de la filière agrumicole",
+      "summary": "Le secteur doit privilégier la rentabilité commerciale face aux volumes de production vendus",
+      "origin_code": "ESP",
+      "origin_label": "Espagne",
+      "published_at": "2026-12-14T09:58:38+00:00",
+      "published_at_source": "rss",
+      "signal_type": "information",
+      "signal_label": "Information",
+      "icon": "information",
+      "products": [
+        "mandarine"
+      ],
+      "age_hours": 0
+    },
+    {
+      "id": "attention-dfcf5dd3c1015cee",
+      "article_id": "1797244353_0",
+      "url": "https://cagor.net/performance-export-et-structuration-des-agrumes-au-maroc-le-modele-de-la-cooperative-mbrouka/",
+      "source": "CAGOR",
+      "title": "Modèle de performance pour agrumes exportés",
+      "summary": "Une analyse détaille les stratégies de structuration pour les exportations des agrumes produits",
+      "origin_code": "MAR",
+      "origin_label": "Maroc",
+      "published_at": "2026-12-14T09:18:10+00:00",
+      "published_at_source": "rss",
+      "signal_type": "volume",
+      "signal_label": "Volumes",
+      "icon": "volume",
+      "products": [],
+      "age_hours": 1
+    },
     {
       "id": "attention-1d00af1f796b16a0",
       "article_id": "1797228332_1",
@@ -17,26 +53,7 @@
       "signal_label": "Disponibilité",
       "icon": "availability",
       "products": [],
-      "age_hours": 4
-    },
-    {
-      "id": "attention-1ea96f44c5028955",
-      "article_id": "1797233628_0",
-      "url": "https://www.freshplaza.it/article/9902154/clementine-di-calabria-igp-121mila-euro-dal-masaf-per-la-tracciabilita-genetica/",
-      "source": "FreshPlaza IT",
-      "title": "Financement de la traçabilité génétique de la Clémentine",
-      "summary": "Le financement soutient la traçabilité génétique pour protéger la production locale des fraudes",
-      "origin_code": "ITA",
-      "origin_label": "Italie",
-      "published_at": "2026-12-14T06:00:00+01:00",
-      "published_at_source": "rss",
-      "signal_type": "information",
-      "signal_label": "Information",
-      "icon": "information",
-      "products": [
-        "mandarine"
-      ],
-      "age_hours": 4
+      "age_hours": 5
     },
     {
       "id": "attention-f99010a5c86e845c",
@@ -53,29 +70,44 @@
       "signal_label": "Prix",
       "icon": "price",
       "products": [],
-      "age_hours": 4
-    },
-    {
-      "id": "attention-54dd37bfaf119255",
-      "article_id": "1797001562_1",
-      "url": "https://www.freshplaza.es/article/9902126/la-campana-de-kaki-terminara-antes-mientras-la-naranja-sigue-perdiendo-espacio/",
-      "source": "FreshPlaza ES",
-      "title": "L'orange espagnole sous pression",
-      "summary": "Les exportations subissent la concurrence prolongée de récoltes provenant de zones concurrentes",
-      "origin_code": "ESP",
-      "origin_label": "Espagne",
-      "published_at": "2026-12-11T15:49:00+01:00",
-      "published_at_source": "rss",
-      "signal_type": "weather",
-      "signal_label": "Météo",
-      "icon": "weather",
-      "products": [
-        "orange"
-      ],
-      "age_hours": 66
+      "age_hours": 5
     }
   ],
   "articles": [
+    {
+      "id": "1797244353_1",
+      "timestamp": "2026-12-14T10:32:33.569626+00:00",
+      "title": "Stratégie de valorisation de la filière agrumicole en Espagne -- 14/12/2026 09:58",
+      "category": "CONCURRENCE ORIGINES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [
+        "mandarine"
+      ],
+      "origins": [
+        "ESP"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Stratégie de valorisation de la filière agrumicole en Espagne -- <span class=\"news-date\">14/12/2026 09:58</span></div><div class=\"news-body\">Joan Caballol, PDG de Sando Clementine, affirme que l&#x27;Espagne doit apprendre à vendre de la valeur plutôt que de simples volumes. Malgré une position privilégiée en Europe, le secteur peine à transformer ses forces agronomiques en rentabilité commerciale durable. <span class=\"news-reason\">Entretien sur le positionnement commercial et la rentabilité de l&#x27;origine concurrente Espagne.</span></div><div class=\"news-source\"><a href=\"https://revistamercados.com/el-sector-citricola-tiene-que-aprender-a-vender-valor-no-solo-kilos/\" target=\"_blank\">Revista Mercados -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">COMPETING ORIGINS</div><div class=\"news-title\">Value enhancement strategy for the citrus sector in Spain -- <span class=\"news-date\">14/12/2026 09:58</span></div><div class=\"news-body\">Joan Caballol, CEO of Sando Clementine, asserts that Spain must learn to sell value rather than simple volumes. Despite a privileged position in Europe, the sector struggles to transform its agronomic strengths into sustainable commercial profitability. <span class=\"news-reason\">Interview on the commercial positioning and profitability of the competing origin Spain.</span></div><div class=\"news-source\"><a href=\"https://revistamercados.com/el-sector-citricola-tiene-que-aprender-a-vender-valor-no-solo-kilos/\" target=\"_blank\">Revista Mercados -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות מקורות</div><div class=\"news-title\">אסטרטגיית השבחה של ענף פירות ההדר בספרד -- <span class=\"news-date\">14/12/2026 09:58</span></div><div class=\"news-body\">ז&#x27;ואן קבאול, מנכ&#x22;ל Sando Clementine, טוען כי על ספרד ללמוד למכור ערך ולא רק כמויות. למרות עמדה מועדפת באירופה, המגזר מתקשה להפוך את חוזקותיו האגרונומיות לרווחיות מסחרית בת-קיימא. <span class=\"news-reason\">ראיון על המיצוב המסחרי והרווחיות של המקור המתחרה ספרד.</span></div><div class=\"news-source\"><a href=\"https://revistamercados.com/el-sector-citricola-tiene-que-aprender-a-vender-valor-no-solo-kilos/\" target=\"_blank\">Revista Mercados -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797244353_0",
+      "timestamp": "2026-12-14T10:32:33.569626+00:00",
+      "title": "Modèle d&#x27;exportation des agrumes au Maroc : le cas de la coopérative M&#x27;Brouka -- 14/12/2026 09:18",
+      "category": "CONCURRENCE ORIGINES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [],
+      "origins": [
+        "MAR"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Modèle d&#x27;exportation des agrumes au Maroc : le cas de la coopérative M&#x27;Brouka -- <span class=\"news-date\">14/12/2026 09:18</span></div><div class=\"news-body\">L&#x27;analyse du modèle de la coopérative marocaine M’Brouka met en lumière des enseignements stratégiques pour les exportateurs d&#x27;agrumes. Ce modèle illustre la performance à l&#x27;exportation et la structuration nécessaire dans les régions de production à fort potentiel. <span class=\"news-reason\">Information stratégique sur la structuration de la filière agrumes chez une origine concurrente majeure.</span></div><div class=\"news-source\"><a href=\"https://cagor.net/performance-export-et-structuration-des-agrumes-au-maroc-le-modele-de-la-cooperative-mbrouka/\" target=\"_blank\">CAGOR -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">COMPETING ORIGINS</div><div class=\"news-title\">Citrus export model in Morocco: the case of the M&#x27;Brouka cooperative -- <span class=\"news-date\">14/12/2026 09:18</span></div><div class=\"news-body\">The analysis of the Moroccan cooperative M&#x27;Brouka&#x27;s model highlights strategic lessons for citrus exporters. This model illustrates export performance and the necessary structuring in high-potential production regions. <span class=\"news-reason\">Strategic information on the structure of the citrus sector in a major competing origin.</span></div><div class=\"news-source\"><a href=\"https://cagor.net/performance-export-et-structuration-des-agrumes-au-maroc-le-modele-de-la-cooperative-mbrouka/\" target=\"_blank\">CAGOR -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות מקורות</div><div class=\"news-title\">מודל ייצוא ההדרים במרוקו: המקרה של קואופרטיב M&#x27;Brouka -- <span class=\"news-date\">14/12/2026 09:18</span></div><div class=\"news-body\">ניתוח המודל של הקואופרטיב המרוקאי M’Brouka מדגיש תובנות אסטרטגיות עבור יצואני הדרים. מודל זה ממחיש את ביצועי הייצוא ואת המבנה הנדרש באזורי ייצור בעלי פוטנציאל גבוה. <span class=\"news-reason\">מידע אסטרטגי על מבנה ענף ההדרים אצל מקור מתחרה מרכזי.</span></div><div class=\"news-source\"><a href=\"https://cagor.net/performance-export-et-structuration-des-agrumes-au-maroc-le-modele-de-la-cooperative-mbrouka/\" target=\"_blank\">CAGOR -- קרא את הכתבה</a></div></div>"
+    },
     {
       "id": "1797239008_0",
       "timestamp": "2026-12-14T09:03:28.934187+00:00",
@@ -297,7 +329,7 @@
     {
       "id": "1797001562_2",
       "timestamp": "2026-12-11T15:06:02.606288+00:00",
-      "title": "Lancement anticipé de la campagne de mangues à Casma malgré des précipitations perturbatrices",
+      "title": "Lancement anticipé de la campagne de mangues à Casma malgré les perturbations pluviométriques",
       "category": "ALERTES SUPPLY",
       "commercials": [
         "Ophélie"
@@ -308,7 +340,7 @@
       "origins": [
         "PER"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Lancement anticipé de la campagne de mangues à Casma malgré des précipitations perturbatrices -- <span class=\"news-date\">11/12/2026 15:49</span></div><div class=\"news-body\">La campagne de mangues dans la zone de Casma au Pérou a débuté avec 30 à 45 jours d&#x27;avance par rapport au calendrier habituel. Si la récolte a commencé il y a une semaine dans les zones basses, des précipitations affectent déjà les vergers situés en altitude. <span class=\"news-reason\">Information sur le calendrier de récolte et les aléas climatiques pour la mangue au Pérou.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902125/campana-de-mango-en-casma-arranca-45-dias-antes-pero-lluvias-afectan-ya-la-zona-alta/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Lancement anticipé de la campagne de mangues à Casma malgré les perturbations pluviométriques -- <span class=\"news-date\">11/12/2026 15:49</span></div><div class=\"news-body\">La campagne de mangues dans la zone de Casma au Pérou a débuté avec 30 à 45 jours d&#x27;avance par rapport au calendrier habituel. Si la récolte a commencé il y a une semaine dans les zones basses, des précipitations affectent déjà les vergers situés en altitude. <span class=\"news-reason\">Information sur le calendrier de récolte et les aléas climatiques pour la mangue au Pérou.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902125/campana-de-mango-en-casma-arranca-45-dias-antes-pero-lluvias-afectan-ya-la-zona-alta/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Early start of the mango campaign in Casma despite disruptive rains -- <span class=\"news-date\">11/12/2026 15:49</span></div><div class=\"news-body\">The mango campaign in the Casma area of Peru began 30 to 45 days earlier than the usual schedule. Although harvesting started a week ago in the lowlands, rainfall is already affecting orchards located at higher altitudes. <span class=\"news-reason\">Information on the harvest schedule and climatic risks for mangoes in Peru.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902125/campana-de-mango-en-casma-arranca-45-dias-antes-pero-lluvias-afectan-ya-la-zona-alta/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">השקה מוקדמת של עונת המנגו בקסמה למרות גשמים משבשים -- <span class=\"news-date\">11/12/2026 15:49</span></div><div class=\"news-body\">עונת המנגו באזור קסמה שבפרו החלה 30 עד 45 ימים לפני המועד הרגיל. למרות שהקטיף החל לפני שבוע באזורים הנמוכים, משקעים כבר משפיעים על המטעים הממוקמים בגובה. <span class=\"news-reason\">מידע על לוח זמני הקטיף ופגעי מזג האוויר עבור המנגו בפרו.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902125/campana-de-mango-en-casma-arranca-45-dias-antes-pero-lluvias-afectan-ya-la-zona-alta/\" target=\"_blank\">FreshPlaza ES -- קרא את הכתבה</a></div></div>"
     },
