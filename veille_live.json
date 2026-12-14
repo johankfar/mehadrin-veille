@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T10:32:33.569626+00:00",
+  "last_updated": "2026-12-14T12:02:07.374432+00:00",
   "article_count": 27,
   "attention_points": [
     {
@@ -19,7 +19,7 @@
       "products": [
         "mandarine"
       ],
-      "age_hours": 0
+      "age_hours": 2
     },
     {
       "id": "attention-dfcf5dd3c1015cee",
@@ -36,24 +36,26 @@
       "signal_label": "Volumes",
       "icon": "volume",
       "products": [],
-      "age_hours": 1
+      "age_hours": 2
     },
     {
-      "id": "attention-1d00af1f796b16a0",
-      "article_id": "1797228332_1",
-      "url": "https://www.freshplaza.it/article/9899363/il-pakistan-prevede-un-raccolto-record-di-3-8-milioni-di-tonnellate-di-agrumi/",
-      "source": "FreshPlaza IT",
-      "title": "Pakistan prévoit une récolte record de 3,8 millions",
-      "summary": "La production totale de fruits atteindra des niveaux records cette saison",
+      "id": "attention-3fceb1d8691b1ef9",
+      "article_id": "1797249727_0",
+      "url": "https://www.freshplaza.de/article/9901663/sando-clementinen-saison-beginnt-mit-guten-ernteprognosen-und-raschem-absatz/",
+      "source": "FreshPlaza DE",
+      "title": "Lancement de la campagne des clémentines Sando sous",
+      "summary": "Les premières récoltes commencent avec un écoulement rapide des stocks disponibles sur pied",
       "origin_code": null,
       "origin_label": null,
-      "published_at": "2026-12-14T06:00:00+01:00",
+      "published_at": "2026-12-14T09:35:00+01:00",
       "published_at_source": "rss",
       "signal_type": "availability",
       "signal_label": "Disponibilité",
       "icon": "availability",
-      "products": [],
-      "age_hours": 5
+      "products": [
+        "mandarine"
+      ],
+      "age_hours": 3
     },
     {
       "id": "attention-f99010a5c86e845c",
@@ -70,10 +72,26 @@
       "signal_label": "Prix",
       "icon": "price",
       "products": [],
-      "age_hours": 5
+      "age_hours": 7
     }
   ],
   "articles": [
+    {
+      "id": "1797249727_0",
+      "timestamp": "2026-12-14T12:02:07.374432+00:00",
+      "title": "Lancement de la campagne des clémentines Sando sous le signe de la fermeté des prix",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [
+        "mandarine"
+      ],
+      "origins": [],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Lancement de la campagne des clémentines Sando sous le signe de la fermeté des prix -- <span class=\"news-date\">14/12/2026 09:35</span></div><div class=\"news-body\">La saison 2026-2027 de la clémentine Sando a débuté début décembre dans les zones de production précoces. La commercialisation directement au champ est déjà bien engagée, avec des prix moyens se stabilisant autour de 0,70 EUR/kg. Les premières prévisions de récolte pour cette variété protégée sont positives et les volumes s&#x27;écoulent rapidement sur le marché. <span class=\"news-reason\">L&#x27;article concerne les agrumes (clémentines), un produit prioritaire en pleine saison, avec des données de prix précises (0,70 EUR/kg).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9901663/sando-clementinen-saison-beginnt-mit-guten-ernteprognosen-und-raschem-absatz/\" target=\"_blank\">FreshPlaza DE -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Launch of the Sando clementine season with firm prices -- <span class=\"news-date\">14/12/2026 09:35</span></div><div class=\"news-body\">The 2026-2027 Sando clementine season began in early December in the early production areas. Marketing directly in the field is already well underway, with average prices stabilizing around 0.70 EUR/kg. Initial harvest forecasts for this protected variety are positive and volumes are moving quickly on the market. <span class=\"news-reason\">The article concerns citrus fruits (clementines), a priority product in peak season, with precise price data (0.70 EUR/kg).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9901663/sando-clementinen-saison-beginnt-mit-guten-ernteprognosen-und-raschem-absatz/\" target=\"_blank\">FreshPlaza DE -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">השקת עונת קלמנטינות סנדו עם מחירים יציבים -- <span class=\"news-date\">14/12/2026 09:35</span></div><div class=\"news-body\">עונת 2026-2027 של קלמנטינת סנדו החלה בתחילת דצמבר באזורי הייצור המוקדמים. השיווק ישירות מהשדה כבר בעיצומו, עם מחירים ממוצעים המתייצבים סביב 0.70 אירו/ק\"ג. תחזיות היבול הראשוניות לזן מוגן זה הן חיוביות והכמויות נמכרות במהירות בשוק. <span class=\"news-reason\">המאמר עוסק בהדרים (קלמנטינות), מוצר בעדיפות גבוהה בשיא העונה, עם נתוני מחיר מדויקים (0.70 אירו/ק\"ג).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9901663/sando-clementinen-saison-beginnt-mit-guten-ernteprognosen-und-raschem-absatz/\" target=\"_blank\">FreshPlaza DE -- קרא את הכתבה</a></div></div>"
+    },
     {
       "id": "1797244353_1",
       "timestamp": "2026-12-14T10:32:33.569626+00:00",
@@ -195,7 +213,7 @@
     {
       "id": "1797228332_0",
       "timestamp": "2026-12-14T06:05:32.589001+00:00",
-      "title": "Développement d&#x27;une marque de clémentines premium dans le sud de la France",
+      "title": "Développement d&#x27;une marque de clémentines premium dans le Sud de la France",
       "category": "CONCURRENCE ORIGINES",
       "commercials": [
         "Nadia"
@@ -206,7 +224,7 @@
       "origins": [
         "FRA"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Développement d&#x27;une marque de clémentines premium dans le sud de la France -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">À Ille-sur-Têt, dans les Pyrénées-Orientales, les frères Tristan et Thibaut Margalet développent la culture des clémentines, un agrume encore peu répandu dans cette zone. Agriculteurs depuis trois générations, ils ont lancé il y a six ans la marque Manou pour positionner leur production sur le segment premium et diversifier leurs activités agricoles dans cette région française. <span class=\"news-reason\">Information sur la stratégie de diversification et de commercialisation d&#x27;un produit Mehadrin sur le marché français.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899457/vogliamo-fare-di-manou-il-marchio-di-riferimento-per-le-clementine-francesi-premium/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Développement d&#x27;une marque de clémentines premium dans le Sud de la France -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">À Ille-sur-Têt, dans les Pyrénées-Orientales, les frères Tristan et Thibaut Margalet développent la culture des clémentines, un agrume encore peu répandu dans cette zone. Agriculteurs depuis trois générations, ils ont lancé il y a six ans la marque Manou pour positionner leur production sur le segment premium et diversifier leurs activités agricoles dans cette région française. <span class=\"news-reason\">Information sur la stratégie de diversification et de commercialisation d&#x27;un produit Mehadrin sur le marché français.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899457/vogliamo-fare-di-manou-il-marchio-di-riferimento-per-le-clementine-francesi-premium/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">COMPETITION ORIGINS</div><div class=\"news-title\">Development of a premium clementine brand in the south of France -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">In Ille-sur-Têt, in the Pyrénées-Orientales, brothers Tristan and Thibaut Margalet are developing clementine cultivation, a citrus fruit still uncommon in this area. Farmers for three generations, they launched the Manou brand six years ago to position their production in the premium segment and diversify their agricultural activities in this French region. <span class=\"news-reason\">Information on the diversification and marketing strategy of a Mehadrin product on the French market.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899457/vogliamo-fare-di-manou-il-marchio-di-riferimento-per-le-clementine-francesi-premium/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות מקורות</div><div class=\"news-title\">פיתוח מותג קלמנטינות פרימיום בדרום צרפת -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">באיל-סור-טט (Ille-sur-Têt), שבפירנאים המזרחיים, האחים טריסטן וטיבו מרגלט מפתחים את גידול הקלמנטינות, פרי הדר שעדיין אינו נפוץ במיוחד באזור זה. כחקלאים בני הדור השלישי, הם השיקו לפני שש שנים את המותג Manou כדי למצב את תוצרתם בסגמנט הפרימיום ולגוון את הפעילות החקלאית שלהם באזור זה בצרפת. <span class=\"news-reason\">מידע על אסטרטגיית הגיוון והשיווק של מוצר מהדרין בשוק הצרפתי.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899457/vogliamo-fare-di-manou-il-marchio-di-riferimento-per-le-clementine-francesi-premium/\" target=\"_blank\">FreshPlaza IT -- לקריאת הכתבה</a></div></div>"
     },
@@ -512,24 +530,6 @@
       "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">El Niño anéantit 70 % de la récolte de mangues en Équateur -- <span class=\"news-date\">11/12/2026 09:40</span></div><div class=\"news-body\">Le phénomène El Niño a eu un impact dévastateur en Équateur, anéantissant 70 % de la récolte de mangues destinée à l&#x27;exportation. La chaleur intense en juillet et les pluies torrentielles en septembre dans la province de Guayas sont responsables de cette perte majeure. <span class=\"news-reason\">Information critique sur la chute massive des volumes (70%) chez une origine concurrente pour la mangue.</span></div><div class=\"news-source\"><a href=\"https://www.fruchthandel.de/news/el-nino-vernichtet-70-prozent-der-mango-exporternte-ecuadors\" target=\"_blank\">Fruchthandel -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">El Niño wipes out 70% of the mango harvest in Ecuador -- <span class=\"news-date\">11/12/2026 09:40</span></div><div class=\"news-body\">The El Niño phenomenon has had a devastating impact in Ecuador, wiping out 70% of the mango harvest destined for export. Intense heat in July and torrential rains in September in the Guayas province are responsible for this major loss. <span class=\"news-reason\">Critical information on the massive drop in volumes (70%) from a competing mango origin.</span></div><div class=\"news-source\"><a href=\"https://www.fruchthandel.de/news/el-nino-vernichtet-70-prozent-der-mango-exporternte-ecuadors\" target=\"_blank\">Fruchthandel -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">אל ניניו השמיד 70% מיבול המנגו באקוודור -- <span class=\"news-date\">11/12/2026 09:40</span></div><div class=\"news-body\">תופעת אל ניניו גרמה להשפעה הרסנית באקוודור, והשמידה 70% מיבול המנגו המיועד לייצוא. החום העז ביולי והגשמים הכבדים בספטמבר במחוז גואייס אחראים לאובדן כבד זה. <span class=\"news-reason\">מידע קריטי על ירידה מאסיבית בכמויות (70%) אצל מקור מתחרה למנגו.</span></div><div class=\"news-source\"><a href=\"https://www.fruchthandel.de/news/el-nino-vernichtet-70-prozent-der-mango-exporternte-ecuadors\" target=\"_blank\">Fruchthandel -- קרא את הכתבה</a></div></div>"
-    },
-    {
-      "id": "1796985367_1",
-      "timestamp": "2026-12-11T10:36:07.994088+00:00",
-      "title": "Mercabarna prévoit la vente de 116 000 tonnes de fruits pour Noël -- 11/12/2026 07:57",
-      "category": "PRIX &amp VOLUMES",
-      "commercials": [
-        "Ophélie"
-      ],
-      "products": [
-        "mango",
-        "papaya",
-        "passionfruit"
-      ],
-      "origins": [],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Mercabarna prévoit la vente de 116 000 tonnes de fruits pour Noël -- <span class=\"news-date\">11/12/2026 07:57</span></div><div class=\"news-body\">Le marché de gros Mercabarna anticipe la vente de 116 000 tonnes de fruits et légumes pour les fêtes de fin d&#x27;année. Les fruits exotiques comme la mangue, la papaye et le fruit de la passion devraient connaître une progression notable de leurs volumes. <span class=\"news-reason\">Volumes prévisionnels importants pour Noël incluant mangues et fruits exotiques sur un marché européen majeur.</span></div><div class=\"news-source\"><a href=\"https://fyh.es/mercabarna-preve-vender-116-000-toneladas-de-frutas-y-hortalizas-en-navidad/\" target=\"_blank\">Frutas y Hortalizas -- Lire l article</a></div></div>",
-      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Mercabarna expects to sell 116,000 tons of fruit for Christmas -- <span class=\"news-date\">11/12/2026 07:57</span></div><div class=\"news-body\">The Mercabarna wholesale market anticipates the sale of 116,000 tons of fruit and vegetables for the end-of-year holidays. Exotic fruits such as mango, papaya, and passion fruit are expected to see a notable increase in volume. <span class=\"news-reason\">Significant forecast volumes for Christmas including mangoes and exotic fruits on a major European market.</span></div><div class=\"news-source\"><a href=\"https://fyh.es/mercabarna-preve-vender-116-000-toneladas-de-frutas-y-hortalizas-en-navidad/\" target=\"_blank\">Frutas y Hortalizas -- Read the article</a></div></div>",
-      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">מרקברנה צופה מכירה של 116,000 טון פירות לחג המולד -- <span class=\"news-date\">11/12/2026 07:57</span></div><div class=\"news-body\">השוק הסיטונאי מרקברנה צופה מכירה של 116,000 טון פירות וירקות לקראת חגי סוף השנה. פירות אקזוטיים כמו מנגו, פפאיה ופסיפלורה צפויים לרשום עלייה משמעותית בכמויות שלהם. <span class=\"news-reason\">כמויות חזויות משמעותיות לחג המולד הכוללות מנגו ופירות אקזוטיים בשוק אירופי מרכזי.</span></div><div class=\"news-source\"><a href=\"https://fyh.es/mercabarna-preve-vender-116-000-toneladas-de-frutas-y-hortalizas-en-navidad/\" target=\"_blank\">Frutas y Hortalizas -- קרא את הכתבה</a></div></div>"
     }
   ]
 }
