@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T06:06:16.433360+00:00",
-  "article_count": 61,
+  "last_updated": "2026-12-16T07:35:51.705344+00:00",
+  "article_count": 63,
   "attention_points": [
     {
       "id": "attention-3428de0483fd9e2e",
@@ -17,7 +17,7 @@
       "signal_label": "Alerte",
       "icon": "alert",
       "products": [],
-      "age_hours": 1
+      "age_hours": 2
     },
     {
       "id": "attention-d7166dbd2418b88a",
@@ -36,7 +36,7 @@
       "products": [
         "date"
       ],
-      "age_hours": 1
+      "age_hours": 2
     },
     {
       "id": "attention-dbfbdc851a12e5de",
@@ -55,7 +55,7 @@
       "products": [
         "mandarine"
       ],
-      "age_hours": 1
+      "age_hours": 2
     },
     {
       "id": "attention-f72dfdc5ee37c758",
@@ -74,10 +74,44 @@
       "products": [
         "grape"
       ],
-      "age_hours": 1
+      "age_hours": 2
     }
   ],
   "articles": [
+    {
+      "id": "1797406551_1",
+      "timestamp": "2026-12-16T07:35:51.705344+00:00",
+      "title": "L&#x27;Égypte anticipe de trois semaines le début de sa campagne d&#x27;exportation d&#x27;oranges -- 15/12/2026 12:12",
+      "category": "ALERTES SUPPLY",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [
+        "orange"
+      ],
+      "origins": [
+        "EGY"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">L&#x27;Égypte anticipe de trois semaines le début de sa campagne d&#x27;exportation d&#x27;oranges -- <span class=\"news-date\">15/12/2026 12:12</span></div><div class=\"news-body\">La campagne d&#x27;exportation des oranges égyptiennes a débuté le 25 novembre 2026, soit environ trois semaines plus tôt que la saison précédente qui avait commencé le 15 décembre. Ce démarrage précoce est stratégique pour les exportateurs car il leur permet de livrer le marché européen à temps pour la période de forte demande de Noël, contrairement à l&#x27;année dernière où ce créneau avait été manqué. <span class=\"news-reason\">L&#x27;article fournit des dates précises sur le début de campagne d&#x27;un concurrent direct (Égypte) pour les oranges, produit phare de Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.agf.nl/article/9901105/bijna-drie-weken-eerder-dan-vorig-jaar-egypte-kan-dit-jaar-wel-leveren-voor-kerst/\" target=\"_blank\">AGF.nl -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Egypt anticipates the start of its orange export campaign by three weeks -- <span class=\"news-date\">15/12/2026 12:12</span></div><div class=\"news-body\">The Egyptian orange export campaign began on November 25, 2026, approximately three weeks earlier than the previous season which started on December 15. This early start is strategic for exporters as it allows them to supply the European market in time for the high-demand Christmas period, unlike last year when this window was missed. <span class=\"news-reason\">The article provides precise dates on the start of the campaign of a direct competitor (Egypt) for oranges, Mehadrin&#x27;s flagship product.</span></div><div class=\"news-source\"><a href=\"https://www.agf.nl/article/9901105/bijna-drie-weken-eerder-dan-vorig-jaar-egypte-kan-dit-jaar-wel-leveren-voor-kerst/\" target=\"_blank\">AGF.nl -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\" dir=\"rtl\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">מצרים מקדימה בשלושה שבועות את תחילת עונת ייצוא התפוזים שלה -- <span class=\"news-date\">15/12/2026 12:12</span></div><div class=\"news-body\">עונת ייצוא התפוזים המצריים החלה ב-25 בנובמבר 2026, כשלושה שבועות מוקדם יותר מהעונה הקודמת שהחלה ב-15 בדצמבר. פתיחה מוקדמת זו היא אסטרטגית עבור היצואנים כיוון שהיא מאפשרת להם לספק את הסחורה לשוק האירופי בזמן לתקופת הביקוש הגבוה של חג המולד, בניגוד לשנה שעברה שבה הוחמץ חלון הזדמנויות זה. <span class=\"news-reason\">המאמר מספק תאריכים מדויקים לגבי תחילת העונה של מתחרה ישיר (מצרים) עבור תפוזים, מוצר הדגל של מהדרין.</span></div><div class=\"news-source\"><a href=\"https://www.agf.nl/article/9901105/bijna-drie-weken-eerder-dan-vorig-jaar-egypte-kan-dit-jaar-wel-leveren-voor-kerst/\" target=\"_blank\">AGF.nl -- לקריאת הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797406551_0",
+      "timestamp": "2026-12-16T07:35:51.705344+00:00",
+      "title": "Les producteurs équatoriens s&#x27;unissent pour l&#x27;exportation de l&#x27;avocat sur les marchés internationaux",
+      "category": "CONCURRENCE ORIGINES",
+      "commercials": [
+        "Ophélie"
+      ],
+      "products": [
+        "avocat"
+      ],
+      "origins": [],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Les producteurs équatoriens s&#x27;unissent pour l&#x27;exportation de l&#x27;avocat sur les marchés internationaux -- <span class=\"news-date\">15/12/2026 16:04</span></div><div class=\"news-body\">L&#x27;Équateur cherche à transformer son potentiel agricole en une offre exportable compétitive pour l&#x27;avocat. Pour y parvenir, les producteurs doivent surmonter des défis majeurs tels que la fragmentation de la production, la nécessité de standardiser les processus techniques et l&#x27;amélioration de l&#x27;assistance sur le terrain pour garantir la qualité. <span class=\"news-reason\">Information stratégique sur la structuration d&#x27;une origine concurrente pour l&#x27;avocat, produit principal de Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902134/productores-ecuatorianos-se-unen-para-llevar-el-aguacate-del-pais-a-los-mercados-internacionales/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">Ecuadorian producers unite to export avocado to international markets -- <span class=\"news-date\">15/12/2026 16:04</span></div><div class=\"news-body\">Ecuador seeks to transform its agricultural potential into a competitive exportable offer for avocado. To achieve this, producers must overcome major challenges such as production fragmentation, the need to standardize technical processes and the improvement of field assistance to guarantee quality. <span class=\"news-reason\">Strategic information on the structuring of a competing origin for avocado, Mehadrin&#x27;s main product.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902134/productores-ecuatorianos-se-unen-para-llevar-el-aguacate-del-pais-a-los-mercados-internacionales/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\" dir=\"rtl\"><div class=\"news-cat\">תחרות מקורות</div><div class=\"news-title\">יצרנים מאקוודור מתאחדים כדי לייצא אבוקדו לשווקים הבינלאומיים -- <span class=\"news-date\">15/12/2026 16:04</span></div><div class=\"news-body\">אקוודור שואפת להפוך את הפוטנציאל החקלאי שלה להיצע ייצוא תחרותי של אבוקדו. כדי להשיג זאת, על היצרנים להתגבר על אתגרים משמעותיים כגון פיצול הייצור, הצורך בסטנדרטיזציה של תהליכים טכניים ושיפור הסיוע בשטח להבטחת האיכות. <span class=\"news-reason\">מידע אסטרטגי על התגבשות מקור מתחרה לאבוקדו, המוצר העיקרי של מהדרין.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902134/productores-ecuatorianos-se-unen-para-llevar-el-aguacate-del-pais-a-los-mercados-internacionales/\" target=\"_blank\">FreshPlaza ES -- קרא את הכתבה</a></div></div>"
+    },
     {
       "id": "1797401176_5",
       "timestamp": "2026-12-16T06:06:16.433360+00:00",
@@ -114,7 +148,7 @@
     {
       "id": "1797401176_3",
       "timestamp": "2026-12-16T06:06:16.433360+00:00",
-      "title": "Italie : perturbations et hausse des volumes de clémentines -- 16/12/2026 06:00",
+      "title": "Italie : perturbations et hausse des volumes de clémentines",
       "category": "ALERTES SUPPLY",
       "commercials": [
         "Nadia"
@@ -267,7 +301,7 @@
     {
       "id": "1797352523_4",
       "timestamp": "2026-12-15T16:35:23.731675+00:00",
-      "title": "Les exportations de mangues du Guatemala progressent de 34,9 %",
+      "title": "Hausse de 34,9 % des exportations de mangues du Guatemala",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Ophélie"
@@ -276,14 +310,14 @@
         "mango"
       ],
       "origins": [],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Les exportations de mangues du Guatemala progressent de 34,9 % -- <span class=\"news-date\">15/12/2026 16:04</span></div><div class=\"news-body\">Le Guatemala développe une marque d&#x27;origine pour ses mangues après une saison d&#x27;exportation dynamique. En 2026, le pays a exporté 4,94 millions d&#x27;unités, affichant une progression de 34,9 % par rapport à la campagne précédente. <span class=\"news-reason\">L&#x27;article contient des chiffres précis d&#x27;exportation pour la mangue, un produit Mehadrin en concurrence sur le marché international.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902911/guatemala-impulsa-una-marca-de-origen-para-el-mango/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Hausse de 34,9 % des exportations de mangues du Guatemala -- <span class=\"news-date\">15/12/2026 16:04</span></div><div class=\"news-body\">Le Guatemala développe une marque d&#x27;origine pour ses mangues après une saison d&#x27;exportation dynamique. En 2026, le pays a exporté 4,94 millions d&#x27;unités, affichant une progression de 34,9 % par rapport à la campagne précédente. <span class=\"news-reason\">L&#x27;article contient des chiffres précis d&#x27;exportation pour la mangue, un produit Mehadrin en concurrence sur le marché international.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902911/guatemala-impulsa-una-marca-de-origen-para-el-mango/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICE &amp; VOLUMES</div><div class=\"news-title\">34.9% growth in mango exports from Guatemala -- <span class=\"news-date\">15/12/2026 16:04</span></div><div class=\"news-body\">Guatemala is developing an origin brand for its mangoes after a dynamic export season. In 2026, the country exported 4.94 million units, showing a 34.9% increase compared to the previous campaign. <span class=\"news-reason\">The article contains precise export figures for mangoes, a Mehadrin product competing in the international market.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902911/guatemala-impulsa-una-marca-de-origen-para-el-mango/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">צמיחה של 34.9% בייצוא המנגו מגואטמלה -- <span class=\"news-date\">15/12/2026 16:04</span></div><div class=\"news-body\">גואטמלה מפתחת מותג מקור עבור המנגו שלה לאחר עונת ייצוא דינמית. בשנת 2026, המדינה ייצאה 4.94 מיליון יחידות, מה שמראה עלייה של 34.9% לעומת העונה הקודמת. <span class=\"news-reason\">הכתבה מכילה נתוני ייצוא מדויקים עבור מנגו, מוצר של מהדרין המתחרה בשוק הבינלאומי.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902911/guatemala-impulsa-una-marca-de-origen-para-el-mango/\" target=\"_blank\">FreshPlaza ES -- קרא את הכתבה</a></div></div>"
     },
     {
       "id": "1797352523_3",
       "timestamp": "2026-12-15T16:35:23.731675+00:00",
-      "title": "Récolte record d&#x27;avocats conventionnels attendue en Turquie",
+      "title": "Une récolte record d&#x27;avocats conventionnels est attendue en Turquie",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Ophélie"
@@ -294,7 +328,7 @@
       "origins": [
         "TUR"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Récolte record d&#x27;avocats conventionnels attendue en Turquie -- <span class=\"news-date\">15/12/2026 16:04</span></div><div class=\"news-body\">L&#x27;exportateur turc Elpa Gıda signale une baisse des volumes d&#x27;avocats cocktails. En revanche, les prévisions annoncent une récolte record pour l&#x27;avocat conventionnel turc, avec une stratégie orientée vers l&#x27;exportation par voie aérienne. <span class=\"news-reason\">L&#x27;article traite des prévisions de récolte record pour un produit principal (avocat) chez un concurrent direct de la zone Méditerranée.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902516/el-aguacate-coctel-turco-reduce-sus-volumenes-mientras-que-en-convencional-se-preve-una-cosecha-record/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Une récolte record d&#x27;avocats conventionnels est attendue en Turquie -- <span class=\"news-date\">15/12/2026 16:04</span></div><div class=\"news-body\">L&#x27;exportateur turc Elpa Gıda signale une baisse des volumes d&#x27;avocats cocktails. En revanche, les prévisions annoncent une récolte record pour l&#x27;avocat conventionnel turc, avec une stratégie orientée vers l&#x27;exportation par voie aérienne. <span class=\"news-reason\">L&#x27;article traite des prévisions de récolte record pour un produit principal (avocat) chez un concurrent direct de la zone Méditerranée.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902516/el-aguacate-coctel-turco-reduce-sus-volumenes-mientras-que-en-convencional-se-preve-una-cosecha-record/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICE &amp; VOLUMES</div><div class=\"news-title\">Record conventional avocado harvest expected in Turkey -- <span class=\"news-date\">15/12/2026 16:04</span></div><div class=\"news-body\">Turkish exporter Elpa Gıda reports a decrease in cocktail avocado volumes. In contrast, forecasts predict a record harvest for conventional Turkish avocados, with a strategy oriented towards air export. <span class=\"news-reason\">The article covers record harvest forecasts for a main product (avocado) from a direct competitor in the Mediterranean region.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902516/el-aguacate-coctel-turco-reduce-sus-volumenes-mientras-que-en-convencional-se-preve-una-cosecha-record/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">צפי ליבול שיא של אבוקדו קונבנציונלי בטורקיה -- <span class=\"news-date\">15/12/2026 16:04</span></div><div class=\"news-body\">היצואן הטורקי Elpa Gıda מדווח על ירידה בכמויות של אבוקדו קוקטייל. לעומת זאת, התחזיות צופות יבול שיא לאבוקדו הטורקי הקונבנציונלי, עם אסטרטגיה המכוונת לייצוא בדרך האוויר. <span class=\"news-reason\">הכתבה עוסקת בתחזיות ליבול שיא עבור מוצר מרכזי (אבוקדו) אצל מתחרה ישיר באזור הים התיכון.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902516/el-aguacate-coctel-turco-reduce-sus-volumenes-mientras-que-en-convencional-se-preve-una-cosecha-record/\" target=\"_blank\">FreshPlaza ES -- קרא את הכתבה</a></div></div>"
     },
@@ -337,7 +371,7 @@
     {
       "id": "1797347156_3",
       "timestamp": "2026-12-15T15:05:56.479130+00:00",
-      "title": "Caroline du Nord : diversification de l’offre de patates douces avec la variété Purple Majesty",
+      "title": "Caroline du Nord : diversification de la gamme de patates douces avec la variété Purple Majesty",
       "category": "CONCURRENCE ORIGINES",
       "commercials": [
         "Ophélie"
@@ -346,7 +380,7 @@
         "sweet_potato"
       ],
       "origins": [],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Caroline du Nord : diversification de l’offre de patates douces avec la variété Purple Majesty -- <span class=\"news-date\">14/12/2026 15:50</span></div><div class=\"news-body\">Pour la saison 2026-2027, la Caroline du Nord augmente ses surfaces de culture de patates douces. L&#x27;entreprise J. Roland Wood Farms introduit la variété Purple Majesty à chair violette pour diversifier son offre destinée aux marchés d&#x27;exportation. <span class=\"news-reason\">L&#x27;article annonce une augmentation des surfaces de production et l&#x27;introduction d&#x27;une nouvelle variété de patate douce pour l&#x27;exportation.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902078/carolina-del-norte-amplia-su-oferta-exportadora-de-batata-con-la-variedad-de-carne-morada-purple-majesty/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Caroline du Nord : diversification de la gamme de patates douces avec la variété Purple Majesty -- <span class=\"news-date\">14/12/2026 15:50</span></div><div class=\"news-body\">Pour la saison 2026-2027, la Caroline du Nord augmente ses surfaces de culture de patates douces. L&#x27;entreprise J. Roland Wood Farms introduit la variété Purple Majesty à chair violette pour diversifier son offre destinée aux marchés d&#x27;exportation. <span class=\"news-reason\">L&#x27;article annonce une augmentation des surfaces de production et l&#x27;introduction d&#x27;une nouvelle variété de patate douce pour l&#x27;exportation.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902078/carolina-del-norte-amplia-su-oferta-exportadora-de-batata-con-la-variedad-de-carne-morada-purple-majesty/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">North Carolina: expanding the sweet potato offering with the Purple Majesty variety -- <span class=\"news-date\">14/12/2026 15:50</span></div><div class=\"news-body\">For the 2026-2027 season, North Carolina is increasing its sweet potato cultivation areas. The company J. Roland Wood Farms is introducing the purple-fleshed Purple Majesty variety to diversify its offering for export markets. <span class=\"news-reason\">The article announces an increase in production areas and the introduction of a new sweet potato variety for export.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902078/carolina-del-norte-amplia-su-oferta-exportadora-de-batata-con-la-variedad-de-carne-morada-purple-majesty/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות מקורות</div><div class=\"news-title\">צפון קרוליינה : הרחבת היצע הבטטות עם זן ה-Purple Majesty -- <span class=\"news-date\">14/12/2026 15:50</span></div><div class=\"news-body\">לעונת 2026-2027, צפון קרוליינה מגדילה את שטחי גידול הבטטות שלה. חברת J. Roland Wood Farms מציגה את זן ה-Purple Majesty בעל הציפה הסגולה כדי לגוון את ההיצע המיועד לשווקי היצוא. <span class=\"news-reason\">הכתבה מכריזה על גידול בשטחי הייצור ועל הכנסת זן בטטה חדש לייצוא.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902078/carolina-del-norte-amplia-su-oferta-exportadora-de-batata-con-la-variedad-de-carne-morada-purple-majesty/\" target=\"_blank\">FreshPlaza ES -- קרא את הכתבה</a></div></div>"
     },
@@ -1082,7 +1116,7 @@
     {
       "id": "1797228332_2",
       "timestamp": "2026-12-14T06:05:32.589001+00:00",
-      "title": "Agrumes : une forte compétitivité-prix sur le marché italien",
+      "title": "Agrumes : forte compétitivité-prix sur le marché italien",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Nadia"
@@ -1091,28 +1125,28 @@
       "origins": [
         "ITA"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Agrumes : une forte compétitivité-prix sur le marché italien -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">La Borsa della Spesa, gérée par BMTI et Italmercati, signale des prix très avantageux pour les agrumes en Italie. Cette baisse des cours sur les marchés de gros vise à stimuler une consommation durable et informée en cette semaine 51. <span class=\"news-reason\">Indicateur de prix bas sur un marché de destination majeur pour Mehadrin (Italie).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902147/prezzi-molto-convenienti-per-gli-agrumi/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Agrumes : forte compétitivité-prix sur le marché italien -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">La Borsa della Spesa, gérée par BMTI et Italmercati, signale des prix très avantageux pour les agrumes en Italie. Cette baisse des cours sur les marchés de gros vise à stimuler une consommation durable et informée en cette semaine 51. <span class=\"news-reason\">Indicateur de prix bas sur un marché de destination majeur pour Mehadrin (Italie).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902147/prezzi-molto-convenienti-per-gli-agrumi/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Citrus: very competitive prices on the Italian market -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">The Borsa della Spesa, managed by BMTI and Italmercati, reports very favorable prices for citrus in Italy. This decline in wholesale market prices aims to stimulate sustainable and informed consumption during week 51. <span class=\"news-reason\">Indicator of low prices in a major destination market for Mehadrin (Italy).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902147/prezzi-molto-convenienti-per-gli-agrumi/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">פירות הדר: מחירים תחרותיים מאוד בשוק האיטלקי -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">ה-Borsa della Spesa, המנוהלת על ידי BMTI ו-Italmercati, מדווחת על מחירים משתלמים מאוד לפירות הדר באיטליה. ירידת מחירים זו בשווקים הסיטונאיים נועדה לעודד צריכה בת קיימא ומושכלת בשבוע 51. <span class=\"news-reason\">אינדיקטור למחירים נמוכים בשוק יעד מרכזי עבור מהדרין (איטליה).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902147/prezzi-molto-convenienti-per-gli-agrumi/\" target=\"_blank\">FreshPlaza IT -- לקריאת הכתבה</a></div></div>"
     },
     {
       "id": "1797228332_1",
       "timestamp": "2026-12-14T06:05:32.589001+00:00",
-      "title": "Pakistan : production record de 3,8 millions de tonnes d&#x27;agrumes attendue",
+      "title": "Pakistan : une production record de 3,8 millions de tonnes d&#x27;agrumes attendue",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Nadia"
       ],
       "products": [],
       "origins": [],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Pakistan : production record de 3,8 millions de tonnes d&#x27;agrumes attendue -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">Pour la saison 2026/27, le Pakistan anticipe une récolte d&#x27;agrumes historique de 3,8 millions de tonnes. Les fruits présentent une qualité supérieure et des calibres plus importants. Cependant, l&#x27;exportation vers les marchés mondiaux est compliquée par la fermeture de la frontière avec l&#x27;Afghanistan et une hausse significative des coûts de transport. <span class=\"news-reason\">Information sur les volumes de production d&#x27;un pays concurrent direct sur le marché européen des agrumes.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899363/il-pakistan-prevede-un-raccolto-record-di-3-8-milioni-di-tonnellate-di-agrumi/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Pakistan : une production record de 3,8 millions de tonnes d&#x27;agrumes attendue -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">Pour la saison 2026/27, le Pakistan anticipe une récolte d&#x27;agrumes historique de 3,8 millions de tonnes. Les fruits présentent une qualité supérieure et des calibres plus importants. Cependant, l&#x27;exportation vers les marchés mondiaux est compliquée par la fermeture de la frontière avec l&#x27;Afghanistan et une hausse significative des coûts de transport. <span class=\"news-reason\">Information sur les volumes de production d&#x27;un pays concurrent direct sur le marché européen des agrumes.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899363/il-pakistan-prevede-un-raccolto-record-di-3-8-milioni-di-tonnellate-di-agrumi/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Pakistan forecasts a record harvest of 3.8 million tons of citrus -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">For the 2026/27 season, Pakistan anticipates a historic citrus harvest of 3.8 million tons. The fruit shows superior quality and larger sizes. However, exports to global markets are complicated by the closure of the border with Afghanistan and a significant increase in transport costs. <span class=\"news-reason\">Information on production volumes of a direct competitor country in the European citrus market.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899363/il-pakistan-prevede-un-raccolto-record-di-3-8-milioni-di-tonnellate-di-agrumi/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">פקיסטן צופה יבול שיא של 3.8 מיליון טון פירות הדר -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">לעונת 2026/27, פקיסטן צופה יבול הדרים היסטורי של 3.8 מיליון טון. הפירות מציגים איכות מעולה וגדלים גדולים יותר. עם זאת, הייצוא לשווקים העולמיים מסובך בשל סגירת הגבול עם אפגניסטן ועלייה משמעותית בעלויות ההובלה. <span class=\"news-reason\">מידע על היקפי ייצור של מדינה המתחרה ישירות בשוק ההדרים האירופי.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899363/il-pakistan-prevede-un-raccolto-record-di-3-8-milioni-di-tonnellate-di-agrumi/\" target=\"_blank\">FreshPlaza IT -- לקריאת הכתבה</a></div></div>"
     },
     {
       "id": "1797228332_0",
       "timestamp": "2026-12-14T06:05:32.589001+00:00",
-      "title": "Développement d’une marque de clémentines premium dans le Sud de la France",
+      "title": "Développement d&#x27;une marque de clémentines premium dans le Sud de la France",
       "category": "CONCURRENCE ORIGINES",
       "commercials": [
         "Nadia"
@@ -1123,7 +1157,7 @@
       "origins": [
         "FRA"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Développement d’une marque de clémentines premium dans le Sud de la France -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">À Ille-sur-Têt, dans les Pyrénées-Orientales, les frères Tristan et Thibaut Margalet développent la culture des clémentines, un agrume encore peu répandu dans cette zone. Agriculteurs depuis trois générations, ils ont lancé il y a six ans la marque Manou pour positionner leur production sur le segment premium et diversifier leurs activités agricoles dans cette région française. <span class=\"news-reason\">Information sur la stratégie de diversification et de commercialisation d&#x27;un produit Mehadrin sur le marché français.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899457/vogliamo-fare-di-manou-il-marchio-di-riferimento-per-le-clementine-francesi-premium/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Développement d&#x27;une marque de clémentines premium dans le Sud de la France -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">À Ille-sur-Têt, dans les Pyrénées-Orientales, les frères Tristan et Thibaut Margalet développent la culture des clémentines, un agrume encore peu répandu dans cette zone. Agriculteurs depuis trois générations, ils ont lancé il y a six ans la marque Manou pour positionner leur production sur le segment premium et diversifier leurs activités agricoles dans cette région française. <span class=\"news-reason\">Information sur la stratégie de diversification et de commercialisation d&#x27;un produit Mehadrin sur le marché français.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899457/vogliamo-fare-di-manou-il-marchio-di-riferimento-per-le-clementine-francesi-premium/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">COMPETITION ORIGINS</div><div class=\"news-title\">Development of a premium clementine brand in the south of France -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">In Ille-sur-Têt, in the Pyrénées-Orientales, brothers Tristan and Thibaut Margalet are developing clementine cultivation, a citrus fruit still uncommon in this area. Farmers for three generations, they launched the Manou brand six years ago to position their production in the premium segment and diversify their agricultural activities in this French region. <span class=\"news-reason\">Information on the diversification and marketing strategy of a Mehadrin product on the French market.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899457/vogliamo-fare-di-manou-il-marchio-di-riferimento-per-le-clementine-francesi-premium/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות מקורות</div><div class=\"news-title\">פיתוח מותג קלמנטינות פרימיום בדרום צרפת -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">באיל-סור-טט (Ille-sur-Têt), שבפירנאים המזרחיים, האחים טריסטן וטיבו מרגלט מפתחים את גידול הקלמנטינות, פרי הדר שעדיין אינו נפוץ במיוחד באזור זה. כחקלאים בני הדור השלישי, הם השיקו לפני שש שנים את המותג Manou כדי למצב את תוצרתם בסגמנט הפרימיום ולגוון את הפעילות החקלאית שלהם באזור זה בצרפת. <span class=\"news-reason\">מידע על אסטרטגיית הגיוון והשיווק של מוצר מהדרין בשוק הצרפתי.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899457/vogliamo-fare-di-manou-il-marchio-di-riferimento-per-le-clementine-francesi-premium/\" target=\"_blank\">FreshPlaza IT -- לקריאת הכתבה</a></div></div>"
     }
