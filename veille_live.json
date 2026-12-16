@@ -1,85 +1,186 @@
 {
-  "last_updated": "2026-12-15T18:07:17.243457+00:00",
-  "article_count": 55,
+  "last_updated": "2026-12-16T06:06:16.433360+00:00",
+  "article_count": 61,
   "attention_points": [
     {
-      "id": "attention-0ab086f829bae924",
-      "article_id": "1797352523_5",
-      "url": "https://www.freshplaza.es/article/9902914/las-protestas-de-productores-paralizan-el-80-de-la-industria-del-aguacate-en-michoacan/",
-      "source": "FreshPlaza ES",
-      "title": "80 % de la filière de l'avocat à l'arrêt",
-      "summary": "Les mouvements de protestation bloquent quatre-vingts pour cent de la filière mexicaine de l'avocat.",
-      "origin_code": "MEX",
-      "origin_label": "Mexique",
-      "published_at": "2026-12-15T16:04:00+01:00",
+      "id": "attention-3428de0483fd9e2e",
+      "article_id": "1797401176_2",
+      "url": "https://www.freshplaza.it/article/9901112/agrumi-egiziani-la-crisi-nel-mar-rosso-e-la-concorrenza-turca-minacciano-la-stagione-2026-27/",
+      "source": "FreshPlaza IT",
+      "title": "Impact de la crise en mer Rouge",
+      "summary": "Les tensions maritimes et la concurrence internationale pèsent sur les perspectives des exportations",
+      "origin_code": "EGY",
+      "origin_label": "Égypte",
+      "published_at": "2026-12-16T06:00:00+01:00",
       "published_at_source": "rss",
       "signal_type": "alert",
       "signal_label": "Alerte",
       "icon": "alert",
-      "products": [
-        "avocat"
-      ],
-      "age_hours": 3
+      "products": [],
+      "age_hours": 1
     },
     {
-      "id": "attention-54dd8662c26334c8",
-      "article_id": "1797352523_2",
-      "url": "https://www.freshplaza.es/article/9902978/la-mandarina-havva-supera-las-expectativas-productivas-y-alcanza-precios-hasta-un-20-superiores-a-otras-variedades-premium/",
-      "source": "FreshPlaza ES",
-      "title": "Hausse des cours de la mandarine Havva",
-      "summary": "Les prix de cette mandarine premium dépassent de vingt pour cent la concurrence.",
-      "origin_code": "ESP",
-      "origin_label": "Espagne",
-      "published_at": "2026-12-15T16:04:00+01:00",
+      "id": "attention-d7166dbd2418b88a",
+      "article_id": "1797401176_1",
+      "url": "https://www.freshplaza.it/article/9900686/gli-esportatori-egiziani-di-datteri-temono-di-perdere-la-campagna-del-ramadan-in-marocco/",
+      "source": "FreshPlaza IT",
+      "title": "Exportateurs égyptiens de dattes ciblent le marché",
+      "summary": "Des exportateurs redoutent des obstacles logistiques pour la prochaine campagne de commercialisation saisonnière",
+      "origin_code": "MAR",
+      "origin_label": "Maroc",
+      "published_at": "2026-12-16T06:00:00+01:00",
       "published_at_source": "rss",
-      "signal_type": "price",
-      "signal_label": "Prix",
-      "icon": "price",
+      "signal_type": "information",
+      "signal_label": "Information",
+      "icon": "information",
       "products": [
-        "mandarine"
+        "date"
       ],
-      "age_hours": 3
+      "age_hours": 1
     },
     {
-      "id": "attention-8111bbfb0908451d",
-      "article_id": "1797352523_4",
-      "url": "https://www.freshplaza.es/article/9902911/guatemala-impulsa-una-marca-de-origen-para-el-mango/",
-      "source": "FreshPlaza ES",
-      "title": "Exportations de mangues du Guatemala progressent",
-      "summary": "Le Guatemala développe une marque d'origine pour ses mangues après une saison d'exportation dynamique.",
-      "origin_code": null,
-      "origin_label": null,
-      "published_at": "2026-12-15T16:04:00+01:00",
+      "id": "attention-dbfbdc851a12e5de",
+      "article_id": "1797401176_3",
+      "url": "https://www.freshplaza.it/article/9902779/e-preferibile-avere-un-rapporto-diretto-con-il-buyer/",
+      "source": "FreshPlaza IT",
+      "title": "Perturbations et hausse des volumes de clémentines",
+      "summary": "Les clementines subissent des greves et des attaques de ravageurs.",
+      "origin_code": "ITA",
+      "origin_label": "Italie",
+      "published_at": "2026-12-16T06:00:00+01:00",
       "published_at_source": "rss",
       "signal_type": "volume",
       "signal_label": "Volumes",
       "icon": "volume",
       "products": [
-        "mango"
+        "mandarine"
       ],
-      "age_hours": 3
+      "age_hours": 1
     },
     {
-      "id": "attention-b9b5cadca1c13609",
-      "article_id": "1797352523_3",
-      "url": "https://www.freshplaza.es/article/9902516/el-aguacate-coctel-turco-reduce-sus-volumenes-mientras-que-en-convencional-se-preve-una-cosecha-record/",
-      "source": "FreshPlaza ES",
-      "title": "Récolte record d'avocats conventionnels attendue en Turquie",
-      "summary": "L'exportateur turc Elpa Gıda signale une baisse des volumes d'avocats cocktails.",
-      "origin_code": "TUR",
-      "origin_label": "Turquie",
-      "published_at": "2026-12-15T16:04:00+01:00",
+      "id": "attention-f72dfdc5ee37c758",
+      "article_id": "1797401176_0",
+      "url": "https://www.freshplaza.it/article/9901542/offriamo-ai-nostri-clienti-una-fornitura-costante-da-namibia-e-sudafrica/",
+      "source": "FreshPlaza IT",
+      "title": "Karsten assure un approvisionnement constant en agrumes sud-africains",
+      "summary": "Un producteur assure une fourniture régulière de fruits depuis ses propres exploitations agricoles",
+      "origin_code": "ZAF",
+      "origin_label": "Afrique du Sud",
+      "published_at": "2026-12-16T06:00:00+01:00",
       "published_at_source": "rss",
       "signal_type": "availability",
       "signal_label": "Disponibilité",
       "icon": "availability",
       "products": [
-        "avocat"
+        "grape"
       ],
-      "age_hours": 3
+      "age_hours": 1
     }
   ],
   "articles": [
+    {
+      "id": "1797401176_5",
+      "timestamp": "2026-12-16T06:06:16.433360+00:00",
+      "title": "Partenariat pour un entrepôt automatisé de produits frais en Italie -- 15/12/2026 13:35",
+      "category": "MOUVEMENTS ENSEIGNES",
+      "commercials": [],
+      "products": [],
+      "origins": [
+        "ITA"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">MOUVEMENTS ENSEIGNES</div><div class=\"news-title\">Partenariat pour un entrepôt automatisé de produits frais en Italie -- <span class=\"news-date\">15/12/2026 13:35</span></div><div class=\"news-body\">Le groupement de distribution italien Maxi Di s&#x27;associe à System Logistics pour construire un entrepôt de produits frais automatisé à Vercelli. Ce projet technologique vise à optimiser la logistique des enseignes Famila, A&amp;O et Galassia. <span class=\"news-reason\">Investissement logistique majeur chez un distributeur italien (Maxi Di), impactant la distribution des fruits frais sur un marché Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9901140/systeme-logistics-et-maxi-di-vont-construire-un-entrepot-automatise-de-produits-frais-en-italie/\" target=\"_blank\">FreshPlaza FR -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">RETAILER MOVEMENTS</div><div class=\"news-title\">Partnership for an automated fresh produce warehouse in Italy -- <span class=\"news-date\">15/12/2026 13:35</span></div><div class=\"news-body\">The Italian distribution group Maxi Di is partnering with System Logistics to build an automated fresh produce warehouse in Vercelli. This technological project aims to optimize the logistics of the Famila, A&amp;O, and Galassia banners. <span class=\"news-reason\">Major logistical investment at an Italian distributor (Maxi Di), impacting fresh fruit distribution in a Mehadrin market.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9901140/systeme-logistics-et-maxi-di-vont-construire-un-entrepot-automatise-de-produits-frais-en-italie/\" target=\"_blank\">FreshPlaza FR -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תנועות רשתות שיווק</div><div class=\"news-title\">שותפות להקמת מחסן אוטומטי למוצרים טריים באיטליה -- <span class=\"news-date\">15/12/2026 13:35</span></div><div class=\"news-body\">קבוצת ההפצה האיטלקית Maxi Di משתפת פעולה עם System Logistics להקמת מחסן מוצרים טריים אוטומטי בוורצ'לי. פרויקט טכנולוגי זה נועד לייעל את הלוגיסטיקה של הרשתות Famila, A&amp;O ו-Galassia. <span class=\"news-reason\">השקעה לוגיסטית משמעותית אצל מפיץ איטלקי (Maxi Di), המשפיעה על הפצת פירות טריים בשוק של מהדרין.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9901140/systeme-logistics-et-maxi-di-vont-construire-un-entrepot-automatise-de-produits-frais-en-italie/\" target=\"_blank\">FreshPlaza FR -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797401176_4",
+      "timestamp": "2026-12-16T06:06:16.433360+00:00",
+      "title": "Principaux marchés d&#x27;exportation des fruits et légumes espagnols",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [],
+      "products": [],
+      "origins": [
+        "FRA",
+        "ITA",
+        "ESP",
+        "DEU",
+        "NLD",
+        "PRT"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Principaux marchés d&#x27;exportation des fruits et légumes espagnols -- <span class=\"news-date\">15/12/2026 16:04</span></div><div class=\"news-body\">De janvier à septembre 2026, l&#x27;Allemagne, la France et le Royaume-Uni sont les trois principales destinations des exportations espagnoles de fruits et légumes frais en volume. Le classement inclut également le Portugal, les Pays-Bas et l&#x27;Italie parmi les marchés européens majeurs. <span class=\"news-reason\">Analyse des flux d&#x27;exportation d&#x27;une origine majeure (Espagne) vers les marchés cibles de Mehadrin (France, Allemagne, UK).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902875/los-20-principales-destinos-de-la-exportacion-espanola-de-frutas-y-hortalizas-frescas/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Main export markets for Spanish fruits and vegetables -- <span class=\"news-date\">15/12/2026 16:04</span></div><div class=\"news-body\">From January to September 2026, Germany, France, and the United Kingdom are the three main destinations for Spanish fresh fruit and vegetable exports by volume. The ranking also includes Portugal, the Netherlands, and Italy among the major European markets. <span class=\"news-reason\">Analysis of export flows from a major origin (Spain) to Mehadrin's target markets (France, Germany, UK).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902875/los-20-principales-destinos-de-la-exportacion-espanola-de-frutas-y-hortalizas-frescas/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">שוקי הייצוא העיקריים של פירות וירקות ספרדיים -- <span class=\"news-date\">15/12/2026 16:04</span></div><div class=\"news-body\">מינואר עד ספטמבר 2026, גרמניה, צרפת ובריטניה הן שלושת היעדים העיקריים לייצוא פירות וירקות טריים מספרד לפי נפח. הדירוג כולל גם את פורטוגל, הולנד ואיטליה בין השווקים האירופיים המרכזיים. <span class=\"news-reason\">ניתוח זרמי הייצוא ממקור מרכזי (ספרד) אל שוקי היעד של מהדרין (צרפת, גרמניה, בריטניה).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902875/los-20-principales-destinos-de-la-exportacion-espanola-de-frutas-y-hortalizas-frescas/\" target=\"_blank\">FreshPlaza ES -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797401176_3",
+      "timestamp": "2026-12-16T06:06:16.433360+00:00",
+      "title": "Italie : perturbations et hausse des volumes de clémentines -- 16/12/2026 06:00",
+      "category": "ALERTES SUPPLY",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [
+        "mandarine"
+      ],
+      "origins": [
+        "ITA"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Italie : perturbations et hausse des volumes de clémentines -- <span class=\"news-date\">16/12/2026 06:00</span></div><div class=\"news-body\">La campagne des agrumes en Italie est perturbée par des attaques de ravageurs et une grève des transports. Malgré une contraction générale des ventes, les volumes de clémentines enregistrent une légère augmentation par rapport à la saison précédente. <span class=\"news-reason\">Informations sur la campagne des clémentines en Italie avec mention de hausse de volumes et de problèmes logistiques/sanitaires.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902779/e-preferibile-avere-un-rapporto-diretto-con-il-buyer/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Italy: disruptions and increase in clementine volumes -- <span class=\"news-date\">16/12/2026 06:00</span></div><div class=\"news-body\">The citrus campaign in Italy is disrupted by pest attacks and a transport strike. Despite a general contraction in sales, the volumes of clementines show a slight increase compared to the previous season. <span class=\"news-reason\">Information on the clementine campaign in Italy with mention of volume increases and logistical/sanitary problems.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902779/e-preferibile-avere-un-rapporto-diretto-con-il-buyer/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">איטליה: שיבושים ועלייה בכמויות הקלמנטינות -- <span class=\"news-date\">16/12/2026 06:00</span></div><div class=\"news-body\">עונת ההדרים באיטליה משובשת עקב התקפות מזיקים ושביתת הובלה. למרות התכווצות כללית במכירות, כמויות הקלמנטינות רושמות עלייה קלה לעומת העונה הקודמת. <span class=\"news-reason\">מידע על עונת הקלמנטינות באיטליה תוך אזכור עלייה בכמויות ובעיות לוגיסטיות/סניטריות.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902779/e-preferibile-avere-un-rapporto-diretto-con-il-buyer/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797401176_2",
+      "timestamp": "2026-12-16T06:06:16.433360+00:00",
+      "title": "Impact de la crise en mer Rouge et de la concurrence turque sur les agrumes égyptiens",
+      "category": "ALERTES SUPPLY",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [],
+      "origins": [
+        "EGY",
+        "TUR"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Impact de la crise en mer Rouge et de la concurrence turque sur les agrumes égyptiens -- <span class=\"news-date\">16/12/2026 06:00</span></div><div class=\"news-body\">Les perspectives de la saison agrumicole égyptienne 2026/27 sont assombries par les tensions logistiques en mer Rouge et une rivalité accrue avec l&#x27;origine turque. Les exportateurs prévoient des conditions de marché difficiles pour acheminer les volumes vers l&#x27;Europe. <span class=\"news-reason\">Alerte majeure sur l&#x27;approvisionnement et la concurrence pour la campagne d&#x27;agrumes 2026/27.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901112/agrumi-egiziani-la-crisi-nel-mar-rosso-e-la-concorrenza-turca-minacciano-la-stagione-2026-27/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">The Red Sea crisis and Turkish competition weigh on Egyptian citrus -- <span class=\"news-date\">16/12/2026 06:00</span></div><div class=\"news-body\">The outlook for the 2026/27 Egyptian citrus season is overshadowed by logistical tensions in the Red Sea and increased rivalry with the Turkish origin. Exporters foresee difficult market conditions for shipping volumes to Europe. <span class=\"news-reason\">Major alert on supply and competition for the 2026/27 citrus campaign.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901112/agrumi-egiziani-la-crisi-nel-mar-rosso-e-la-concorrenza-turca-minacciano-la-stagione-2026-27/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">המשבר בים האדום והתחרות הטורקית מכבידים על ההדרים המצריים -- <span class=\"news-date\">16/12/2026 06:00</span></div><div class=\"news-body\">התחזיות לעונת ההדרים המצרית 2026/27 מעורפלות בשל המתיחות הלוגיסטית בים האדום ותחרות גוברת עם המקור הטורקי. היצואנים צופים תנאי שוק קשים להעברת הכמויות לאירופה. <span class=\"news-reason\">התראה מרכזית על האספקה והתחרות עבור עונת ההדרים 2026/27.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901112/agrumi-egiziani-la-crisi-nel-mar-rosso-e-la-concorrenza-turca-minacciano-la-stagione-2026-27/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797401176_1",
+      "timestamp": "2026-12-16T06:06:16.433360+00:00",
+      "title": "Les exportateurs égyptiens de dattes ciblent le marché du Ramadan au Maroc -- 16/12/2026 06:00",
+      "category": "CONCURRENCE ORIGINES",
+      "commercials": [
+        "Jessica"
+      ],
+      "products": [
+        "date"
+      ],
+      "origins": [
+        "MAR"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Les exportateurs égyptiens de dattes ciblent le marché du Ramadan au Maroc -- <span class=\"news-date\">16/12/2026 06:00</span></div><div class=\"news-body\">Lors du salon Dates Africa, les exportateurs égyptiens ont affiché leur ambition de renforcer leurs positions au Maroc. Cependant, ils redoutent de manquer la fenêtre commerciale cruciale du Ramadan en raison de possibles contraintes logistiques ou réglementaires. <span class=\"news-reason\">Concurrence directe sur le marché des dattes entre deux origines clés de Mehadrin lors d&#x27;une période de forte consommation.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9900686/gli-esportatori-egiziani-di-datteri-temono-di-perdere-la-campagna-del-ramadan-in-marocco/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">Egyptian date exporters target the Ramadan market in Morocco -- <span class=\"news-date\">16/12/2026 06:00</span></div><div class=\"news-body\">At the Dates Africa trade show, Egyptian exporters displayed their ambition to strengthen their positions in Morocco. However, they fear missing the crucial Ramadan commercial window due to possible logistical or regulatory constraints. <span class=\"news-reason\">Direct competition in the date market between two key Mehadrin origins during a period of high consumption.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9900686/gli-esportatori-egiziani-di-datteri-temono-di-perdere-la-campagna-del-ramadan-in-marocco/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות בין מקורות</div><div class=\"news-title\">יצואני תמרים מצרים מכוונים לשוק הרמדאן במרוקו -- <span class=\"news-date\">16/12/2026 06:00</span></div><div class=\"news-body\">במהלך תערוכת Dates Africa, יצואנים מצרים הביעו את שאיפתם לחזק את מעמדם במרוקו. עם זאת, הם חוששים להחמיץ את חלון ההזדמנויות המסחרי המכריע של הרמדאן עקב מגבלות לוגיסטיות או רגולטוריות אפשריות. <span class=\"news-reason\">תחרות ישירה בשוק התמרים בין שני מקורות מרכזיים עבור מהדרין במהלך תקופה של צריכה גבוהה.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9900686/gli-esportatori-egiziani-di-datteri-temono-di-perdere-la-campagna-del-ramadan-in-marocco/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797401176_0",
+      "timestamp": "2026-12-16T06:06:16.433360+00:00",
+      "title": "Karsten assure un approvisionnement constant en agrumes sud-africains en Europe",
+      "category": "ALERTES SUPPLY",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [],
+      "origins": [
+        "ZAF",
+        "NLD"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Karsten assure un approvisionnement constant en agrumes sud-africains en Europe -- <span class=\"news-date\">16/12/2026 06:00</span></div><div class=\"news-body\">Le producteur sud-africain Karsten a ouvert un bureau de vente aux Pays-Bas pour commercialiser ses agrumes directement en Europe. L&#x27;entreprise met l&#x27;accent sur une fourniture constante et régulière provenant exclusivement de ses propres fermes agricoles pour sécuriser le marché. <span class=\"news-reason\">Information sur la stratégie de distribution et la disponibilité des agrumes d&#x27;une origine majeure vers le marché européen.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901542/offriamo-ai-nostri-clienti-una-fornitura-costante-da-namibia-e-sudafrica/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Karsten guarantees a constant supply of South African citrus in Europe -- <span class=\"news-date\">16/12/2026 06:00</span></div><div class=\"news-body\">South African producer Karsten has opened a sales office in the Netherlands to market its citrus directly in Europe. The company emphasizes a constant and regular supply coming exclusively from its own agricultural farms to secure the market. <span class=\"news-reason\">Information on the distribution strategy and availability of citrus from a major origin to the European market.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901542/offriamo-ai-nostri-clienti-una-fornitura-costante-da-namibia-e-sudafrica/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">Karsten מבטיחה אספקה קבועה של הדרים מדרום אפריקה לאירופה -- <span class=\"news-date\">16/12/2026 06:00</span></div><div class=\"news-body\">היצרנית הדרום אפריקאית Karsten פתחה משרד מכירות בהולנד כדי לשווק את ההדרים שלה ישירות באירופה. החברה שמה דגש על אספקה קבועה וסדירה המגיעה אך ורק מהחוות החקלאיות שלה כדי להבטיח את השוק. <span class=\"news-reason\">מידע על אסטרטגיית ההפצה וזמינות ההדרים ממקור מרכזי לשוק האירופי.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901542/offriamo-ai-nostri-clienti-una-fornitura-costante-da-namibia-e-sudafrica/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
+    },
     {
       "id": "1797358037_2",
       "timestamp": "2026-12-15T18:07:17.243457+00:00",
@@ -236,7 +337,7 @@
     {
       "id": "1797347156_3",
       "timestamp": "2026-12-15T15:05:56.479130+00:00",
-      "title": "Caroline du Nord : diversification de l&#x27;offre de patates douces avec la variété Purple Majesty",
+      "title": "Caroline du Nord : diversification de l’offre de patates douces avec la variété Purple Majesty",
       "category": "CONCURRENCE ORIGINES",
       "commercials": [
         "Ophélie"
@@ -245,7 +346,7 @@
         "sweet_potato"
       ],
       "origins": [],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Caroline du Nord : diversification de l&#x27;offre de patates douces avec la variété Purple Majesty -- <span class=\"news-date\">14/12/2026 15:50</span></div><div class=\"news-body\">Pour la saison 2026-2027, la Caroline du Nord augmente ses surfaces de culture de patates douces. L&#x27;entreprise J. Roland Wood Farms introduit la variété Purple Majesty à chair violette pour diversifier son offre destinée aux marchés d&#x27;exportation. <span class=\"news-reason\">L&#x27;article annonce une augmentation des surfaces de production et l&#x27;introduction d&#x27;une nouvelle variété de patate douce pour l&#x27;exportation.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902078/carolina-del-norte-amplia-su-oferta-exportadora-de-batata-con-la-variedad-de-carne-morada-purple-majesty/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Caroline du Nord : diversification de l’offre de patates douces avec la variété Purple Majesty -- <span class=\"news-date\">14/12/2026 15:50</span></div><div class=\"news-body\">Pour la saison 2026-2027, la Caroline du Nord augmente ses surfaces de culture de patates douces. L&#x27;entreprise J. Roland Wood Farms introduit la variété Purple Majesty à chair violette pour diversifier son offre destinée aux marchés d&#x27;exportation. <span class=\"news-reason\">L&#x27;article annonce une augmentation des surfaces de production et l&#x27;introduction d&#x27;une nouvelle variété de patate douce pour l&#x27;exportation.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902078/carolina-del-norte-amplia-su-oferta-exportadora-de-batata-con-la-variedad-de-carne-morada-purple-majesty/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">North Carolina: expanding the sweet potato offering with the Purple Majesty variety -- <span class=\"news-date\">14/12/2026 15:50</span></div><div class=\"news-body\">For the 2026-2027 season, North Carolina is increasing its sweet potato cultivation areas. The company J. Roland Wood Farms is introducing the purple-fleshed Purple Majesty variety to diversify its offering for export markets. <span class=\"news-reason\">The article announces an increase in production areas and the introduction of a new sweet potato variety for export.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902078/carolina-del-norte-amplia-su-oferta-exportadora-de-batata-con-la-variedad-de-carne-morada-purple-majesty/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות מקורות</div><div class=\"news-title\">צפון קרוליינה : הרחבת היצע הבטטות עם זן ה-Purple Majesty -- <span class=\"news-date\">14/12/2026 15:50</span></div><div class=\"news-body\">לעונת 2026-2027, צפון קרוליינה מגדילה את שטחי גידול הבטטות שלה. חברת J. Roland Wood Farms מציגה את זן ה-Purple Majesty בעל הציפה הסגולה כדי לגוון את ההיצע המיועד לשווקי היצוא. <span class=\"news-reason\">הכתבה מכריזה על גידול בשטחי הייצור ועל הכנסת זן בטטה חדש לייצוא.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9902078/carolina-del-norte-amplia-su-oferta-exportadora-de-batata-con-la-variedad-de-carne-morada-purple-majesty/\" target=\"_blank\">FreshPlaza ES -- קרא את הכתבה</a></div></div>"
     },
@@ -997,14 +1098,14 @@
     {
       "id": "1797228332_1",
       "timestamp": "2026-12-14T06:05:32.589001+00:00",
-      "title": "Le Pakistan prévoit une production record de 3,8 millions de tonnes d&#x27;agrumes",
+      "title": "Pakistan : production record de 3,8 millions de tonnes d&#x27;agrumes attendue",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Nadia"
       ],
       "products": [],
       "origins": [],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Le Pakistan prévoit une production record de 3,8 millions de tonnes d&#x27;agrumes -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">Pour la saison 2026/27, le Pakistan anticipe une récolte d&#x27;agrumes historique de 3,8 millions de tonnes. Les fruits présentent une qualité supérieure et des calibres plus importants. Cependant, l&#x27;exportation vers les marchés mondiaux est compliquée par la fermeture de la frontière avec l&#x27;Afghanistan et une hausse significative des coûts de transport. <span class=\"news-reason\">Information sur les volumes de production d&#x27;un pays concurrent direct sur le marché européen des agrumes.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899363/il-pakistan-prevede-un-raccolto-record-di-3-8-milioni-di-tonnellate-di-agrumi/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Pakistan : production record de 3,8 millions de tonnes d&#x27;agrumes attendue -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">Pour la saison 2026/27, le Pakistan anticipe une récolte d&#x27;agrumes historique de 3,8 millions de tonnes. Les fruits présentent une qualité supérieure et des calibres plus importants. Cependant, l&#x27;exportation vers les marchés mondiaux est compliquée par la fermeture de la frontière avec l&#x27;Afghanistan et une hausse significative des coûts de transport. <span class=\"news-reason\">Information sur les volumes de production d&#x27;un pays concurrent direct sur le marché européen des agrumes.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899363/il-pakistan-prevede-un-raccolto-record-di-3-8-milioni-di-tonnellate-di-agrumi/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Pakistan forecasts a record harvest of 3.8 million tons of citrus -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">For the 2026/27 season, Pakistan anticipates a historic citrus harvest of 3.8 million tons. The fruit shows superior quality and larger sizes. However, exports to global markets are complicated by the closure of the border with Afghanistan and a significant increase in transport costs. <span class=\"news-reason\">Information on production volumes of a direct competitor country in the European citrus market.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899363/il-pakistan-prevede-un-raccolto-record-di-3-8-milioni-di-tonnellate-di-agrumi/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">פקיסטן צופה יבול שיא של 3.8 מיליון טון פירות הדר -- <span class=\"news-date\">14/12/2026 06:00</span></div><div class=\"news-body\">לעונת 2026/27, פקיסטן צופה יבול הדרים היסטורי של 3.8 מיליון טון. הפירות מציגים איכות מעולה וגדלים גדולים יותר. עם זאת, הייצוא לשווקים העולמיים מסובך בשל סגירת הגבול עם אפגניסטן ועלייה משמעותית בעלויות ההובלה. <span class=\"news-reason\">מידע על היקפי ייצור של מדינה המתחרה ישירות בשוק ההדרים האירופי.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9899363/il-pakistan-prevede-un-raccolto-record-di-3-8-milioni-di-tonnellate-di-agrumi/\" target=\"_blank\">FreshPlaza IT -- לקריאת הכתבה</a></div></div>"
     },
