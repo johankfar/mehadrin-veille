@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19T09:05:53.690082+00:00",
-  "article_count": 67,
+  "last_updated": "2026-12-19T19:36:07.942841+00:00",
+  "article_count": 63,
   "attention_points": [
     {
       "id": "attention-25d19b9b86c68d66",
@@ -19,7 +19,7 @@
       "products": [
         "mango"
       ],
-      "age_hours": 18
+      "age_hours": 29
     },
     {
       "id": "attention-5a6655251d6ac205",
@@ -38,26 +38,24 @@
       "products": [
         "sweet_potato"
       ],
-      "age_hours": 18
+      "age_hours": 29
     },
     {
-      "id": "attention-1b64852584b5e101",
-      "article_id": "1797601046_0",
-      "url": "https://www.freshplaza.com/article/9904109/mission-produce-s-avocado-volumes-rise-50-in-fourth-quarter/",
-      "source": "FreshPlaza",
-      "title": "Mission Produce augmente ses volumes d'avocats",
-      "summary": "Les volumes de ventes d'avocats progressent de cinquante pour cent au quatrième trimestre",
-      "origin_code": "PER",
-      "origin_label": "Pérou",
-      "published_at": "2026-12-18T13:33:00+01:00",
+      "id": "attention-8ba56b3734b6c24a",
+      "article_id": "1797708967_0",
+      "url": "https://www.hortidaily.com/article/9903050/the-top-20-destinations-for-spanish-fresh-fruit-and-vegetable-exports/",
+      "source": "HortiDaily",
+      "title": "Les marchés exports des produits espagnols",
+      "summary": "De janvier à septembre 2026 l'Espagne a exporté ses fruits et légumes principalement.",
+      "origin_code": "FRA",
+      "origin_label": "France",
+      "published_at": "2026-12-18T13:47:00+01:00",
       "published_at_source": "rss",
       "signal_type": "volume",
       "signal_label": "Volumes",
       "icon": "volume",
-      "products": [
-        "avocat"
-      ],
-      "age_hours": 20
+      "products": [],
+      "age_hours": 30
     },
     {
       "id": "attention-28bcfd31eea7ec20",
@@ -77,14 +75,32 @@
         "mango",
         "papaya"
       ],
-      "age_hours": 23
+      "age_hours": 34
     }
   ],
   "articles": [
     {
+      "id": "1797708967_0",
+      "timestamp": "2026-12-19T19:36:07.942841+00:00",
+      "title": "Top 20 des destinations des exportations espagnoles de fruits et légumes -- 18/12/2026 13:47",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [],
+      "products": [],
+      "origins": [
+        "FRA",
+        "ITA",
+        "ESP",
+        "DEU",
+        "NLD"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Top 20 des destinations des exportations espagnoles de fruits et légumes -- <span class=\"news-date\">18/12/2026 13:47</span></div><div class=\"news-body\">De janvier à septembre 2026, l&#x27;Espagne a exporté ses fruits et légumes principalement vers l&#x27;Allemagne et la France. Le Royaume-Uni, les Pays-Bas et l&#x27;Italie complètent le haut du classement des destinations par volume, illustrant la dépendance aux marchés de l&#x27;Europe de l&#x27;Ouest. <span class=\"news-reason\">Information sur les volumes d&#x27;exportation d&#x27;une origine majeure (Espagne) vers les principaux marchés européens de Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.hortidaily.com/article/9903050/the-top-20-destinations-for-spanish-fresh-fruit-and-vegetable-exports/\" target=\"_blank\">HortiDaily -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Top 20 destinations for Spanish fruit and vegetable exports -- <span class=\"news-date\">18/12/2026 13:47</span></div><div class=\"news-body\">From January to September 2026, Spain exported its fruits and vegetables mainly to Germany and France. The United Kingdom, the Netherlands and Italy complete the top of the destination rankings by volume, illustrating the dependence on Western European markets. <span class=\"news-reason\">Information on export volumes from a major origin (Spain) to Mehadrin's main European markets.</span></div><div class=\"news-source\"><a href=\"https://www.hortidaily.com/article/9903050/the-top-20-destinations-for-spanish-fresh-fruit-and-vegetable-exports/\" target=\"_blank\">HortiDaily -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">20 היעדים המובילים של יצוא פירות וירקות מספרד -- <span class=\"news-date\">18/12/2026 13:47</span></div><div class=\"news-body\">מינואר עד ספטמבר 2026, ספרד ייצאה את הפירות והירקות שלה בעיקר לגרמניה ולצרפת. בריטניה, הולנד ואיטליה משלימות את ראש דירוג היעדים לפי נפח, מה שממחיש את התלות בשווקי מערב אירופה. <span class=\"news-reason\">מידע על כמויות ייצוא ממקור מרכזי (ספרד) לשווקים האירופיים העיקריים של מהדרין.</span></div><div class=\"news-source\"><a href=\"https://www.hortidaily.com/article/9903050/the-top-20-destinations-for-spanish-fresh-fruit-and-vegetable-exports/\" target=\"_blank\">HortiDaily -- קרא את הכתבה</a></div></div>"
+    },
+    {
       "id": "1797671153_0",
       "timestamp": "2026-12-19T09:05:53.690082+00:00",
-      "title": "Le lancement anticipé de la campagne des oranges égyptiennes stabilisera les prix",
+      "title": "Le démarrage précoce de la campagne des oranges égyptiennes stabilisera les prix",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Nadia"
@@ -95,7 +111,7 @@
       "origins": [
         "EGY"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Le lancement anticipé de la campagne des oranges égyptiennes stabilisera les prix -- <span class=\"news-date\">18/12/2026 06:05</span></div><div class=\"news-body\">La saison des exportations d&#x27;oranges d&#x27;Égypte a débuté le 25 novembre, soit nettement plus tôt que l&#x27;année précédente où elle avait commencé le 15 décembre. Ce démarrage anticipé est perçu positivement par les exportateurs car il devrait permettre de stabiliser l&#x27;offre et les prix sur les marchés internationaux après une saison passée marquée par des retards. <span class=\"news-reason\">L&#x27;article fournit des dates précises sur le début de la campagne d&#x27;exportation d&#x27;une origine concurrente majeure (Égypte) pour les oranges, avec un impact prévu sur la stabilité des prix.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901107/l-inizio-anticipato-della-campagna-delle-arance-in-egitto-contribuira-a-stabilizzare-i-prezzi/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Le démarrage précoce de la campagne des oranges égyptiennes stabilisera les prix -- <span class=\"news-date\">18/12/2026 06:05</span></div><div class=\"news-body\">La saison des exportations d&#x27;oranges d&#x27;Égypte a débuté le 25 novembre, soit nettement plus tôt que l&#x27;année précédente où elle avait commencé le 15 décembre. Ce démarrage anticipé est perçu positivement par les exportateurs car il devrait permettre de stabiliser l&#x27;offre et les prix sur les marchés internationaux après une saison passée marquée par des retards. <span class=\"news-reason\">L&#x27;article fournit des dates précises sur le début de la campagne d&#x27;exportation d&#x27;une origine concurrente majeure (Égypte) pour les oranges, avec un impact prévu sur la stabilité des prix.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901107/l-inizio-anticipato-della-campagna-delle-arance-in-egitto-contribuira-a-stabilizzare-i-prezzi/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">The early start of the Egyptian orange season will stabilize prices -- <span class=\"news-date\">18/12/2026 06:05</span></div><div class=\"news-body\">Egypt&#x27;s orange export season began on November 25, significantly earlier than the previous year when it started on December 15. This early start is seen positively by exporters as it should help stabilize supply and prices on international markets after a past season marked by delays. <span class=\"news-reason\">The article provides specific dates on the start of the export campaign of a major competing origin (Egypt) for oranges, with an expected impact on price stability.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901107/l-inizio-anticipato-della-campagna-delle-arance-in-egitto-contribuira-a-stabilizzare-i-prezzi/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">הפתיחה המוקדמת של עונת התפוזים המצרית תייצב את המחירים -- <span class=\"news-date\">18/12/2026 06:05</span></div><div class=\"news-body\">עונת ייצוא התפוזים ממצרים החלה ב-25 בנובמבר, מוקדם משמעותית מהשנה שעברה שבה היא החלה ב-15 בדצמבר. פתיחה מוקדמת זו נתפסת באופן חיובי על ידי היצואנים כיוון שהיא צפויה לאפשר את ייצוב ההיצע והמחירים בשווקים הבינלאומיים לאחר עונה קודמת שהתאפיינה בעיכובים. <span class=\"news-reason\">המאמר מספק תאריכים מדויקים לגבי תחילת קמפיין הייצוא של מקור מתחרה מרכזי (מצרים) עבור תפוזים, עם השפעה צפויה על יציבות המחירים.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901107/l-inizio-anticipato-della-campagna-delle-arance-in-egitto-contribuira-a-stabilizzare-i-prezzi/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
     },
@@ -420,7 +436,7 @@
     {
       "id": "1797584843_5",
       "timestamp": "2026-12-18T09:07:23.448557+00:00",
-      "title": "Impact majeur du phénomène El Niño sur la production de mangues et d&#x27;avocats au Pérou",
+      "title": "Répercussions majeures du phénomène El Niño sur la production de mangues et d&#x27;avocats au Pérou",
       "category": "ALERTES SUPPLY",
       "commercials": [
         "Ophélie"
@@ -432,7 +448,7 @@
       "origins": [
         "PER"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Impact majeur du phénomène El Niño sur la production de mangues et d&#x27;avocats au Pérou -- <span class=\"news-date\">17/12/2026 16:01</span></div><div class=\"news-body\">Le phénomène climatique El Niño 2026-2027 est annoncé comme l&#x27;un des plus intenses jamais documentés dans le Pacifique. Cette situation altère gravement les précipitations et les températures sur la côte occidentale de l&#x27;Amérique du Sud, menaçant directement les récoltes et les exportations péruviennes de mangues et d&#x27;avocats. <span class=\"news-reason\">Alerte climatique sérieuse impactant les volumes d&#x27;une origine concurrente clé pour Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9903529/mangos-uvas-y-aguacates-peruanos-las-exportaciones-que-mas-sufriran-por-el-el-nino-de-2026-2027/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Répercussions majeures du phénomène El Niño sur la production de mangues et d&#x27;avocats au Pérou -- <span class=\"news-date\">17/12/2026 16:01</span></div><div class=\"news-body\">Le phénomène climatique El Niño 2026-2027 est annoncé comme l&#x27;un des plus intenses jamais documentés dans le Pacifique. Cette situation altère gravement les précipitations et les températures sur la côte occidentale de l&#x27;Amérique du Sud, menaçant directement les récoltes et les exportations péruviennes de mangues et d&#x27;avocats. <span class=\"news-reason\">Alerte climatique sérieuse impactant les volumes d&#x27;une origine concurrente clé pour Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9903529/mangos-uvas-y-aguacates-peruanos-las-exportaciones-que-mas-sufriran-por-el-el-nino-de-2026-2027/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Major impact of the El Niño phenomenon on mangoes and avocados from Peru -- <span class=\"news-date\">17/12/2026 16:01</span></div><div class=\"news-body\">The 2026-2027 El Niño climatic phenomenon is predicted to be one of the most intense ever documented in the Pacific. This situation is severely altering rainfall and temperatures on the western coast of South America, directly threatening Peruvian harvests and exports of mangoes and avocados. <span class=\"news-reason\">Serious climate alert impacting volumes from a key competing origin for Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9903529/mangos-uvas-y-aguacates-peruanos-las-exportaciones-que-mas-sufriran-por-el-el-nino-de-2026-2027/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות שרשרת אספקה</div><div class=\"news-title\">השפעה משמעותית של תופעת אל ניניו על המנגו והאבוקדו מפרו -- <span class=\"news-date\">17/12/2026 16:01</span></div><div class=\"news-body\">תופעת האקלים אל ניניו 2026-2027 צפויה להיות אחת העוצמתיות ביותר שתועדו אי פעם באוקיינוס השקט. מצב זה משנה באופן חמור את המשקעים והטמפרטורות בחוף המערבי של דרום אמריקה, ומאיים ישירות על היבולים ועל הייצוא הפרואני של מנגו ואבוקדו. <span class=\"news-reason\">התראת אקלים חמורה המשפיעה על הנפחים של מקור מתחרה מרכזי עבור מהדרין.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9903529/mangos-uvas-y-aguacates-peruanos-las-exportaciones-que-mas-sufriran-por-el-el-nino-de-2026-2027/\" target=\"_blank\">FreshPlaza ES -- לקריאת המאמר</a></div></div>"
     },
@@ -583,7 +599,7 @@
     {
       "id": "1797574018_3",
       "timestamp": "2026-12-18T06:06:58.040467+00:00",
-      "title": "Les exportateurs turcs d’agrumes sous pression malgré des volumes élevés",
+      "title": "Les exportateurs turcs d&#x27;agrumes sous pression malgré des volumes élevés",
       "category": "ALERTES SUPPLY",
       "commercials": [
         "Nadia"
@@ -592,7 +608,7 @@
       "origins": [
         "TUR"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Les exportateurs turcs d’agrumes sous pression malgré des volumes élevés -- <span class=\"news-date\">18/12/2026 06:05</span></div><div class=\"news-body\">Les exportateurs turcs d&#x27;agrumes subissent une forte pression cette saison malgré des volumes de production supérieurs. Les problèmes sont liés à l&#x27;épuisement des quotas de permis de transit, aux attentes prolongées des camions aux frontières et à l&#x27;augmentation des coûts de production. <span class=\"news-reason\">Information critique sur les volumes de production élevés en Turquie et les problèmes logistiques impactant l&#x27;offre.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902026/la-turchia-occupa-una-posizione-solida-sul-mercato-grazie-alle-rese-elevate-e-a-un-infrastruttura-ben-sviluppata/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Les exportateurs turcs d&#x27;agrumes sous pression malgré des volumes élevés -- <span class=\"news-date\">18/12/2026 06:05</span></div><div class=\"news-body\">Les exportateurs turcs d&#x27;agrumes subissent une forte pression cette saison malgré des volumes de production supérieurs. Les problèmes sont liés à l&#x27;épuisement des quotas de permis de transit, aux attentes prolongées des camions aux frontières et à l&#x27;augmentation des coûts de production. <span class=\"news-reason\">Information critique sur les volumes de production élevés en Turquie et les problèmes logistiques impactant l&#x27;offre.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902026/la-turchia-occupa-una-posizione-solida-sul-mercato-grazie-alle-rese-elevate-e-a-un-infrastruttura-ben-sviluppata/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Strong pressure on Turkish citrus exporters despite high volumes -- <span class=\"news-date\">18/12/2026 06:05</span></div><div class=\"news-body\">Turkish citrus exporters are under heavy pressure this season despite higher production volumes. Issues are related to the exhaustion of transit permit quotas, long truck wait times at borders, and increasing production costs. <span class=\"news-reason\">Critical information on high production volumes in Turkey and logistical issues impacting supply.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902026/la-turchia-occupa-una-posizione-solida-sul-mercato-grazie-alle-rese-elevate-e-a-un-infrastruttura-ben-sviluppata/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">לחץ כבד על יצואני הדרים טורקים למרות כמויות גבוהות -- <span class=\"news-date\">18/12/2026 06:05</span></div><div class=\"news-body\">יצואני הדרים טורקים נתונים ללחץ כבד העונה למרות היקפי ייצור גבוהים יותר. הבעיות קשורות לניצול מכסות אישורי המעבר, המתנות ממושכות של משאיות בגבולות ועלייה בעלויות הייצור. <span class=\"news-reason\">מידע קריטי על היקפי ייצור גבוהים בטורקיה ובעיות לוגיסטיות המשפיעות על ההיצע.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902026/la-turchia-occupa-una-posizione-solida-sul-mercato-grazie-alle-rese-elevate-e-a-un-infrastruttura-ben-sviluppata/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
     },
@@ -757,7 +773,7 @@
     {
       "id": "1797530846_1",
       "timestamp": "2026-12-17T18:07:26.630158+00:00",
-      "title": "Production d&#x27;agrumes en Afrique du Sud : hausse des volumes et réduction des calibres",
+      "title": "Production d’agrumes en Afrique du Sud : hausse des volumes et réduction des calibres",
       "category": "ALERTES SUPPLY",
       "commercials": [
         "Nadia"
@@ -768,7 +784,7 @@
       "origins": [
         "ZAF"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Production d&#x27;agrumes en Afrique du Sud : hausse des volumes et réduction des calibres -- <span class=\"news-date\">17/12/2026 06:05</span></div><div class=\"news-body\">Les producteurs du Cap Occidental en Afrique du Sud prévoient une augmentation de la production d&#x27;agrumes pour la saison prochaine. Toutefois, les fruits devraient être de plus petit calibre, une donnée cruciale après une campagne précédente marquée par l&#x27;effondrement des prix des oranges sur le marché européen. <span class=\"news-reason\">Prévisions de récolte pour un concurrent majeur (Afrique du Sud) sur les agrumes, avec impact sur la qualité (calibres).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901152/il-capo-occidentale-prevede-un-raccolto-piu-abbondante-di-agrumi-ma-con-frutti-di-calibro-piu-piccolo/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Production d’agrumes en Afrique du Sud : hausse des volumes et réduction des calibres -- <span class=\"news-date\">17/12/2026 06:05</span></div><div class=\"news-body\">Les producteurs du Cap Occidental en Afrique du Sud prévoient une augmentation de la production d&#x27;agrumes pour la saison prochaine. Toutefois, les fruits devraient être de plus petit calibre, une donnée cruciale après une campagne précédente marquée par l&#x27;effondrement des prix des oranges sur le marché européen. <span class=\"news-reason\">Prévisions de récolte pour un concurrent majeur (Afrique du Sud) sur les agrumes, avec impact sur la qualité (calibres).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901152/il-capo-occidentale-prevede-un-raccolto-piu-abbondante-di-agrumi-ma-con-frutti-di-calibro-piu-piccolo/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Citrus harvest in South Africa: volume increase and reduced sizes -- <span class=\"news-date\">17/12/2026 06:05</span></div><div class=\"news-body\">Growers in the Western Cape of South Africa expect an increase in citrus production for the next season. However, the fruit is expected to be of smaller size, a crucial factor following a previous campaign marked by the collapse of orange prices on the European market. <span class=\"news-reason\">Harvest forecasts for a major competitor (South Africa) on citrus, with impact on quality (sizes).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901152/il-capo-occidentale-prevede-un-raccolto-piu-abbondante-di-agrumi-ma-con-frutti-di-calibro-piu-piccolo/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\" dir=\"rtl\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">קטיף פירות הדר בדרום אפריקה: עלייה בכמויות וגדלים קטנים יותר -- <span class=\"news-date\">17/12/2026 06:05</span></div><div class=\"news-body\">המגדלים במחוז הכף המערבי בדרום אפריקה צופים עלייה בייצור פירות ההדר בעונה הבאה. עם זאת, הפירות צפויים להיות בגדלים קטנים יותר, נתון מכריע לאחר העונה הקודמת שהתאפיינה בצניחת מחירי התפוזים בשוק האירופי. <span class=\"news-reason\">תחזיות יבול עבור מתחרה מרכזי (דרום אפריקה) בתחום פירות ההדר, עם השפעה על האיכות (גדלים).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901152/il-capo-occidentale-prevede-un-raccolto-piu-abbondante-di-agrumi-ma-con-frutti-di-calibro-piu-piccolo/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
     },
@@ -1171,95 +1187,6 @@
       "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Perspectives favorables pour la récolte d&#x27;avocats 2027 en Californie -- <span class=\"news-date\">16/12/2026 13:21</span></div><div class=\"news-body\">L&#x27;exportateur Index Fresh anticipe une saison 2027 prometteuse pour les avocats de Californie. La récolte à venir présente une nouaison vigoureuse et bénéficie de conditions de culture favorables dans l&#x27;ensemble des zones de production. Cette offre domestique solide devrait garantir une disponibilité accrue pour les secteurs de la distribution et de la restauration. <span class=\"news-reason\">L&#x27;article analyse les prévisions de récolte d&#x27;un produit Mehadrin (avocat) sur un marché de référence.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9903114/an-early-positive-look-at-the-2027-california-avocado-season/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">Favorable outlook for the 2027 California avocado harvest -- <span class=\"news-date\">16/12/2026 13:21</span></div><div class=\"news-body\">Exporter Index Fresh anticipates a promising 2027 season for California avocados. The upcoming harvest shows vigorous fruit set and benefits from favorable growing conditions across all production areas. This solid domestic supply is expected to ensure increased availability for the retail and foodservice sectors. <span class=\"news-reason\">The article analyzes the harvest forecasts for a Mehadrin product (avocado) in a reference market.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9903114/an-early-positive-look-at-the-2027-california-avocado-season/\" target=\"_blank\">FreshPlaza -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות לפי מקורות</div><div class=\"news-title\">תחזיות חיוביות ליבול האבוקדו של קליפורניה לשנת 2027 -- <span class=\"news-date\">16/12/2026 13:21</span></div><div class=\"news-body\">היצואן Index Fresh צופה עונה מבטיחה בשנת 2027 עבור אבוקדו מקליפורניה. היבול הקרוב מציג חנטה נמרצת ונהנה מתנאי גידול נוחים בכל אזורי הייצור. היצע מקומי איתן זה צפוי להבטיח זמינות מוגברת למגזרי הקמעונאות וההסעדה. <span class=\"news-reason\">המאמר מנתח את תחזיות היבול של מוצר מהדרין (אבוקדו) בשוק ייחוס.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9903114/an-early-positive-look-at-the-2027-california-avocado-season/\" target=\"_blank\">FreshPlaza -- קרא את הכתבה</a></div></div>"
-    },
-    {
-      "id": "1797449806_0",
-      "timestamp": "2026-12-16T19:36:46.032540+00:00",
-      "title": "Un importateur indien ajuste ses volumes de mandarines chinoises selon la demande -- 16/12/2026 13:21",
-      "category": "PRIX &amp VOLUMES",
-      "commercials": [
-        "Nadia"
-      ],
-      "products": [
-        "mandarine"
-      ],
-      "origins": [
-        "IND"
-      ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Un importateur indien ajuste ses volumes de mandarines chinoises selon la demande -- <span class=\"news-date\">16/12/2026 13:21</span></div><div class=\"news-body\">L&#x27;importateur indien Fresko Universal rapporte un début de saison positif pour les mandarines chinoises, avec des arrivages maîtrisés pour correspondre à la capacité d&#x27;absorption du marché. L&#x27;entreprise suit attentivement les volumes pour maintenir l&#x27;équilibre entre l&#x27;offre et la demande locale. <span class=\"news-reason\">Information sur la gestion des volumes d&#x27;agrumes sur le marché indien, une origine Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9903302/indian-importer-keeps-chinese-mandarin-volumes-in-line-with-demand/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
-      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Indian importer adjusts Chinese mandarin volumes according to demand -- <span class=\"news-date\">16/12/2026 13:21</span></div><div class=\"news-body\">Indian importer Fresko Universal reports a positive start to the season for Chinese mandarins, with arrivals managed to match the market's absorption capacity. The company is closely monitoring volumes to maintain the balance between supply and local demand. <span class=\"news-reason\">Information on the management of citrus volumes on the Indian market, a Mehadrin origin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9903302/indian-importer-keeps-chinese-mandarin-volumes-in-line-with-demand/\" target=\"_blank\">FreshPlaza -- Read the article</a></div></div>",
-      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">יבואן הודי מתאים את כמויות המנדרינות הסיניות בהתאם לביקוש -- <span class=\"news-date\">16/12/2026 13:21</span></div><div class=\"news-body\">היבואן ההודי Fresko Universal מדווח על תחילת עונה חיובית עבור מנדרינות סיניות, עם הגעת סחורה מבוקרת המותאמת ליכולת הספיגה של השוק. החברה עוקבת מקרוב אחר הכמויות כדי לשמור על איזון בין ההיצע לביקוש המקומי. <span class=\"news-reason\">מידע על ניהול כמויות הדרים בשוק ההודי, מקור של מהדרין.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9903302/indian-importer-keeps-chinese-mandarin-volumes-in-line-with-demand/\" target=\"_blank\">FreshPlaza -- לקריאת הכתבה</a></div></div>"
-    },
-    {
-      "id": "1797444390_4",
-      "timestamp": "2026-12-16T18:06:30.411513+00:00",
-      "title": "Équateur : structuration de la filière d’exportation de l’avocat",
-      "category": "CONCURRENCE ORIGINES",
-      "commercials": [
-        "Ophélie"
-      ],
-      "products": [
-        "avocat"
-      ],
-      "origins": [],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Équateur : structuration de la filière d’exportation de l’avocat -- <span class=\"news-date\">16/12/2026 10:37</span></div><div class=\"news-body\">Les producteurs d&#x27;Équateur se regroupent pour transformer leur potentiel agricole en une offre d&#x27;exportation compétitive. L&#x27;objectif est de surmonter la fragmentation de la production et de standardiser les processus pour mieux répondre aux exigences des marchés internationaux de l&#x27;avocat. <span class=\"news-reason\">L&#x27;article décrit une stratégie de structuration de la filière avocat en Équateur, origine concurrente sur ce produit Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9902585/ecuadorianische-erzeuger-schliessen-sich-zusammen-um-die-avocados-des-landes-auf-die-internationalen-markte-zu-bringen/\" target=\"_blank\">FreshPlaza DE -- Lire l article</a></div></div>",
-      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">Ecuadorian producers join forces for avocado exports -- <span class=\"news-date\">16/12/2026 10:37</span></div><div class=\"news-body\">Producers in Ecuador are grouping together to transform their agricultural potential into a competitive export offering. The goal is to overcome production fragmentation and standardize processes to better meet the requirements of international avocado markets. <span class=\"news-reason\">The article describes a strategy for structuring the avocado sector in Ecuador, a competing origin for this Mehadrin product.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9902585/ecuadorianische-erzeuger-schliessen-sich-zusammen-um-die-avocados-des-landes-auf-die-internationalen-markte-zu-bringen/\" target=\"_blank\">FreshPlaza DE -- Read article</a></div></div>",
-      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות בין מקורות</div><div class=\"news-title\">מגדלים מאקוודור מתאחדים לצורך ייצוא האבוקדו שלהם -- <span class=\"news-date\">16/12/2026 10:37</span></div><div class=\"news-body\">מגדלים באקוודור מתאגדים כדי להפוך את הפוטנציאל החקלאי שלהם להצעת ייצוא תחרותית. המטרה היא להתגבר על פיצול הייצור ולבצע סטנדרטיזציה של התהליכים כדי לעמוד טוב יותר בדרישות שוקי האבוקדו הבינלאומיים. <span class=\"news-reason\">המאמר מתאר אסטרטגיה של ארגון מחדש של ענף האבוקדו באקוודור, מקור מתחרה במוצר זה של מהדרין.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9902585/ecuadorianische-erzeuger-schliessen-sich-zusammen-um-die-avocados-des-landes-auf-die-internationalen-markte-zu-bringen/\" target=\"_blank\">FreshPlaza DE -- לקריאת הכתבה</a></div></div>"
-    },
-    {
-      "id": "1797444390_3",
-      "timestamp": "2026-12-16T18:06:30.411513+00:00",
-      "title": "Star South nomme Johan Truter au poste de PDG du groupe -- 16/12/2026 13:21",
-      "category": "MOUVEMENTS ENSEIGNES",
-      "commercials": [
-        "Nadia"
-      ],
-      "products": [],
-      "origins": [
-        "ZAF"
-      ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">MOUVEMENTS ENSEIGNES</div><div class=\"news-title\">Star South nomme Johan Truter au poste de PDG du groupe -- <span class=\"news-date\">16/12/2026 13:21</span></div><div class=\"news-body\">Le groupe sud-africain de marketing de fruits et d&#x27;agro-industrie Star South a nommé Johan Truter au poste de PDG du groupe, effectif depuis le 15 décembre 2026. Jaco Rheeder, fondateur de l&#x27;entreprise en 2003, devient président exécutif tout en continuant de diriger la division Star South Fruits. <span class=\"news-reason\">Changement de direction stratégique chez un exportateur majeur d&#x27;agrumes en Afrique du Sud, origine clé pour Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9903116/star-south-appoints-johan-truter-as-group-ceo/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
-      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">RETAIL MOVEMENTS</div><div class=\"news-title\">Star South appoints Johan Truter as Group CEO -- <span class=\"news-date\">16/12/2026 13:21</span></div><div class=\"news-body\">The South African fruit marketing and agribusiness group Star South has appointed Johan Truter as Group CEO, effective from December 15, 2026. Jaco Rheeder, founder of the company in 2003, becomes executive chairman while continuing to lead the Star South Fruits division. <span class=\"news-reason\">Strategic management change at a major citrus exporter in South Africa, a key origin for Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9903116/star-south-appoints-johan-truter-as-group-ceo/\" target=\"_blank\">FreshPlaza -- Read article</a></div></div>",
-      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תנועות ברשתות שיווק</div><div class=\"news-title\">Star South ממנה את יוהאן טרוטר למנכ\"ל הקבוצה -- <span class=\"news-date\">16/12/2026 13:21</span></div><div class=\"news-body\">קבוצת שיווק הפירות והאגרו-ביזנס הדרום אפריקאית Star South מינתה את יוהאן טרוטר למנכ\"ל הקבוצה, החל מ-15 בדצמבר 2026. ז'אקו רידר, מייסד החברה בשנת 2003, הופך ליו\"ר פעיל תוך המשך ניהול חטיבת Star South Fruits. <span class=\"news-reason\">שינוי בניהול האסטרטגי אצל יצואן הדרים מרכזי בדרום אפריקה, מקור מפתח עבור מהדרין.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9903116/star-south-appoints-johan-truter-as-group-ceo/\" target=\"_blank\">FreshPlaza -- לקריאת הכתבה</a></div></div>"
-    },
-    {
-      "id": "1797444390_1",
-      "timestamp": "2026-12-16T18:06:30.411513+00:00",
-      "title": "Les 20 principales destinations des exportations espagnoles de fruits et légumes -- 16/12/2026 13:21",
-      "category": "PRIX &amp VOLUMES",
-      "commercials": [
-        "Nadia",
-        "Ophélie"
-      ],
-      "products": [
-        "avocat"
-      ],
-      "origins": [
-        "FRA",
-        "ITA",
-        "ESP",
-        "DEU",
-        "MAR"
-      ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Les 20 principales destinations des exportations espagnoles de fruits et légumes -- <span class=\"news-date\">16/12/2026 13:21</span></div><div class=\"news-body\">De janvier à septembre 2026, l&#x27;Allemagne, la France et le Royaume-Uni ont été les premières destinations par volume pour les exportations espagnoles de fruits et légumes frais. Le Maroc, l&#x27;Italie, la Suisse et l&#x27;Irlande figurent également dans le classement des vingt principaux marchés importateurs. <span class=\"news-reason\">Analyse des volumes d&#x27;exportation de l&#x27;Espagne, concurrent majeur sur les segments agrumes et avocats.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9903050/the-top-20-destinations-for-spanish-fresh-fruit-and-vegetable-exports/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
-      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">The top 20 destinations for Spanish fresh fruit and vegetable exports -- <span class=\"news-date\">16/12/2026 13:21</span></div><div class=\"news-body\">From January to September 2026, Germany, France, and the United Kingdom were the top destinations by volume for Spanish fresh fruit and vegetable exports. Morocco, Italy, Switzerland, and Ireland also appear in the ranking of the top twenty importing markets. <span class=\"news-reason\">Analysis of export volumes from Spain, a major competitor in the citrus and avocado segments.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9903050/the-top-20-destinations-for-spanish-fresh-fruit-and-vegetable-exports/\" target=\"_blank\">FreshPlaza -- Read article</a></div></div>",
-      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">20 היעדים העיקריים לייצוא פירות וירקות מספרד -- <span class=\"news-date\">16/12/2026 13:21</span></div><div class=\"news-body\">מינואר עד ספטמבר 2026, גרמניה, צרפת ובריטניה היו היעדים המובילים לפי נפח עבור ייצוא פירות וירקות טריים מספרד. מרוקו, איטליה, שוויץ ואירלנד מופיעות גם הן בדירוג עשרים שוקי היבוא העיקריים. <span class=\"news-reason\">ניתוח כמויות הייצוא של ספרד, מתחרה מרכזית במגזרי ההדרים והאבוקדו.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9903050/the-top-20-destinations-for-spanish-fresh-fruit-and-vegetable-exports/\" target=\"_blank\">FreshPlaza -- לקריאת הכתבה</a></div></div>"
-    },
-    {
-      "id": "1797444390_0",
-      "timestamp": "2026-12-16T18:06:30.411513+00:00",
-      "title": "La Géorgie accroît ses importations d&#x27;ananas de 22 %, la Turquie domine le marché -- 15/12/2026 07:34",
-      "category": "PRIX &amp VOLUMES",
-      "commercials": [],
-      "products": [
-        "pineapple"
-      ],
-      "origins": [
-        "TUR"
-      ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">La Géorgie accroît ses importations d&#x27;ananas de 22 %, la Turquie domine le marché -- <span class=\"news-date\">15/12/2026 07:34</span></div><div class=\"news-body\">Entre janvier et octobre 2026, la Géorgie a importé 1 473,1 tonnes d&#x27;ananas pour une valeur de 1,96 million de dollars. Ces volumes marquent une hausse de 22,4 % sur un an. La Turquie consolide sa position de premier fournisseur avec près de 69 % des approvisionnements totaux vers ce marché. <span class=\"news-reason\">Article traitant de l&#x27;exportation de fruits exotiques depuis la Turquie, une origine clé pour Mehadrin, vers un marché de l&#x27;Europe de l&#x27;Est.</span></div><div class=\"news-source\"><a href=\"https://east-fruit.com/en/news/georgias-pineapple-imports-increase-by-22-with-turkey-accounting-for-nearly-69-of-supplies/\" target=\"_blank\">EastFruit -- Lire l article</a></div></div>",
-      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Georgia increases its pineapple imports by 22%, Turkey dominates the market -- <span class=\"news-date\">15/12/2026 07:34</span></div><div class=\"news-body\">Between January and October 2026, Georgia imported 1,473.1 tonnes of pineapples worth $1.96 million. These volumes mark a 22.4% increase year-on-year. Turkey is consolidating its position as the leading supplier with nearly 69% of total supplies to this market. <span class=\"news-reason\">Article covering the export of exotic fruits from Turkey, a key origin for Mehadrin, to an Eastern European market.</span></div><div class=\"news-source\"><a href=\"https://east-fruit.com/en/news/georgias-pineapple-imports-increase-by-22-with-turkey-accounting-for-nearly-69-of-supplies/\" target=\"_blank\">EastFruit -- Read article</a></div></div>",
-      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">גיאורגיה מגדילה את יבוא האננס שלה ב-22%, טורקיה שולטת בשוק -- <span class=\"news-date\">15/12/2026 07:34</span></div><div class=\"news-body\">בין ינואר לאוקטובר 2026, גיאורגיה ייבאה 1,473.1 טונות של אננס בשווי של 1.96 מיליון דולר. כמויות אלו מהוות עלייה של 22.4% בחישוב שנתי. טורקיה מבצרת את מעמדה כספקית המובילה עם כ-69% מכלל האספקה לשוק זה. <span class=\"news-reason\">מאמר העוסק בייצוא פירות אקזוטיים מטורקיה, מקור מרכזי עבור מהדרין, לשוק במזרח אירופה.</span></div><div class=\"news-source\"><a href=\"https://east-fruit.com/en/news/georgias-pineapple-imports-increase-by-22-with-turkey-accounting-for-nearly-69-of-supplies/\" target=\"_blank\">EastFruit -- לקריאת הכתבה</a></div></div>"
     }
   ]
 }
