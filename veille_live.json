@@ -1,83 +1,335 @@
 {
-  "last_updated": "2026-12-21T10:33:05.975369+00:00",
-  "article_count": 22,
+  "last_updated": "2026-12-21T13:34:48.224220+00:00",
+  "article_count": 34,
   "attention_points": [
     {
-      "id": "attention-76b24d8120f9993c",
-      "article_id": "1797849185_0",
-      "url": "https://www.agrimaroc.ma/leurope-boude-lavocat-hass-marocain-le-kilo-tombe-a-15-dh/",
+      "id": "attention-bda39f110c00ecc9",
+      "article_id": "1797860088_1",
+      "url": "https://www.agrimaroc.ma/lazote-manque-dans-neuf-vergers-de-valencia-du-gharb-sur-dix/",
       "source": "AgriMaroc",
-      "title": "Baisse des prix de l'avocat Hass marocain",
-      "summary": "La forte concurrence internationale entraîne une baisse des prix de vente",
-      "origin_code": "FRA",
-      "origin_label": "France",
-      "published_at": "2026-12-21T11:07:07+00:00",
+      "title": "Carences massives en azote dans les vergers",
+      "summary": "Le manque de nutriments essentiels affecte la majorité des vergers durant cette période.",
+      "origin_code": "MAR",
+      "origin_label": "Maroc",
+      "published_at": "2026-12-21T13:05:15+00:00",
       "published_at_source": "rss",
-      "signal_type": "price",
-      "signal_label": "Prix",
-      "icon": "price",
+      "signal_type": "alert",
+      "signal_label": "Alerte",
+      "icon": "alert",
       "products": [
-        "avocat"
+        "orange"
       ],
       "age_hours": 0
     },
     {
-      "id": "attention-2016e2ef5b5b73cd",
-      "article_id": "1797833008_1",
-      "url": "https://www.freshplaza.it/article/9902004/i-prezzi-competitivi-da-soli-non-bastano-a-sviluppare-un-mercato-d-esportazione-sostenibile/",
-      "source": "FreshPlaza IT",
-      "title": "Expansion des exportations d'agrumes égyptiens vers les marchés",
-      "summary": "Une entreprise égyptienne développe ses exportations vers le marché canadien",
-      "origin_code": "EGY",
-      "origin_label": "Égypte",
-      "published_at": "2026-12-21T06:00:00+01:00",
-      "published_at_source": "rss",
-      "signal_type": "volume",
-      "signal_label": "Volumes",
-      "icon": "volume",
-      "products": [],
-      "age_hours": 5
-    },
-    {
-      "id": "attention-5fd0021260639338",
-      "article_id": "1797833008_0",
-      "url": "https://www.freshplaza.it/article/9904428/comprare-e-un-atto-politico-sosteniamo-l-economia-italiana/",
-      "source": "FreshPlaza IT",
-      "title": "Concurrence des oranges pigmentées d'Afrique du Sud",
-      "summary": "La distribution italienne propose des oranges pigmentées sud-africaines à prix élevé",
-      "origin_code": "ZAF",
-      "origin_label": "Afrique du Sud",
-      "published_at": "2026-12-21T06:00:00+01:00",
+      "id": "attention-221c63c8bcb282f3",
+      "article_id": "1797860088_7",
+      "url": "https://www.freshplaza.fr/article/9904385/c-est-dans-le-dernier-tiers-de-la-saison-de-la-sultana-que-nous-avons-realise-nos-benefices/",
+      "source": "FreshPlaza FR",
+      "title": "Disponibilité des grenades et agrumes turcs jusqu'en février",
+      "summary": "Ces fruits seront disponibles sur les marchés jusqu'au milieu du premier trimestre",
+      "origin_code": "TUR",
+      "origin_label": "Turquie",
+      "published_at": "2026-12-21T13:57:00+01:00",
       "published_at_source": "rss",
       "signal_type": "availability",
       "signal_label": "Disponibilité",
       "icon": "availability",
       "products": [
-        "orange"
+        "orange",
+        "pomegranate"
       ],
-      "age_hours": 5
+      "age_hours": 0
     },
     {
-      "id": "attention-b247dab0ecf421d0",
-      "article_id": "1797833008_2",
-      "url": "https://www.freshplaza.it/article/9900390/le-esportazioni-di-aglio-dal-peru-sono-diminuite-di-circa-il-60-per-cento-rispetto-ad-altre-stagioni/",
-      "source": "FreshPlaza IT",
-      "title": "Impact du changement climatique sur la production d'avocats",
-      "summary": "Au Pérou un hiver exceptionnellement doux associé à de fortes précipitations nuit gravement.",
-      "origin_code": "PER",
-      "origin_label": "Pérou",
-      "published_at": "2026-12-21T06:00:00+01:00",
+      "id": "attention-5665173dd16004c2",
+      "article_id": "1797860088_9",
+      "url": "https://www.freshplaza.fr/article/9903941/dattes-tunisiennes-une-demande-soutenue-mais-des-prix-sous-pression-a-l-approche-du-ramadan/",
+      "source": "FreshPlaza FR",
+      "title": "Prix des dattes sous forte pression",
+      "summary": "La demande reste solide malgré une pression tarifaire à l'approche des célébrations",
+      "origin_code": null,
+      "origin_label": null,
+      "published_at": "2026-12-21T13:57:00+01:00",
       "published_at_source": "rss",
-      "signal_type": "weather",
-      "signal_label": "Météo",
-      "icon": "weather",
+      "signal_type": "price",
+      "signal_label": "Prix",
+      "icon": "price",
+      "products": [
+        "date"
+      ],
+      "age_hours": 0
+    },
+    {
+      "id": "attention-7a446db7c1b917b2",
+      "article_id": "1797860088_6",
+      "url": "https://www.freshplaza.fr/article/9903927/le-kenya-anticipe-une-hausse-des-volumes-d-avocats-d-au-moins-20-en-2027/",
+      "source": "FreshPlaza FR",
+      "title": "Hausse prévue de 20 % des volumes d'avocats",
+      "summary": "La production totale augmentera de façon significative durant la prochaine campagne principale",
+      "origin_code": "KEN",
+      "origin_label": "Kenya",
+      "published_at": "2026-12-21T13:57:00+01:00",
+      "published_at_source": "rss",
+      "signal_type": "volume",
+      "signal_label": "Volumes",
+      "icon": "volume",
       "products": [
         "avocat"
       ],
-      "age_hours": 5
+      "age_hours": 0
     }
   ],
   "articles": [
+    {
+      "id": "1797860088_13",
+      "timestamp": "2026-12-21T13:34:48.224220+00:00",
+      "title": "Épidémie de salmonellose liée à des mangues découpées au Royaume-Uni -- 21/12/2026 13:24",
+      "category": "ALERTES SUPPLY",
+      "commercials": [
+        "Ophélie"
+      ],
+      "products": [
+        "mango"
+      ],
+      "origins": [],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Épidémie de salmonellose liée à des mangues découpées au Royaume-Uni -- <span class=\"news-date\">21/12/2026 13:24</span></div><div class=\"news-body\">Les autorités sanitaires britanniques ont identifié les mangues fraîches prédécoupées comme la source probable d&#x27;une épidémie de Salmonella Typhimurium. Quarante-trois cas d&#x27;infection ont été recensés au Royaume-Uni et dans les dépendances de la Couronne. <span class=\"news-reason\">Alerte sanitaire majeure sur un marché clé de Mehadrin concernant la mangue.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904720/fresh-pre-cut-mango-identified-as-likely-source-of-uk-salmonella-outbreak/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Salmonella outbreak linked to pre-cut mangoes in the UK -- <span class=\"news-date\">21/12/2026 13:24</span></div><div class=\"news-body\">British health authorities have identified fresh pre-cut mangoes as the likely source of a Salmonella Typhimurium outbreak. Forty-three cases of infection have been recorded in the UK and Crown dependencies. <span class=\"news-reason\">Major health alert on a key Mehadrin market concerning mangoes.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904720/fresh-pre-cut-mango-identified-as-likely-source-of-uk-salmonella-outbreak/\" target=\"_blank\">FreshPlaza -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">התפרצות סלמונלה הקשורה למנגו חתוך בבריטניה -- <span class=\"news-date\">21/12/2026 13:24</span></div><div class=\"news-body\">רשויות הבריאות בבריטניה זיהו מנגו טרי חתוך מראש כמקור הסביר להתפרצות סלמונלה Typhimurium. ארבעים ושלושה מקרי הדבקה נרשמו בבריטניה ובשטחי החסות של הכתר. <span class=\"news-reason\">התרעת בריאות מרכזית בשוק מפתח של מהדרין בנוגע למנגו.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904720/fresh-pre-cut-mango-identified-as-likely-source-of-uk-salmonella-outbreak/\" target=\"_blank\">FreshPlaza -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797860088_12",
+      "timestamp": "2026-12-21T13:34:48.224220+00:00",
+      "title": "Mexique : 93 % des zones de production d&#x27;avocats certifiées exemptes de ravageurs -- 21/12/2026 13:26",
+      "category": "CONCURRENCE ORIGINES",
+      "commercials": [
+        "Ophélie"
+      ],
+      "products": [
+        "avocat"
+      ],
+      "origins": [
+        "MEX"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Mexique : 93 % des zones de production d&#x27;avocats certifiées exemptes de ravageurs -- <span class=\"news-date\">21/12/2026 13:26</span></div><div class=\"news-body\">Le programme national contre les ravageurs de l&#x27;avocat a certifié 243 926 hectares au Mexique, couvrant 93 % de la surface de culture. Cette campagne protège une production annuelle de près de 3 millions de tonnes contre les foreurs de graines. <span class=\"news-reason\">État des lieux de la certification phytosanitaire chez un concurrent majeur de l&#x27;avocat.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904458/93-of-mexico-s-avocado-growing-area-certified-free-of-seed-and-branch-borers/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">Mexico: 93% of avocado production areas certified pest-free -- <span class=\"news-date\">21/12/2026 13:26</span></div><div class=\"news-body\">The national program against avocado pests has certified 243,926 hectares in Mexico, covering 93% of the growing area. This campaign protects an annual production of nearly 3 million tonnes against seed borers. <span class=\"news-reason\">Overview of phytosanitary certification for a major avocado competitor.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904458/93-of-mexico-s-avocado-growing-area-certified-free-of-seed-and-branch-borers/\" target=\"_blank\">FreshPlaza -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות לפי מקור</div><div class=\"news-title\">מקסיקו: 93% מאזורי גידול האבוקדו מאושרים כנקיים ממזיקים -- <span class=\"news-date\">21/12/2026 13:26</span></div><div class=\"news-body\">התוכנית הלאומית נגד מזיקי אבוקדו אישרה 243,926 דונם במקסיקו, המכסים 93% משטח הגידול. קמפיין זה מגן על ייצור שנתי של כמעט 3 מיליון טון מפני מזיקי זרעים. <span class=\"news-reason\">תמונת מצב של הסמכה פיטוסניטרית אצל מתחרה עיקרי באבוקדו.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904458/93-of-mexico-s-avocado-growing-area-certified-free-of-seed-and-branch-borers/\" target=\"_blank\">FreshPlaza -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797860088_11",
+      "timestamp": "2026-12-21T13:34:48.224220+00:00",
+      "title": "Les mangues brésiliennes Ataulfo et Rosa pénètrent le marché européen -- 21/12/2026 13:57",
+      "category": "CONCURRENCE ORIGINES",
+      "commercials": [
+        "Ophélie"
+      ],
+      "products": [
+        "mango",
+        "papaya"
+      ],
+      "origins": [],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Les mangues brésiliennes Ataulfo et Rosa pénètrent le marché européen -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">La société Trust Green Trading développe l&#x27;importation hebdomadaire de mangues brésiliennes par avion vers l&#x27;Europe. Les variétés Ataulfo et Rosa gagnent en popularité face aux variétés conventionnelles transportées par bateau, complétant l&#x27;offre de papayes déjà existante. <span class=\"news-reason\">Information sur la concurrence des variétés de mangues brésiliennes importées par avion vers l&#x27;Europe.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903920/les-mangues-ataulfo-et-rosa-seduisent-de-plus-en-plus-le-marche-europeen/\" target=\"_blank\">FreshPlaza FR -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">Brazilian Ataulfo and Rosa mangoes penetrate the European market -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">Trust Green Trading is developing weekly air imports of Brazilian mangoes to Europe. The Ataulfo and Rosa varieties are gaining popularity over conventional sea-shipped varieties, complementing the existing papaya offering. <span class=\"news-reason\">Information on competition from Brazilian mango varieties imported by air to Europe.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903920/les-mangues-ataulfo-et-rosa-seduisent-de-plus-en-plus-le-marche-europeen/\" target=\"_blank\">FreshPlaza FR -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות לפי מקור</div><div class=\"news-title\">מנגו ברזילאי מסוג אטאולפו ורוזה חודרים לשוק האירופי -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">חברת Trust Green Trading מפתחת ייבוא שבועי של מנגו ברזילאי בטיסה לאירופה. זני אטאולפו ורוזה צוברים פופולריות מול הזנים הקונבנציונליים המובלים באונייה, ומשלימים את היצע הפפאיה הקיים. <span class=\"news-reason\">מידע על תחרות של זני מנגו ברזילאי המיובאים בטיסה לאירופה.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903920/les-mangues-ataulfo-et-rosa-seduisent-de-plus-en-plus-le-marche-europeen/\" target=\"_blank\">FreshPlaza FR -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797860088_10",
+      "timestamp": "2026-12-21T13:34:48.224220+00:00",
+      "title": "Pénurie de patates douces face à la demande post-fêtes -- 21/12/2026 13:57",
+      "category": "ALERTES SUPPLY",
+      "commercials": [
+        "Ophélie"
+      ],
+      "products": [
+        "sweet_potato"
+      ],
+      "origins": [],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Pénurie de patates douces face à la demande post-fêtes -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">Alors que la récolte 2026-2027 se termine, l&#x27;offre de patates douces est jugée insuffisante pour répondre à une demande qui se prolonge après les fêtes, malgré une qualité globalement satisfaisante. <span class=\"news-reason\">Alerte sur la disponibilité et l&#x27;équilibre offre/demande pour la patate douce en Europe.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903440/une-offre-de-patates-douces-insuffisante-face-a-une-demande-qui-s-etend-au-dela-des-fetes/\" target=\"_blank\">FreshPlaza FR -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Sweet potato shortage in the face of post-holiday demand -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">As the 2026-2027 harvest ends, the sweet potato supply is deemed insufficient to meet demand that continues after the holidays, despite generally satisfactory quality. <span class=\"news-reason\">Alert on the availability and supply/demand balance for sweet potatoes in Europe.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903440/une-offre-de-patates-douces-insuffisante-face-a-une-demande-qui-s-etend-au-dela-des-fetes/\" target=\"_blank\">FreshPlaza FR -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">מחסור בבטטות מול הביקוש שלאחר החגים -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">עם סיום עונת 2026-2027, היצע הבטטות נחשב לבלתי מספק כדי לענות על הביקוש הנמשך לאחר החגים, למרות איכות משביעת רצון באופן כללי. <span class=\"news-reason\">התרעה על הזמינות ואיזון ההיצע/ביקוש לבטטה באירופה.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903440/une-offre-de-patates-douces-insuffisante-face-a-une-demande-qui-s-etend-au-dela-des-fetes/\" target=\"_blank\">FreshPlaza FR -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797860088_9",
+      "timestamp": "2026-12-21T13:34:48.224220+00:00",
+      "title": "Pression sur les prix des dattes tunisiennes avant le Ramadan -- 21/12/2026 13:57",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [
+        "Jessica"
+      ],
+      "products": [
+        "date"
+      ],
+      "origins": [],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Pression sur les prix des dattes tunisiennes avant le Ramadan -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">Malgré une demande internationale solide, les exportateurs de dattes tunisiennes subissent une pression sur les prix. L&#x27;enjeu actuel est de livrer les volumes avant le début du Ramadan. <span class=\"news-reason\">Analyse de la concurrence sur la datte, produit stratégique pour Mehadrin avant le Ramadan.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903941/dattes-tunisiennes-une-demande-soutenue-mais-des-prix-sous-pression-a-l-approche-du-ramadan/\" target=\"_blank\">FreshPlaza FR -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICE &amp; VOLUMES</div><div class=\"news-title\">Pressure on Tunisian date prices before Ramadan -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">Despite solid international demand, Tunisian date exporters are facing price pressure. The current challenge is to deliver volumes before the start of Ramadan. <span class=\"news-reason\">Analysis of competition for dates, a strategic product for Mehadrin before Ramadan.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903941/dattes-tunisiennes-une-demande-soutenue-mais-des-prix-sous-pression-a-l-approche-du-ramadan/\" target=\"_blank\">FreshPlaza FR -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">לחץ על מחירי התמרים התוניסאיים לפני הרמדאן -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">למרות ביקוש בינלאומי איתן, יצואני התמרים התוניסאיים חווים לחץ על המחירים. האתגר הנוכחי הוא לספק את הכמויות לפני תחילת הרמדאן. <span class=\"news-reason\">ניתוח התחרות בתמרים, מוצר אסטרטגי עבור מהדרין לפני הרמדאן.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903941/dattes-tunisiennes-une-demande-soutenue-mais-des-prix-sous-pression-a-l-approche-du-ramadan/\" target=\"_blank\">FreshPlaza FR -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797860088_8",
+      "timestamp": "2026-12-21T13:34:48.224220+00:00",
+      "title": "Croissance des importations d&#x27;avocats en Ouzbékistan -- 21/12/2026 13:19",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [
+        "Ophélie"
+      ],
+      "products": [
+        "avocat"
+      ],
+      "origins": [],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Croissance des importations d&#x27;avocats en Ouzbékistan -- <span class=\"news-date\">21/12/2026 13:19</span></div><div class=\"news-body\">L&#x27;Ouzbékistan a importé 609,7 tonnes d&#x27;avocats entre janvier et octobre 2026, soit une hausse de 38,4 % par rapport à l&#x27;année précédente. La valeur totale des importations s&#x27;élève à 1,7 million de dollars US. <span class=\"news-reason\">Chiffres d&#x27;importation sur un produit Mehadrin bien que le marché soit secondaire.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904532/avocado-imports-rise-38-4-in-uzbekistan/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICE &amp; VOLUMES</div><div class=\"news-title\">Growth of avocado imports in Uzbekistan -- <span class=\"news-date\">21/12/2026 13:19</span></div><div class=\"news-body\">Uzbekistan imported 609.7 tonnes of avocados between January and October 2026, an increase of 38.4% compared to the previous year. The total value of imports stands at US$1.7 million. <span class=\"news-reason\">Import figures for a Mehadrin product, although the market is secondary.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904532/avocado-imports-rise-38-4-in-uzbekistan/\" target=\"_blank\">FreshPlaza -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">צמיחה בייבוא אבוקדו לאוזבקיסטן -- <span class=\"news-date\">21/12/2026 13:19</span></div><div class=\"news-body\">אוזבקיסטן ייבאה 609.7 טון אבוקדו בין ינואר לאוקטובר 2026, עלייה של 38.4% לעומת השנה הקודמת. השווי הכולל של היבוא עומד על 1.7 מיליון דולר ארה\"ב. <span class=\"news-reason\">נתוני ייבוא של מוצר מהדרין למרות שהשוק הוא משני.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904532/avocado-imports-rise-38-4-in-uzbekistan/\" target=\"_blank\">FreshPlaza -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797860088_7",
+      "timestamp": "2026-12-21T13:34:48.224220+00:00",
+      "title": "Disponibilité des grenades et agrumes turcs jusqu&#x27;en février -- 21/12/2026 13:57",
+      "category": "ALERTES SUPPLY",
+      "commercials": [
+        "Jessica",
+        "Nadia"
+      ],
+      "products": [
+        "orange",
+        "pomegranate"
+      ],
+      "origins": [
+        "TUR"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Disponibilité des grenades et agrumes turcs jusqu&#x27;en février -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">Les grenades de Turquie seront disponibles jusqu&#x27;en janvier ou février. Les oranges Washington turques arrivent sur le marché pour compléter l&#x27;offre actuelle, tandis que la saison des satsumas se poursuit. <span class=\"news-reason\">Informations sur le calendrier de campagne d&#x27;un concurrent direct (Turquie) sur des produits clés.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9904385/c-est-dans-le-dernier-tiers-de-la-saison-de-la-sultana-que-nous-avons-realise-nos-benefices/\" target=\"_blank\">FreshPlaza FR -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Availability of Turkish pomegranates and citrus until February -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">Pomegranates from Turkey will be available until January or February. Turkish Washington oranges are arriving on the market to supplement the current supply, while the satsuma season continues. <span class=\"news-reason\">Information on the campaign calendar of a direct competitor (Turkey) for key products.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9904385/c-est-dans-le-dernier-tiers-de-la-saison-de-la-sultana-que-nous-avons-realise-nos-benefices/\" target=\"_blank\">FreshPlaza FR -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">זמינות רימונים והדרים טורקיים עד פברואר -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">הרימונים מטורקיה יהיו זמינים עד ינואר או פברואר. תפוזי הוושינגטון הטורקים מגיעים לשוק כדי להשלים את ההיצע הנוכחי, בעוד שעונת הסאטסומה נמשכת. <span class=\"news-reason\">מידע על לוח הזמנים של העונה של מתחרה ישיר (טורקיה) במוצרי מפתח.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9904385/c-est-dans-le-dernier-tiers-de-la-saison-de-la-sultana-que-nous-avons-realise-nos-benefices/\" target=\"_blank\">FreshPlaza FR -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797860088_6",
+      "timestamp": "2026-12-21T13:34:48.224220+00:00",
+      "title": "Hausse prévue de 20 % des volumes d&#x27;avocats au Kenya pour 2027 -- 21/12/2026 13:57",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [
+        "Ophélie"
+      ],
+      "products": [
+        "avocat"
+      ],
+      "origins": [
+        "KEN"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Hausse prévue de 20 % des volumes d&#x27;avocats au Kenya pour 2027 -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">Le Kenya anticipe une augmentation d&#x27;au moins 20 % de ses volumes d&#x27;avocats pour la campagne 2027. Les producteurs se concentrent actuellement sur l&#x27;irrigation pour préparer la récolte principale après la fin de la saison maritime en octobre. <span class=\"news-reason\">Prévisions de volumes pour une origine Mehadrin avec des chiffres précis (20 %).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903927/le-kenya-anticipe-une-hausse-des-volumes-d-avocats-d-au-moins-20-en-2027/\" target=\"_blank\">FreshPlaza FR -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICE &amp; VOLUMES</div><div class=\"news-title\">20% increase in avocado volumes expected in Kenya for 2027 -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">Kenya anticipates an increase of at least 20% in its avocado volumes for the 2027 campaign. Producers are currently focusing on irrigation to prepare for the main harvest after the end of the sea season in October. <span class=\"news-reason\">Volume forecasts for a Mehadrin origin with precise figures (20%).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903927/le-kenya-anticipe-une-hausse-des-volumes-d-avocats-d-au-moins-20-en-2027/\" target=\"_blank\">FreshPlaza FR -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">צפי לעלייה של 20% בכמויות האבוקדו בקניה לשנת 2027 -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">קניה צופה עלייה של לפחות 20% בכמויות האבוקדו שלה לעונת 2027. היצרנים מתמקדים כיום בהשקיה כדי להכין את הקטיף העיקרי לאחר סיום העונה הימית באוקטובר. <span class=\"news-reason\">תחזיות נפח עבור מקור של מהדרין עם נתונים מדויקים (20%).</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903927/le-kenya-anticipe-une-hausse-des-volumes-d-avocats-d-au-moins-20-en-2027/\" target=\"_blank\">FreshPlaza FR -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797860088_5",
+      "timestamp": "2026-12-21T13:34:48.224220+00:00",
+      "title": "L&#x27;orange parmi les principaux produits d&#x27;exportation de l&#x27;Espagne en 2026 -- 21/12/2026 13:19",
+      "category": "CONCURRENCE ORIGINES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [
+        "orange",
+        "watermelon"
+      ],
+      "origins": [
+        "ESP"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">L&#x27;orange parmi les principaux produits d&#x27;exportation de l&#x27;Espagne en 2026 -- <span class=\"news-date\">21/12/2026 13:19</span></div><div class=\"news-body\">De janvier à septembre 2026, l&#x27;orange figure parmi les principaux produits exportés en volume par l&#x27;Espagne. La pastèque et l&#x27;orange dominent les exportations de fruits, avec des tendances mitigées par rapport à la même période en 2025. <span class=\"news-reason\">Données sur le classement des exportations espagnoles incluant les oranges, produit cœur de Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904376/watermelon-oranges-lettuce-and-peppers-top-spain-s-fruit-and-vegetable-exports/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">Oranges among Spain&#x27;s main export products in 2026 -- <span class=\"news-date\">21/12/2026 13:19</span></div><div class=\"news-body\">From January to September 2026, oranges were among the main products exported by volume from Spain. Watermelon and oranges dominate fruit exports, with mixed trends compared to the same period in 2025. <span class=\"news-reason\">Data on the ranking of Spanish exports including oranges, a core Mehadrin product.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904376/watermelon-oranges-lettuce-and-peppers-top-spain-s-fruit-and-vegetable-exports/\" target=\"_blank\">FreshPlaza -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות לפי מקור</div><div class=\"news-title\">התפוז בין מוצרי הייצוא העיקריים של ספרד בשנת 2026 -- <span class=\"news-date\">21/12/2026 13:19</span></div><div class=\"news-body\">מינואר עד ספטמבר 2026, התפוז נמנה עם המוצרים העיקריים המיוצאים לפי נפח על ידי ספרד. האבטיח והתפוז שולטים בייצוא הפירות, עם מגמות מעורבות בהשוואה לתקופה המקבילה בשנת 2025. <span class=\"news-reason\">נתונים על דירוג הייצוא הספרדי הכולל תפוזים, מוצר הליבה של מהדרין.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904376/watermelon-oranges-lettuce-and-peppers-top-spain-s-fruit-and-vegetable-exports/\" target=\"_blank\">FreshPlaza -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797860088_4",
+      "timestamp": "2026-12-21T13:34:48.224220+00:00",
+      "title": "Disponibilité des grenades et oranges Washington de Turquie pour la saison hivernale -- 21/12/2026 13:19",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [
+        "Jessica",
+        "Nadia"
+      ],
+      "products": [
+        "orange",
+        "pomegranate"
+      ],
+      "origins": [
+        "TUR"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Disponibilité des grenades et oranges Washington de Turquie pour la saison hivernale -- <span class=\"news-date\">21/12/2026 13:19</span></div><div class=\"news-body\">En Turquie, les grenades restent disponibles à l&#x27;exportation jusqu&#x27;en février. Les premières oranges Washington turques sont attendues sur le marché juste avant Noël pour compléter l&#x27;offre d&#x27;agrumes hivernale en Europe. <span class=\"news-reason\">Calendrier de campagne précis pour deux produits Mehadrin (grenades et oranges) en provenance d&#x27;une origine concurrente.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904382/the-money-is-made-in-the-last-third-of-the-sultana-season/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICE &amp; VOLUMES</div><div class=\"news-title\">Availability of Turkish pomegranates and Washington oranges for the winter season -- <span class=\"news-date\">21/12/2026 13:19</span></div><div class=\"news-body\">In Turkey, pomegranates remain available for export until February. The first Turkish Washington oranges are expected on the market just before Christmas to complete the winter citrus offering in Europe. <span class=\"news-reason\">Precise campaign calendar for two Mehadrin products (pomegranates and oranges) from a competing origin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904382/the-money-is-made-in-the-last-third-of-the-sultana-season/\" target=\"_blank\">FreshPlaza -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">זמינות רימונים ותפוזי וושינגטון מטורקיה לעונת החורף -- <span class=\"news-date\">21/12/2026 13:19</span></div><div class=\"news-body\">בטורקיה, הרימונים נותרים זמינים לייצוא עד פברואר. תפוזי הוושינגטון הטורקים הראשונים צפויים להגיע לשוק רגע לפני חג המולד כדי להשלים את היצע ההדרים החורפי באירופה. <span class=\"news-reason\">לוח זמנים מדויק לעונה עבור שני מוצרי מהדרין (רימונים ותפוזים) המגיעים ממקור מתחרה.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904382/the-money-is-made-in-the-last-third-of-the-sultana-season/\" target=\"_blank\">FreshPlaza -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797860088_3",
+      "timestamp": "2026-12-21T13:34:48.224220+00:00",
+      "title": "Les oranges d&#x27;Afrique du Sud portées par la demande en Chine -- 21/12/2026 13:57",
+      "category": "CONCURRENCE ORIGINES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [
+        "orange"
+      ],
+      "origins": [
+        "ZAF",
+        "CHN"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Les oranges d&#x27;Afrique du Sud portées par la demande en Chine -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">Les oranges sud-africaines de contre-saison connaissent un succès croissant sur le marché chinois. Leur disponibilité durant l&#x27;été et l&#x27;automne, ainsi que leur qualité gustative, en font une catégorie majeure lors de la transition saisonnière locale. <span class=\"news-reason\">Information sur la stratégie de l&#x27;Afrique du Sud, origine concurrente/partenaire de Mehadrin, sur le marché mondial.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903509/la-hausse-de-la-demande-chinoise-favorise-les-oranges-sud-africaines-de-contre-saison/\" target=\"_blank\">FreshPlaza FR -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">South African oranges boosted by demand in China -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">Counter-season South African oranges are seeing growing success on the Chinese market. Their availability during summer and autumn, as well as their taste quality, make them a major category during the local seasonal transition. <span class=\"news-reason\">Information on the strategy of South Africa, a competing/partner origin of Mehadrin, on the global market.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903509/la-hausse-de-la-demande-chinoise-favorise-les-oranges-sud-africaines-de-contre-saison/\" target=\"_blank\">FreshPlaza FR -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות לפי מקור</div><div class=\"news-title\">תפוזי דרום אפריקה נהנים מהביקוש בסין -- <span class=\"news-date\">21/12/2026 13:57</span></div><div class=\"news-body\">תפוזי דרום אפריקה מחוץ לעונה זוכים להצלחה גוברת בשוק הסיני. זמינותם במהלך הקיץ והסתיו, יחד עם איכות הטעם שלהם, הופכים אותם לקטגוריה מרכזית במהלך המעבר העונתי המקומי. <span class=\"news-reason\">מידע על האסטרטגיה של דרום אפריקה, מקור מתחרה/שותף של מהדרין, בשוק העולמי.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903509/la-hausse-de-la-demande-chinoise-favorise-les-oranges-sud-africaines-de-contre-saison/\" target=\"_blank\">FreshPlaza FR -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797860088_2",
+      "timestamp": "2026-12-21T13:34:48.224220+00:00",
+      "title": "Les oranges figurent parmi les fruits les plus exportés par l&#x27;Espagne à fin septembre -- 21/12/2026 07:35",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [
+        "orange"
+      ],
+      "origins": [
+        "ESP"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Les oranges figurent parmi les fruits les plus exportés par l&#x27;Espagne à fin septembre -- <span class=\"news-date\">21/12/2026 07:35</span></div><div class=\"news-body\">Les statistiques d&#x27;exportation espagnoles pour les neuf premiers mois de 2026 placent l&#x27;orange parmi les produits leaders. Bien que les volumes évoluent différemment par rapport à 2025, le produit maintient une part prédominante sur les marchés extérieurs. <span class=\"news-reason\">Données sur le positionnement des oranges espagnoles à l&#x27;exportation, permettant de suivre la concurrence.</span></div><div class=\"news-source\"><a href=\"https://hortoinfo.es/sandia-y-naranja-en-frutas-y-lechuga-y-pimiento-en-hortalizas-los-hortofruticolas-mas-exportados-hasta-septiembre/\" target=\"_blank\">Hortoinfo -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICE &amp; VOLUMES</div><div class=\"news-title\">Oranges are among the most exported fruits by Spain as of late September -- <span class=\"news-date\">21/12/2026 07:35</span></div><div class=\"news-body\">Spanish export statistics for the first nine months of 2026 place the orange among the leading products. Although volumes are evolving differently compared to 2025, the product maintains a predominant share in foreign markets. <span class=\"news-reason\">Data on the positioning of Spanish oranges for export, allowing competition tracking.</span></div><div class=\"news-source\"><a href=\"https://hortoinfo.es/sandia-y-naranja-en-frutas-y-lechuga-y-pimiento-en-hortalizas-los-hortofruticolas-mas-exportados-hasta-septiembre/\" target=\"_blank\">Hortoinfo -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">התפוזים הם בין הפירות המיוצאים ביותר על ידי ספרד נכון לסוף ספטמבר -- <span class=\"news-date\">21/12/2026 07:35</span></div><div class=\"news-body\">נתוני הייצוא הספרדיים לתשעת החודשים הראשונים של 2026 מציבים את התפוז בין המוצרים המובילים. למרות שהכמויות משתנות בהשוואה לשנת 2025, המוצר שומר על נתח דומיננטי בשווקים הזרים. <span class=\"news-reason\">נתונים על מיצוי תפוזי ספרד בייצוא, המאפשרים מעקב אחר התחרות.</span></div><div class=\"news-source\"><a href=\"https://hortoinfo.es/sandia-y-naranja-en-frutas-y-lechuga-y-pimiento-en-hortalizas-los-hortofruticolas-mas-exportados-hasta-septiembre/\" target=\"_blank\">Hortoinfo -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797860088_1",
+      "timestamp": "2026-12-21T13:34:48.224220+00:00",
+      "title": "Carences massives en azote dans les vergers de Valencia Late au Maroc -- 21/12/2026 13:05",
+      "category": "ALERTES SUPPLY",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [
+        "orange"
+      ],
+      "origins": [
+        "MAR"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Carences massives en azote dans les vergers de Valencia Late au Maroc -- <span class=\"news-date\">21/12/2026 13:05</span></div><div class=\"news-body\">Une analyse de l&#x27;INRA sur 20 vergers de Valencia Late dans le Gharb révèle que 90 % d&#x27;entre eux souffrent de carences en azote, magnésium, zinc et fer. Ces déséquilibres nutritionnels, causés par une fertilisation inadaptée, menacent le potentiel de production. <span class=\"news-reason\">Alerte sur la qualité et la nutrition des vergers de Valencia au Maroc, impactant potentiellement les rendements futurs.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/lazote-manque-dans-neuf-vergers-de-valencia-du-gharb-sur-dix/\" target=\"_blank\">AgriMaroc -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Massive nitrogen deficiencies in Valencia Late orchards in Morocco -- <span class=\"news-date\">21/12/2026 13:05</span></div><div class=\"news-body\">An INRA analysis of 20 Valencia Late orchards in the Gharb region reveals that 90% of them suffer from nitrogen, magnesium, zinc, and iron deficiencies. These nutritional imbalances, caused by inappropriate fertilization, threaten production potential. <span class=\"news-reason\">Alert on the quality and nutrition of Valencia orchards in Morocco, potentially impacting future yields.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/lazote-manque-dans-neuf-vergers-de-valencia-du-gharb-sur-dix/\" target=\"_blank\">AgriMaroc -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">מחסור חמור בחנקן במטעי ולנסיה לייט במרוקו -- <span class=\"news-date\">21/12/2026 13:05</span></div><div class=\"news-body\">ניתוח של ה-INRA על 20 מטעי ולנסיה לייט באזור גארב חושף כי 90% מהם סובלים ממחסור בחנקן, מגנזיום, אבץ וברזל. חוסר איזון תזונתי זה, הנגרם מדישון לא מתאים, מאיים על פוטנציאל הייצור. <span class=\"news-reason\">התרעה על האיכות והתזונה של מטעי הוולנסיה במרוקו, מה שעלול להשפיע על היבולים העתידיים.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/lazote-manque-dans-neuf-vergers-de-valencia-du-gharb-sur-dix/\" target=\"_blank\">AgriMaroc -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797860088_0",
+      "timestamp": "2026-12-21T13:34:48.224220+00:00",
+      "title": "Lancement de la campagne des mandarines Orri Jaffa : 420 000 tonnes prévues -- 21/12/2026 13:55",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [
+        "mandarine"
+      ],
+      "origins": [
+        "ISR"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Lancement de la campagne des mandarines Orri Jaffa : 420 000 tonnes prévues -- <span class=\"news-date\">21/12/2026 13:55</span></div><div class=\"news-body\">La production d&#x27;agrumes en Israël pour la saison 2026/2027 est estimée à un total de 420 000 tonnes métriques. Le secteur continue de privilégier les variétés premium, portées par la mandarine Orri, pour répondre à la forte demande des marchés européens. <span class=\"news-reason\">Article fournissant des estimations de volumes précises (420 000 tonnes) pour la mandarine Orri en Israël, produit phare de Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904766/jaffa-orri-2026-27-mandarin-season-kicks-off-amid-strong-european-demand/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICE &amp; VOLUMES</div><div class=\"news-title\">Launch of the Orri Jaffa mandarin campaign: 420,000 tonnes expected -- <span class=\"news-date\">21/12/2026 13:55</span></div><div class=\"news-body\">Citrus production in Israel for the 2026/2027 season is estimated at a total of 420,000 metric tonnes. The sector continues to prioritize premium varieties, led by the Orri mandarin, to meet strong demand from European markets. <span class=\"news-reason\">Article providing precise volume estimates (420,000 tonnes) for the Orri mandarin in Israel, Mehadrin&#x27;s flagship product.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904766/jaffa-orri-2026-27-mandarin-season-kicks-off-amid-strong-european-demand/\" target=\"_blank\">FreshPlaza -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">השקת עונת מנדרינות אוררי ג'אפה: צפי ל-420,000 טון -- <span class=\"news-date\">21/12/2026 13:55</span></div><div class=\"news-body\">ייצור ההדרים בישראל לעונת 2026/2027 מוערך בסך כולל של 420,000 טון מטרי. המגזר ממשיך לתת עדיפות לזני פרימיום, בהובלת מנדרינת האוררי, כדי לענות על הביקוש הגבוה מהשווקים האירופיים. <span class=\"news-reason\">מאמר המספק הערכות נפח מדויקות (420,000 טון) עבור מנדרינת אוררי בישראל, מוצר הדגל של מהדרין.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904766/jaffa-orri-2026-27-mandarin-season-kicks-off-amid-strong-european-demand/\" target=\"_blank\">FreshPlaza -- קרא את הכתבה</a></div></div>"
+    },
     {
       "id": "1797849185_0",
       "timestamp": "2026-12-21T10:33:05.975369+00:00",
@@ -139,14 +391,14 @@
     {
       "id": "1797833008_3",
       "timestamp": "2026-12-21T06:03:28.493473+00:00",
-      "title": "Hausse des volumes d&#x27;agrumes turcs en dépit des contraintes logistiques",
+      "title": "Hausse des volumes d&#x27;agrumes turcs malgré les contraintes logistiques",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Nadia"
       ],
       "products": [],
       "origins": [],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Hausse des volumes d&#x27;agrumes turcs en dépit des contraintes logistiques -- <span class=\"news-date\">21/12/2026 06:00</span></div><div class=\"news-body\">Les volumes globaux d&#x27;agrumes turcs sont en hausse cette saison. Cependant, les exportateurs font face à des pluies durant la récolte et à des difficultés logistiques majeures. Le respect des dates de livraison pour les fêtes de fin d&#x27;année reste un défi critique pour les entreprises comme Aksun. <span class=\"news-reason\">Chiffres sur l&#x27;augmentation des volumes d&#x27;une origine concurrente et signalement de problèmes logistiques.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902044/nel-complesso-i-volumi-di-agrumi-sono-aumentati/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Hausse des volumes d&#x27;agrumes turcs malgré les contraintes logistiques -- <span class=\"news-date\">21/12/2026 06:00</span></div><div class=\"news-body\">Les volumes globaux d&#x27;agrumes turcs sont en hausse cette saison. Cependant, les exportateurs font face à des pluies durant la récolte et à des difficultés logistiques majeures. Le respect des dates de livraison pour les fêtes de fin d&#x27;année reste un défi critique pour les entreprises comme Aksun. <span class=\"news-reason\">Chiffres sur l&#x27;augmentation des volumes d&#x27;une origine concurrente et signalement de problèmes logistiques.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902044/nel-complesso-i-volumi-di-agrumi-sono-aumentati/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Increase in Turkish citrus volumes despite logistical constraints -- <span class=\"news-date\">21/12/2026 06:00</span></div><div class=\"news-body\">Overall Turkish citrus volumes are up this season. However, exporters are facing rain during harvest and major logistical difficulties. Meeting delivery dates for the year-end holidays remains a critical challenge for companies like Aksun. <span class=\"news-reason\">Figures on the volume increase of a competing origin and reports of logistical issues.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902044/nel-complesso-i-volumi-di-agrumi-sono-aumentati/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">עלייה בנפחי פירות ההדר הטורקיים למרות מגבלות לוגיסטיות -- <span class=\"news-date\">21/12/2026 06:00</span></div><div class=\"news-body\">הנפחים הכוללים של פירות הדר טורקיים נמצאים במגמת עלייה העונה. עם זאת, היצואנים מתמודדים עם גשמים במהלך הקטיף וקשיים לוגיסטיים משמעותיים. העמידה במועדי האספקה לחגי סוף השנה נותרה אתגר קריטי עבור חברות כמו Aksun. <span class=\"news-reason\">נתונים על עליית הנפחים ממקור מתחרה ודיווח על בעיות לוגיסטיות.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902044/nel-complesso-i-volumi-di-agrumi-sono-aumentati/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
     },
@@ -224,7 +476,7 @@
     {
       "id": "1797671153_0",
       "timestamp": "2026-12-19T09:05:53.690082+00:00",
-      "title": "Le démarrage précoce de la campagne des oranges égyptiennes stabilisera les prix",
+      "title": "Le lancement anticipé de la campagne des oranges égyptiennes stabilisera les prix",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Nadia"
@@ -235,7 +487,7 @@
       "origins": [
         "EGY"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Le démarrage précoce de la campagne des oranges égyptiennes stabilisera les prix -- <span class=\"news-date\">18/12/2026 06:05</span></div><div class=\"news-body\">La saison des exportations d&#x27;oranges d&#x27;Égypte a débuté le 25 novembre, soit nettement plus tôt que l&#x27;année précédente où elle avait commencé le 15 décembre. Ce démarrage anticipé est perçu positivement par les exportateurs car il devrait permettre de stabiliser l&#x27;offre et les prix sur les marchés internationaux après une saison passée marquée par des retards. <span class=\"news-reason\">L&#x27;article fournit des dates précises sur le début de la campagne d&#x27;exportation d&#x27;une origine concurrente majeure (Égypte) pour les oranges, avec un impact prévu sur la stabilité des prix.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901107/l-inizio-anticipato-della-campagna-delle-arance-in-egitto-contribuira-a-stabilizzare-i-prezzi/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Le lancement anticipé de la campagne des oranges égyptiennes stabilisera les prix -- <span class=\"news-date\">18/12/2026 06:05</span></div><div class=\"news-body\">La saison des exportations d&#x27;oranges d&#x27;Égypte a débuté le 25 novembre, soit nettement plus tôt que l&#x27;année précédente où elle avait commencé le 15 décembre. Ce démarrage anticipé est perçu positivement par les exportateurs car il devrait permettre de stabiliser l&#x27;offre et les prix sur les marchés internationaux après une saison passée marquée par des retards. <span class=\"news-reason\">L&#x27;article fournit des dates précises sur le début de la campagne d&#x27;exportation d&#x27;une origine concurrente majeure (Égypte) pour les oranges, avec un impact prévu sur la stabilité des prix.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901107/l-inizio-anticipato-della-campagna-delle-arance-in-egitto-contribuira-a-stabilizzare-i-prezzi/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">The early start of the Egyptian orange season will stabilize prices -- <span class=\"news-date\">18/12/2026 06:05</span></div><div class=\"news-body\">Egypt&#x27;s orange export season began on November 25, significantly earlier than the previous year when it started on December 15. This early start is seen positively by exporters as it should help stabilize supply and prices on international markets after a past season marked by delays. <span class=\"news-reason\">The article provides specific dates on the start of the export campaign of a major competing origin (Egypt) for oranges, with an expected impact on price stability.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901107/l-inizio-anticipato-della-campagna-delle-arance-in-egitto-contribuira-a-stabilizzare-i-prezzi/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">הפתיחה המוקדמת של עונת התפוזים המצרית תייצב את המחירים -- <span class=\"news-date\">18/12/2026 06:05</span></div><div class=\"news-body\">עונת ייצוא התפוזים ממצרים החלה ב-25 בנובמבר, מוקדם משמעותית מהשנה שעברה שבה היא החלה ב-15 בדצמבר. פתיחה מוקדמת זו נתפסת באופן חיובי על ידי היצואנים כיוון שהיא צפויה לאפשר את ייצוב ההיצע והמחירים בשווקים הבינלאומיים לאחר עונה קודמת שהתאפיינה בעיכובים. <span class=\"news-reason\">המאמר מספק תאריכים מדויקים לגבי תחילת קמפיין הייצוא של מקור מתחרה מרכזי (מצרים) עבור תפוזים, עם השפעה צפויה על יציבות המחירים.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9901107/l-inizio-anticipato-della-campagna-delle-arance-in-egitto-contribuira-a-stabilizzare-i-prezzi/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
     },
@@ -256,7 +508,7 @@
     {
       "id": "1797606471_3",
       "timestamp": "2026-12-18T15:07:51.409531+00:00",
-      "title": "Équateur : les fortes précipitations pèsent sur les exportations de mangues",
+      "title": "Équateur : les fortes précipitations impactent les exportations de mangues",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Ophélie"
@@ -265,7 +517,7 @@
         "mango"
       ],
       "origins": [],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Équateur : les fortes précipitations pèsent sur les exportations de mangues -- <span class=\"news-date\">18/12/2026 15:35</span></div><div class=\"news-body\">Les précipitations enregistrées sur la côte équatorienne depuis septembre ont dépassé les prévisions, compromettant l&#x27;activité exportatrice. La production et les exportations de mangues accusent une baisse de 70 % tandis que les pluies entravent la logistique globale. <span class=\"news-reason\">Alerte sur une baisse massive de production (70 %) chez une origine concurrente pour la mangue en raison d&#x27;intempéries.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9904072/ecuador-afronta-una-creciente-incertidumbre-sobre-la-produccion-de-platano-verde-ante-la-intensificacion-de-las-lluvias/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Équateur : les fortes précipitations impactent les exportations de mangues -- <span class=\"news-date\">18/12/2026 15:35</span></div><div class=\"news-body\">Les précipitations enregistrées sur la côte équatorienne depuis septembre ont dépassé les prévisions, compromettant l&#x27;activité exportatrice. La production et les exportations de mangues accusent une baisse de 70 % tandis que les pluies entravent la logistique globale. <span class=\"news-reason\">Alerte sur une baisse massive de production (70 %) chez une origine concurrente pour la mangue en raison d&#x27;intempéries.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9904072/ecuador-afronta-una-creciente-incertidumbre-sobre-la-produccion-de-platano-verde-ante-la-intensificacion-de-las-lluvias/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Ecuador: heavy rains cause a drop in mango exports -- <span class=\"news-date\">18/12/2026 15:35</span></div><div class=\"news-body\">Rainfall recorded on the Ecuadorian coast since September has exceeded forecasts, compromising export activity. Mango production and exports show a 70% decrease while rains hinder overall logistics. <span class=\"news-reason\">Alert regarding a massive drop in production (70%) in a competing origin for mangoes due to bad weather.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9904072/ecuador-afronta-una-creciente-incertidumbre-sobre-la-produccion-de-platano-verde-ante-la-intensificacion-de-las-lluvias/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">אקוודור: גשמים עזים גורמים לירידה בייצוא המנגו -- <span class=\"news-date\">18/12/2026 15:35</span></div><div class=\"news-body\">המשקעים שנרשמו בחוף אקוודור מאז ספטמבר עלו על התחזיות, ופגעו בפעילות הייצוא. ייצור וייצוא המנגו רשמו ירידה של 70%, בעוד הגשמים מעכבים את הלוגיסטיקה הכללית. <span class=\"news-reason\">התראה על ירידה מאסיבית בייצור (70%) אצל מקור מתחרה למנגו עקב פגעי מזג אוויר.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9904072/ecuador-afronta-una-creciente-incertidumbre-sobre-la-produccion-de-platano-verde-ante-la-intensificacion-de-las-lluvias/\" target=\"_blank\">FreshPlaza ES -- קרא את הכתבה</a></div></div>"
     },
@@ -426,43 +678,6 @@
       "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Forte progression des volumes d&#x27;avocats pour Mission Produce au quatrième trimestre -- <span class=\"news-date\">18/12/2026 13:33</span></div><div class=\"news-body\">Mission Produce a enregistré une augmentation de 50 % de ses volumes de ventes d&#x27;avocats au quatrième trimestre 2026, portée par l&#x27;acquisition de Calavo Growers et la hausse des exportations péruviennes. Le chiffre d&#x27;affaires total du groupe atteint 455,1 millions de dollars, soit une progression de 43 % sur un an. <span class=\"news-reason\">L&#x27;article fournit des chiffres précis sur l&#x27;augmentation des volumes de vente d&#x27;avocats et mentionne la croissance des exportations du Pérou.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904109/mission-produce-s-avocado-volumes-rise-50-in-fourth-quarter/\" target=\"_blank\">FreshPlaza -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICE &amp; VOLUMES</div><div class=\"news-title\">Strong growth in avocado volumes for Mission Produce in the fourth quarter -- <span class=\"news-date\">18/12/2026 13:33</span></div><div class=\"news-body\">Mission Produce recorded a 50% increase in its avocado sales volumes in the fourth quarter of 2026, driven by the acquisition of Calavo Growers and the rise in Peruvian exports. Total group revenue reached $455.1 million, a 43% year-on-year increase. <span class=\"news-reason\">The article provides precise figures on the increase in avocado sales volumes and mentions the growth of exports from Peru.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904109/mission-produce-s-avocado-volumes-rise-50-in-fourth-quarter/\" target=\"_blank\">FreshPlaza -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">עלייה משמעותית בנפחי האבוקדו של Mission Produce ברבעון הרביעי -- <span class=\"news-date\">18/12/2026 13:33</span></div><div class=\"news-body\">חברת Mission Produce רשמה עלייה של 50% בנפחי מכירות האבוקדו שלה ברבעון הרביעי של 2026, בעקבות רכישת Calavo Growers והעלייה בייצוא הפרואני. סך ההכנסות של הקבוצה הגיע ל-455.1 מיליון דולר, עלייה של 43% לעומת אשתקד. <span class=\"news-reason\">המאמר מספק נתונים מדויקים על העלייה בנפחי מכירות האבוקדו ומציין את הצמיחה בייצוא מפרו.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.com/article/9904109/mission-produce-s-avocado-volumes-rise-50-in-fourth-quarter/\" target=\"_blank\">FreshPlaza -- קרא את הכתבה</a></div></div>"
-    },
-    {
-      "id": "1797595574_2",
-      "timestamp": "2026-12-18T12:06:14.160152+00:00",
-      "title": "Essor de la production et des exportations d&#x27;avocats en Chine",
-      "category": "PRIX &amp VOLUMES",
-      "commercials": [
-        "Ophélie"
-      ],
-      "products": [
-        "avocat"
-      ],
-      "origins": [
-        "CHN"
-      ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Essor de la production et des exportations d&#x27;avocats en Chine -- <span class=\"news-date\">17/12/2026 16:01</span></div><div class=\"news-body\">La saison des avocats dans la province du Yunnan s&#x27;achève avec des volumes de production et d&#x27;exportation en hausse par rapport à l&#x27;année précédente. Cette croissance est liée au vieillissement des vergers de Yunnan Bafang Agriculture. Les fruits récoltés présentent un taux de matière sèche supérieur à 25 %, ce qui améliore leur qualité gustative et leur positionnement sur les marchés internationaux. <span class=\"news-reason\">L&#x27;article contient des chiffres sur la qualité (matière sèche) et confirme une hausse des volumes d&#x27;exportation d&#x27;un produit Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9901676/los-aguacates-que-exportamos-se-cosechan-con-mas-del-25-de-materia-seca-lo-que-resalta-mas-su-sabor/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
-      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Expansion of avocado production and exports in China -- <span class=\"news-date\">17/12/2026 16:01</span></div><div class=\"news-body\">The avocado season in Yunnan province is ending with production and export volumes up compared to the previous year. This growth is linked to the aging of Yunnan Bafang Agriculture's orchards. The harvested fruits have a dry matter content of over 25%, which improves their flavor quality and positioning on international markets. <span class=\"news-reason\">The article contains figures on quality (dry matter) and confirms an increase in export volumes for a Mehadrin product.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9901676/los-aguacates-que-exportamos-se-cosechan-con-mas-del-25-de-materia-seca-lo-que-resalta-mas-su-sabor/\" target=\"_blank\">FreshPlaza ES -- Read article</a></div></div>",
-      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">התרחבות הייצור והייצוא של אבוקדו בסין -- <span class=\"news-date\">17/12/2026 16:01</span></div><div class=\"news-body\">עונת האבוקדו במחוז יונאן מסתיימת עם עלייה בכמויות הייצור והייצוא לעומת השנה שעברה. צמיחה זו קשורה להתבגרות המטעים של Yunnan Bafang Agriculture. הפירות שנקטפו מאופיינים בשיעור חומר יבש העולה על 25%, מה שמשפר את טעמם ואת מיקומם בשווקים הבינלאומיים. <span class=\"news-reason\">הכתבה כוללת נתונים על איכות (חומר יבש) ומאשרת עלייה בכמויות הייצוא של מוצר מהדרין.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9901676/los-aguacates-que-exportamos-se-cosechan-con-mas-del-25-de-materia-seca-lo-que-resalta-mas-su-sabor/\" target=\"_blank\">FreshPlaza ES -- לקריאת הכתבה</a></div></div>"
-    },
-    {
-      "id": "1797595574_1",
-      "timestamp": "2026-12-18T12:06:14.160152+00:00",
-      "title": "Forte demande de dattes Deglet Nour tunisiennes à l&#x27;approche du Ramadan -- 18/12/2026 12:10",
-      "category": "CONCURRENCE ORIGINES",
-      "commercials": [
-        "Jessica"
-      ],
-      "products": [
-        "date"
-      ],
-      "origins": [
-        "MAR",
-        "TUN"
-      ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Forte demande de dattes Deglet Nour tunisiennes à l&#x27;approche du Ramadan -- <span class=\"news-date\">18/12/2026 12:10</span></div><div class=\"news-body\">La campagne tunisienne de dattes Deglet Nour se poursuit avec une demande solide sur plusieurs marchés d&#x27;exportation. Les exportateurs subissent une pression croissante pour livrer les volumes nécessaires avant le début du Ramadan. Samir Ben Moussa, de l&#x27;entreprise Ben Moussa Dattes, indique que malgré une demande ferme, notamment vers le marché marocain, les prix de vente restent en retrait par rapport aux attentes des producteurs. <span class=\"news-reason\">L&#x27;article traite de la concurrence sur le marché des dattes, mentionnant la pression logistique vers le Maroc et l&#x27;Europe.</span></div><div class=\"news-source\"><a href=\"https://www.agf.nl/article/9903936/sterke-vraag-naar-tunesische-deglet-nour-maar-prijzen-blijven-achter/\" target=\"_blank\">AGF.nl -- Lire l article</a></div></div>",
-      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">COMPETITION ORIGINS</div><div class=\"news-title\">Strong demand for Tunisian Deglet Nour dates as Ramadan approaches -- <span class=\"news-date\">18/12/2026 12:10</span></div><div class=\"news-body\">The Tunisian Deglet Nour date campaign continues with solid demand in several export markets. Exporters are under increasing pressure to deliver the necessary volumes before the start of Ramadan. Samir Ben Moussa, from the company Ben Moussa Dattes, indicates that despite firm demand, particularly towards the Moroccan market, sales prices remain below producers' expectations. <span class=\"news-reason\">The article deals with competition in the date market, mentioning logistical pressure toward Morocco and Europe.</span></div><div class=\"news-source\"><a href=\"https://www.agf.nl/article/9903936/sterke-vraag-naar-tunesische-deglet-nour-maar-prijzen-blijven-achter/\" target=\"_blank\">AGF.nl -- Read article</a></div></div>",
-      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות לפי מקורות</div><div class=\"news-title\">ביקוש רב לתמרי דגלט נור תוניסאיים לקראת הרמדאן -- <span class=\"news-date\">18/12/2026 12:10</span></div><div class=\"news-body\">עונת תמרי הדגלט נור התוניסאית נמשכת עם ביקוש איתן במספר שווקי ייצוא. היצואנים נמצאים תחת לחץ גובר לספק את הכמויות הנדרשות לפני תחילת הרמדאן. סמיר בן מוסא, מחברת Ben Moussa Dattes, מציין כי למרות הביקוש היציב, במיוחד בשוק המרוקאי, מחירי המכירה נותרים נמוכים מציפיות המגדלים. <span class=\"news-reason\">הכתבה עוסקת בתחרות בשוק התמרים, ומזכירה את הלחץ הלוגיסטי לכיוון מרוקו ואירופה.</span></div><div class=\"news-source\"><a href=\"https://www.agf.nl/article/9903936/sterke-vraag-naar-tunesische-deglet-nour-maar-prijzen-blijven-achter/\" target=\"_blank\">AGF.nl -- לקריאת הכתבה</a></div></div>"
     }
   ]
 }
