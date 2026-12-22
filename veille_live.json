@@ -1,7 +1,24 @@
 {
-  "last_updated": "2026-12-22T09:05:07.791693+00:00",
-  "article_count": 32,
+  "last_updated": "2026-12-22T10:34:27.403874+00:00",
+  "article_count": 34,
   "attention_points": [
+    {
+      "id": "attention-0d15b0b076b4aa8d",
+      "article_id": "1797935667_2",
+      "url": "https://www.freshplaza.de/article/9904827/wo-nachernte-auf-verpackungsinnovation-trifft/",
+      "source": "FreshPlaza DE",
+      "title": "Solutions d'emballage innovantes en Israël conformes aux normes",
+      "summary": "L'entreprise israélienne StePacPPC développe des solutions d'emballage innovantes pour prolonger la conservation des fruits.",
+      "origin_code": "ISR",
+      "origin_label": "Israël",
+      "published_at": "2026-12-22T10:32:00+01:00",
+      "published_at_source": "rss",
+      "signal_type": "alert",
+      "signal_label": "Alerte",
+      "icon": "alert",
+      "products": [],
+      "age_hours": 1
+    },
     {
       "id": "attention-8c837a505456869b",
       "article_id": "1797930307_0",
@@ -19,7 +36,7 @@
       "products": [
         "sweet_potato"
       ],
-      "age_hours": 0
+      "age_hours": 1
     },
     {
       "id": "attention-3d4ab656084c0a7a",
@@ -38,48 +55,62 @@
       "products": [
         "mandarine"
       ],
-      "age_hours": 4
+      "age_hours": 5
     },
     {
-      "id": "attention-ddb92f69ce2ad8b4",
-      "article_id": "1797919430_1",
-      "url": "https://www.freshplaza.it/article/9903042/supera-le-previsioni-di-produzione-e-spunta-prezzi-fino-al-20-per-cento-piu-alti-rispetto-ad-altre-varieta-premium/",
+      "id": "attention-6c4f0b0a5c3d2ae9",
+      "article_id": "1797935667_1",
+      "url": "https://www.freshplaza.it/article/9903506/le-arance-sudafricane-soddisfano-la-domanda-di-agrumi-cinese-durante-la-bassa-stagione/",
       "source": "FreshPlaza IT",
-      "title": "Performance commerciale robuste des mandarines espagnoles Havva",
-      "summary": "La récolte de cette variété dépasse les attentes commerciales de la saison actuelle",
-      "origin_code": "ESP",
-      "origin_label": "Espagne",
+      "title": "Oranges sud-africaines dominent le marché chinois des importations",
+      "summary": "Les exportations sud-africaines d'oranges répondent à la demande du marché chinois en basse saison.",
+      "origin_code": "ZAF",
+      "origin_label": "Afrique du Sud",
       "published_at": "2026-12-22T06:05:00+01:00",
-      "published_at_source": "rss",
-      "signal_type": "price",
-      "signal_label": "Prix",
-      "icon": "price",
-      "products": [
-        "mandarine"
-      ],
-      "age_hours": 4
-    },
-    {
-      "id": "attention-7250572b55c1ac3f",
-      "article_id": "1797865560_2",
-      "url": "https://www.freshplaza.es/article/9904343/los-volumenes-de-aguacate-de-mission-produce-aumentan-un-50-en-el-cuarto-trimestre/",
-      "source": "FreshPlaza ES",
-      "title": "Mission Produce : hausse de 50 % des volumes d’avocats",
-      "summary": "Les volumes vendus progressent de moitié générant une hausse importante du chiffre d'affaires",
-      "origin_code": null,
-      "origin_label": null,
-      "published_at": "2026-12-21T15:27:00+01:00",
       "published_at_source": "rss",
       "signal_type": "volume",
       "signal_label": "Volumes",
       "icon": "volume",
       "products": [
-        "avocat"
+        "orange"
       ],
-      "age_hours": 18
+      "age_hours": 5
     }
   ],
   "articles": [
+    {
+      "id": "1797935667_2",
+      "timestamp": "2026-12-22T10:34:27.403874+00:00",
+      "title": "Solutions d&#x27;emballage innovantes en Israël conformes aux normes européennes",
+      "category": "CONCURRENCE ORIGINES",
+      "commercials": [],
+      "products": [],
+      "origins": [
+        "ISR"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Solutions d&#x27;emballage innovantes en Israël conformes aux normes européennes -- <span class=\"news-date\">22/12/2026 10:32</span></div><div class=\"news-body\">L&#x27;entreprise israélienne StePacPPC développe des solutions d&#x27;emballage innovantes pour prolonger la conservation des fruits et légumes tout en se conformant aux nouvelles réglementations européennes sur les emballages et les déchets. <span class=\"news-reason\">L&#x27;article traite de la stratégie technologique israélienne pour maintenir l&#x27;accès au marché européen malgré les nouvelles réglementations sur les emballages.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9904827/wo-nachernte-auf-verpackungsinnovation-trifft/\" target=\"_blank\">FreshPlaza DE -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">Innovative packaging solutions in Israel compliant with European standards -- <span class=\"news-date\">22/12/2026 10:32</span></div><div class=\"news-body\">The Israeli company StePacPPC is developing innovative packaging solutions to extend the shelf life of fruits and vegetables while complying with new European regulations on packaging and waste. <span class=\"news-reason\">The article discusses the Israeli technological strategy to maintain access to the European market despite new packaging regulations.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9904827/wo-nachernte-auf-verpackungsinnovation-trifft/\" target=\"_blank\">FreshPlaza DE -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות ומקורות</div><div class=\"news-title\">פתרונות אריזה חדשניים בישראל העומדים בתקנים האירופיים -- <span class=\"news-date\">22/12/2026 10:32</span></div><div class=\"news-body\">החברה הישראלית StePacPPC מפתחת פתרונות אריזה חדשניים להארכת חיי המדף של פירות וירקות, תוך עמידה בתקנות האירופיות החדשות בנושא אריזות ופסולת. <span class=\"news-reason\">הכתבה עוסקת באסטרטגיה הטכנולוגית הישראלית לשמירה על הגישה לשוק האירופי למרות התקנות החדשות על האריזות.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9904827/wo-nachernte-auf-verpackungsinnovation-trifft/\" target=\"_blank\">FreshPlaza DE -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1797935667_1",
+      "timestamp": "2026-12-22T10:34:27.403874+00:00",
+      "title": "Les oranges sud-africaines dominent le marché chinois des importations",
+      "category": "CONCURRENCE ORIGINES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [
+        "orange"
+      ],
+      "origins": [
+        "ZAF",
+        "CHN"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Les oranges sud-africaines dominent le marché chinois des importations -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">Les oranges d&#x27;Afrique du Sud comblent le vide saisonnier sur le marché chinois pendant l&#x27;été et l&#x27;automne. Leur qualité et leur disponibilité permettent de répondre à la demande chinoise lors de la transition avec la production locale. <span class=\"news-reason\">Analyse de la concurrence sud-africaine sur le marché mondial des agrumes durant la basse saison.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903506/le-arance-sudafricane-soddisfano-la-domanda-di-agrumi-cinese-durante-la-bassa-stagione/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">South African oranges dominate the Chinese import market -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">South African oranges fill the seasonal gap in the Chinese market during summer and autumn. Their quality and availability help meet Chinese demand during the transition from local production. <span class=\"news-reason\">Analysis of South African competition in the global citrus market during the off-season.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903506/le-arance-sudafricane-soddisfano-la-domanda-di-agrumi-cinese-durante-la-bassa-stagione/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות ומקורות</div><div class=\"news-title\">התפוזים מדרום אפריקה שולטים בשוק הייבוא הסיני -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">התפוזים מדרום אפריקה ממלאים את החלל העונתי בשוק הסיני במהלך הקיץ והסתיו. האיכות והזמינות שלהם מאפשרות להיענות לביקוש הסיני במהלך תקופת המעבר עם הייצור המקומי. <span class=\"news-reason\">ניתוח של התחרות הדרום אפריקאית בשוק ההדרים העולמי במהלך העונה החלשה.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903506/le-arance-sudafricane-soddisfano-la-domanda-di-agrumi-cinese-durante-la-bassa-stagione/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
+    },
     {
       "id": "1797930307_0",
       "timestamp": "2026-12-22T09:05:07.791693+00:00",
@@ -120,7 +151,7 @@
     {
       "id": "1797919430_1",
       "timestamp": "2026-12-22T06:03:50.475804+00:00",
-      "title": "Performance commerciale robuste des mandarines espagnoles Havva à des prix soutenus",
+      "title": "Forte performance commerciale des mandarines espagnoles Havva à des prix soutenus",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Nadia"
@@ -131,7 +162,7 @@
       "origins": [
         "ESP"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Performance commerciale robuste des mandarines espagnoles Havva à des prix soutenus -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">La campagne de la mandarine Havva en Espagne dépasse les prévisions en termes de productivité et de qualité. Récoltée depuis novembre à Huelva et Murcie, cette variété premium obtient des prix jusqu&#x27;à 20 % plus élevés que d&#x27;autres variétés du marché. <span class=\"news-reason\">Article sur un produit de saison avec des données chiffrées sur les prix et la production en Espagne.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903042/supera-le-previsioni-di-produzione-e-spunta-prezzi-fino-al-20-per-cento-piu-alti-rispetto-ad-altre-varieta-premium/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Forte performance commerciale des mandarines espagnoles Havva à des prix soutenus -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">La campagne de la mandarine Havva en Espagne dépasse les prévisions en termes de productivité et de qualité. Récoltée depuis novembre à Huelva et Murcie, cette variété premium obtient des prix jusqu&#x27;à 20 % plus élevés que d&#x27;autres variétés du marché. <span class=\"news-reason\">Article sur un produit de saison avec des données chiffrées sur les prix et la production en Espagne.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903042/supera-le-previsioni-di-produzione-e-spunta-prezzi-fino-al-20-per-cento-piu-alti-rispetto-ad-altre-varieta-premium/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Commercial success of Spanish Havva mandarins at high prices -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">The Havva mandarin campaign in Spain is exceeding forecasts in terms of productivity and quality. Harvested since November in Huelva and Murcia, this premium variety is fetching prices up to 20% higher than other market varieties. <span class=\"news-reason\">Article on a seasonal product with figures on prices and production in Spain.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903042/supera-le-previsioni-di-produzione-e-spunta-prezzi-fino-al-20-per-cento-piu-alti-rispetto-ad-altre-varieta-premium/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">הצלחה מסחרית למנדרינות Havva ספרדיות במחירים גבוהים -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">קמפיין מנדרינת ה-Havva בספרד עולה על התחזיות מבחינת פריון ואיכות. הזן המובחר, שנקטף מאז נובמבר בהואלבה (Huelva) ובמורסיה, משיג מחירים הגבוהים בעד 20% מזנים אחרים בשוק. <span class=\"news-reason\">כתבה על מוצר עונתי עם נתונים מספריים על מחירים וייצור בספרד.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903042/supera-le-previsioni-di-produzione-e-spunta-prezzi-fino-al-20-per-cento-piu-alti-rispetto-ad-altre-varieta-premium/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
     },
@@ -162,7 +193,7 @@
     {
       "id": "1797865560_6",
       "timestamp": "2026-12-21T15:06:00.802130+00:00",
-      "title": "Espagne : retard de la campagne des oranges Diana",
+      "title": "Espagne : la campagne des oranges Diana accuse un retard",
       "category": "ALERTES SUPPLY",
       "commercials": [
         "Nadia"
@@ -173,7 +204,7 @@
       "origins": [
         "ESP"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Espagne : retard de la campagne des oranges Diana -- <span class=\"news-date\">21/12/2026 06:00</span></div><div class=\"news-body\">La saison des oranges Diana a débuté avec retard en Espagne suite aux fortes pluies d&#x27;octobre et novembre. Le distributeur Lindner Fruchtimport indique que malgré ce démarrage tardif dû aux conditions climatiques, la qualité et la solidité de la saison restent assurées. <span class=\"news-reason\">Alerte sur le calendrier de récolte d&#x27;une origine majeure pour les agrumes.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903056/una-stagione-tardiva-ma-solida/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Espagne : la campagne des oranges Diana accuse un retard -- <span class=\"news-date\">21/12/2026 06:00</span></div><div class=\"news-body\">La saison des oranges Diana a débuté avec retard en Espagne suite aux fortes pluies d&#x27;octobre et novembre. Le distributeur Lindner Fruchtimport indique que malgré ce démarrage tardif dû aux conditions climatiques, la qualité et la solidité de la saison restent assurées. <span class=\"news-reason\">Alerte sur le calendrier de récolte d&#x27;une origine majeure pour les agrumes.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903056/una-stagione-tardiva-ma-solida/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Delay in the Diana orange campaign in Spain -- <span class=\"news-date\">21/12/2026 06:00</span></div><div class=\"news-body\">The Diana orange season has started late in Spain following heavy rains in October and November. The distributor Lindner Fruchtimport indicates that despite this late start due to weather conditions, the quality and solidity of the season remain assured. <span class=\"news-reason\">Alert on the harvest schedule of a major origin for citrus fruits.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903056/una-stagione-tardiva-ma-solida/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">עיכוב בעונת התפוזים מסוג דיאנה בספרד -- <span class=\"news-date\">21/12/2026 06:00</span></div><div class=\"news-body\">עונת התפוזים מסוג דיאנה החלה בעיכוב בספרד בעקבות הגשמים העזים באוקטובר ובנובמבר. המפיץ Lindner Fruchtimport מציין כי למרות ההתחלה המאוחרת בשל תנאי האקלים, האיכות ויציבות העונה נשמרות. <span class=\"news-reason\">התראה על לוח הזמנים של הקטיף ממקור מרכזי לפירות הדר.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903056/una-stagione-tardiva-ma-solida/\" target=\"_blank\">FreshPlaza IT -- לקריאת הכתבה</a></div></div>"
     },
@@ -606,7 +637,7 @@
     {
       "id": "1797833008_1",
       "timestamp": "2026-12-21T06:03:28.493473+00:00",
-      "title": "Expansion des exportations d&#x27;agrumes égyptiens vers les marchés mondiaux",
+      "title": "Expansion des exportations d&#x27;agrumes égyptiens sur les marchés mondiaux",
       "category": "CONCURRENCE ORIGINES",
       "commercials": [
         "Nadia"
@@ -615,7 +646,7 @@
       "origins": [
         "EGY"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Expansion des exportations d&#x27;agrumes égyptiens vers les marchés mondiaux -- <span class=\"news-date\">21/12/2026 06:00</span></div><div class=\"news-body\">Alors que la nouvelle saison des agrumes égyptiens commence, l&#x27;entreprise E2M partage son expérience de développement de nouveaux marchés. La direction souligne que des prix compétitifs ne suffisent pas seuls à garantir un marché d&#x27;exportation durable sans une stratégie de qualité et de service adaptée. <span class=\"news-reason\">Information sur la stratégie d&#x27;exportation d&#x27;une origine concurrente majeure (Égypte) pour les agrumes.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902004/i-prezzi-competitivi-da-soli-non-bastano-a-sviluppare-un-mercato-d-esportazione-sostenibile/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Expansion des exportations d&#x27;agrumes égyptiens sur les marchés mondiaux -- <span class=\"news-date\">21/12/2026 06:00</span></div><div class=\"news-body\">Alors que la nouvelle saison des agrumes égyptiens commence, l&#x27;entreprise E2M partage son expérience de développement de nouveaux marchés. La direction souligne que des prix compétitifs ne suffisent pas seuls à garantir un marché d&#x27;exportation durable sans une stratégie de qualité et de service adaptée. <span class=\"news-reason\">Information sur la stratégie d&#x27;exportation d&#x27;une origine concurrente majeure (Égypte) pour les agrumes.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902004/i-prezzi-competitivi-da-soli-non-bastano-a-sviluppare-un-mercato-d-esportazione-sostenibile/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">Expansion of Egyptian citrus exports to global markets -- <span class=\"news-date\">21/12/2026 06:00</span></div><div class=\"news-body\">As the new Egyptian citrus season begins, the company E2M shares its experience in developing new markets. Management emphasizes that competitive prices alone are not enough to guarantee a sustainable export market without an appropriate quality and service strategy. <span class=\"news-reason\">Information on the export strategy of a major competing origin (Egypt) for citrus.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902004/i-prezzi-competitivi-da-soli-non-bastano-a-sviluppare-un-mercato-d-esportazione-sostenibile/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות לפי מקורות</div><div class=\"news-title\">התרחבות יצוא פירות ההדר המצריים לשווקים העולמיים -- <span class=\"news-date\">21/12/2026 06:00</span></div><div class=\"news-body\">עם תחילת העונה החדשה של פירות ההדר המצריים, חברת E2M משתפת את ניסיונה בפיתוח שווקים חדשים. ההנהלה מדגישה כי מחירים תחרותיים לבדם אינם מספיקים כדי להבטיח שוק יצוא בר-קיימא ללא אסטרטגיית איכות ושירות מותאמת. <span class=\"news-reason\">מידע על אסטרטגיית היצוא של מקור מתחרה מרכזי (מצרים) בתחום פירות ההדר.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902004/i-prezzi-competitivi-da-soli-non-bastano-a-sviluppare-un-mercato-d-esportazione-sostenibile/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
     },
