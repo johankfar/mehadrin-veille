@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-24T19:37:17.714488+00:00",
-  "article_count": 80,
+  "last_updated": "2026-12-25T06:07:32.849308+00:00",
+  "article_count": 79,
   "attention_points": [
     {
       "id": "attention-52a5d2e41a7bbf47",
       "article_id": "1798130229_4",
       "url": "https://www.freshplaza.es/article/9905921/la-cosecha-de-mandarina-orri-de-2027-en-espana-crecera-entre-un-20-y-un-25/",
       "source": "FreshPlaza ES",
-      "title": "Espagne : la production de mandarines Orri devrait progresser",
+      "title": "Espagne : la production de mandarines Orri devrait augmenter",
       "summary": "La production espagnole de mandarine Orri augmentera de 20 à 25 % en 2027",
       "origin_code": "ESP",
       "origin_label": "Espagne",
@@ -19,7 +19,7 @@
       "products": [
         "mandarine"
       ],
-      "age_hours": 4
+      "age_hours": 15
     },
     {
       "id": "attention-0838b16e18db930e",
@@ -38,7 +38,7 @@
       "products": [
         "orange"
       ],
-      "age_hours": 7
+      "age_hours": 18
     },
     {
       "id": "attention-fd26c6c9d6711ce5",
@@ -58,29 +58,58 @@
         "mandarine",
         "orange"
       ],
-      "age_hours": 7
+      "age_hours": 18
     },
     {
-      "id": "attention-0da4941d39cae9bd",
-      "article_id": "1798114088_3",
-      "url": "https://www.agf.nl/article/9905983/rasff-voedselveiligheidswaarschuwingen-voor-passiefruit-en-pomelo-s/",
-      "source": "AGF.nl",
-      "title": "Alerte sanitaire européenne sur les fruits",
-      "summary": "Le système européen RASFF a émis une alerte sérieuse.",
-      "origin_code": "NLD",
-      "origin_label": "Pays-Bas",
-      "published_at": "2026-12-24T12:09:00+01:00",
+      "id": "attention-90f5076512d4d5c9",
+      "article_id": "1798178852_0",
+      "url": "https://www.freshplaza.fr/article/9903972/l-accord-commercial-inde-ue-elargit-l-acces-au-marche-pour-les-produits-frais/",
+      "source": "FreshPlaza FR",
+      "title": "L'accord commercial Inde-UE élargit l'accès au marché",
+      "summary": "Un nouvel accord facilite l'entrée de fruits frais sur le marché de consommation continental",
+      "origin_code": "IND",
+      "origin_label": "Inde",
+      "published_at": "2026-12-24T12:44:00+01:00",
       "published_at_source": "rss",
-      "signal_type": "alert",
-      "signal_label": "Alerte",
-      "icon": "alert",
+      "signal_type": "information",
+      "signal_label": "Information",
+      "icon": "information",
       "products": [
-        "citrus_grapefruit"
+        "grape"
       ],
-      "age_hours": 8
+      "age_hours": 18
     }
   ],
   "articles": [
+    {
+      "id": "1798178852_1",
+      "timestamp": "2026-12-25T06:07:32.849308+00:00",
+      "title": "Le port d&#x27;Algésiras s&#x27;attend à un trafic record de camions entre l&#x27;Espagne et le Maroc -- 24/12/2026 12:44",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [],
+      "products": [],
+      "origins": [
+        "ESP",
+        "MAR"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Le port d&#x27;Algésiras s&#x27;attend à un trafic record de camions entre l&#x27;Espagne et le Maroc -- <span class=\"news-date\">24/12/2026 12:44</span></div><div class=\"news-body\">Le port d&#x27;Algésiras prévoit de franchir pour la première fois le cap du demi-million de véhicules commerciaux traversant le détroit de Gibraltar en 2026. Le trafic total de marchandises a atteint 94 millions de tonnes à fin novembre, avec des volumes annuels attendus au-delà de 100 millions de tonnes. <span class=\"news-reason\">Information logistique capitale concernant le flux de transit entre deux origines majeures de Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9905366/le-port-d-algesiras-s-attend-a-un-trafic-record-de-camions-entre-l-espagne-et-le-maroc/\" target=\"_blank\">FreshPlaza FR -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">The Port of Algeciras expects record truck traffic between Spain and Morocco -- <span class=\"news-date\">24/12/2026 12:44</span></div><div class=\"news-body\">The Port of Algeciras expects to cross the half-million commercial vehicles mark crossing the Strait of Gibraltar for the first time in 2026. Total freight traffic reached 94 million tonnes by the end of November, with annual volumes expected to exceed 100 million tonnes. <span class=\"news-reason\">Key logistical information regarding the transit flow between two major Mehadrin origins.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9905366/le-port-d-algesiras-s-attend-a-un-trafic-record-de-camions-entre-l-espagne-et-le-maroc/\" target=\"_blank\">FreshPlaza FR -- Read article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">נמל אלחסירס מצפה לתנועת משאיות שוברת שיאים בין ספרד למרוקו -- <span class=\"news-date\">24/12/2026 12:44</span></div><div class=\"news-body\">נמל אלחסירס צופה לחצות לראשונה את רף חצי מיליון הרכבים המסחריים החוצים את מצר גיברלטר בשנת 2026. תנועת המטענים הכוללת הגיעה ל-94 מיליון טון בסוף נובמבר, כאשר הכמויות השנתיות צפויות לעלות על 100 מיליון טון. <span class=\"news-reason\">מידע לוגיסטי משמעותי בנוגע לזרימת המעבר בין שני מקורות עיקריים של מהדרין.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9905366/le-port-d-algesiras-s-attend-a-un-trafic-record-de-camions-entre-l-espagne-et-le-maroc/\" target=\"_blank\">FreshPlaza FR -- לקריאת הכתבה</a></div></div>"
+    },
+    {
+      "id": "1798178852_0",
+      "timestamp": "2026-12-25T06:07:32.849308+00:00",
+      "title": "L&#x27;accord commercial Inde-UE élargit l&#x27;accès au marché pour les produits frais -- 24/12/2026 12:44",
+      "category": "CONCURRENCE ORIGINES",
+      "commercials": [],
+      "products": [],
+      "origins": [
+        "IND"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">L&#x27;accord commercial Inde-UE élargit l&#x27;accès au marché pour les produits frais -- <span class=\"news-date\">24/12/2026 12:44</span></div><div class=\"news-body\">L&#x27;Union européenne et l&#x27;Inde ont signé un accord de libre-échange le 16 décembre 2026 à Bruxelles. Ce pacte vise à développer les échanges bilatéraux en facilitant notamment les exportations indiennes de fruits et légumes frais vers le marché européen. <span class=\"news-reason\">Accord de libre-échange majeur impactant l&#x27;accès au marché européen pour les fruits d&#x27;une origine Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903972/l-accord-commercial-inde-ue-elargit-l-acces-au-marche-pour-les-produits-frais/\" target=\"_blank\">FreshPlaza FR -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">COMPETITION ORIGINS</div><div class=\"news-title\">The India-EU trade agreement expands market access for fresh products -- <span class=\"news-date\">24/12/2026 12:44</span></div><div class=\"news-body\">The European Union and India signed a free trade agreement on December 16, 2026 in Brussels. This pact aims to develop bilateral trade by notably facilitating Indian exports of fresh fruit and vegetables to the European market. <span class=\"news-reason\">Major free trade agreement impacting access to the European market for fruit from a Mehadrin origin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903972/l-accord-commercial-inde-ue-elargit-l-acces-au-marche-pour-les-produits-frais/\" target=\"_blank\">FreshPlaza FR -- Read article</a></div></div>",
+      "content_he": "<div class=\"news-item\" dir=\"rtl\"><div class=\"news-cat\">תחרות מקורות</div><div class=\"news-title\">הסכם הסחר בין הודו לאיחוד האירופי מרחיב את הגישה לשוק עבור מוצרים טריים -- <span class=\"news-date\">24/12/2026 12:44</span></div><div class=\"news-body\">האיחוד האירופי והודו חתמו על הסכם סחר חופשי ב-16 בדצמבר 2026 בבריסל. הסכם זה נועד לפתח את הסחר הדו-צדדי על ידי הקלת הייצוא ההודי של פירות וירקות טריים לשוק האירופי. <span class=\"news-reason\">הסכם סחר חופשי משמעותי המשפיע על הגישה לשוק האירופי עבור פירות ממקור מהדרין.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.fr/article/9903972/l-accord-commercial-inde-ue-elargit-l-acces-au-marche-pour-les-produits-frais/\" target=\"_blank\">FreshPlaza FR -- קרא את הכתבה</a></div></div>"
+    },
     {
       "id": "1798141037_0",
       "timestamp": "2026-12-24T19:37:17.714488+00:00",
@@ -157,7 +186,7 @@
     {
       "id": "1798130229_4",
       "timestamp": "2026-12-24T16:37:09.681213+00:00",
-      "title": "Espagne : la production de mandarines Orri devrait progresser de 20 % en 2027",
+      "title": "Espagne : la production de mandarines Orri devrait augmenter de 20 % en 2027",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Nadia"
@@ -168,7 +197,7 @@
       "origins": [
         "ESP"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Espagne : la production de mandarines Orri devrait progresser de 20 % en 2027 -- <span class=\"news-date\">24/12/2026 16:06</span></div><div class=\"news-body\">Les producteurs espagnols prévoient une hausse de 20 à 25 % des volumes de mandarine Orri pour la campagne 2027. Ce rebond intervient après deux années de récoltes réduites. Les calibres s&#x27;annoncent favorables et la récolte des premières parties est imminente. <span class=\"news-reason\">Information stratégique sur une origine concurrente pour la mandarine Orri (produit Mehadrin) avec des prévisions chiffrées de croissance.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9905921/la-cosecha-de-mandarina-orri-de-2027-en-espana-crecera-entre-un-20-y-un-25/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Espagne : la production de mandarines Orri devrait augmenter de 20 % en 2027 -- <span class=\"news-date\">24/12/2026 16:06</span></div><div class=\"news-body\">Les producteurs espagnols prévoient une hausse de 20 à 25 % des volumes de mandarine Orri pour la campagne 2027. Ce rebond intervient après deux années de récoltes réduites. Les calibres s&#x27;annoncent favorables et la récolte des premières parties est imminente. <span class=\"news-reason\">Information stratégique sur une origine concurrente pour la mandarine Orri (produit Mehadrin) avec des prévisions chiffrées de croissance.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9905921/la-cosecha-de-mandarina-orri-de-2027-en-espana-crecera-entre-un-20-y-un-25/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Spain: Orri mandarin harvest to increase by 20% in 2027 -- <span class=\"news-date\">24/12/2026 16:06</span></div><div class=\"news-body\">Spanish producers expect a 20 to 25% increase in Orri mandarin volumes for the 2027 campaign. This rebound comes after two years of reduced harvests. Sizes are looking favorable, and the harvest of the first sections is imminent. <span class=\"news-reason\">Strategic information on a competing origin for Orri mandarin (a Mehadrin product) with quantitative growth forecasts.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9905921/la-cosecha-de-mandarina-orri-de-2027-en-espana-crecera-entre-un-20-y-un-25/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות לפי מקורות</div><div class=\"news-title\">תחילת עונה קשה לייצוא האשכולית מפלורידה -- <span class=\"news-date\">24/12/2026 16:06</span></div><div class=\"news-body\">פתיחת עונת הייצוא של האשכולית מפלורידה מתאפיינת באיטיות מסוימת. הייסוף המשמעותי של הדולר האמריקאי מול האירו והליש\"ט פוגע בתחרותיות של המוצרים בשווקים האירופיים, לפי דן ריצ'י מחברת Riverfront Packing Company. <span class=\"news-reason\">מידע על התחרותיות של מקור מתחרה לאשכולית בשוק האירופי.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9905762/el-pomelo-de-florida-arranca-con-calma-en-los-mercados-de-exportacion/\" target=\"_blank\">FreshPlaza ES -- לקריאת הכתבה</a></div></div>"
     },
@@ -498,7 +527,7 @@
     {
       "id": "1798103234_1",
       "timestamp": "2026-12-24T09:07:14.760913+00:00",
-      "title": "Hégémonie des agrumes espagnols et italiens sur le marché européen",
+      "title": "Prédominance des agrumes espagnols et italiens sur le marché européen",
       "category": "CONCURRENCE ORIGINES",
       "commercials": [
         "Nadia"
@@ -509,7 +538,7 @@
       "origins": [
         "TUR"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Hégémonie des agrumes espagnols et italiens sur le marché européen -- <span class=\"news-date\">24/12/2026 09:43</span></div><div class=\"news-body\">Le marché européen actuel est principalement alimenté par les variétés espagnoles Clemenules et Clemenvilla. L&#x27;offre est complétée par des clémentines italiennes présentées avec feuilles et des importations marocaines appréciées pour leur fermeté. La Turquie maintient sa présence spécifique avec les Satsumas alors que la période de transition entre les différentes variétés de saison s&#x27;installe. <span class=\"news-reason\">Analyse du positionnement concurrentiel des clémentines et mandarines sur le marché européen par origine.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9905599/im-bereich-der-satsumas-hatten-turkische-partien-ein-alleinstellungsmerkmal/\" target=\"_blank\">FreshPlaza DE -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Prédominance des agrumes espagnols et italiens sur le marché européen -- <span class=\"news-date\">24/12/2026 09:43</span></div><div class=\"news-body\">Le marché européen actuel est principalement alimenté par les variétés espagnoles Clemenules et Clemenvilla. L&#x27;offre est complétée par des clémentines italiennes présentées avec feuilles et des importations marocaines appréciées pour leur fermeté. La Turquie maintient sa présence spécifique avec les Satsumas alors que la période de transition entre les différentes variétés de saison s&#x27;installe. <span class=\"news-reason\">Analyse du positionnement concurrentiel des clémentines et mandarines sur le marché européen par origine.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9905599/im-bereich-der-satsumas-hatten-turkische-partien-ein-alleinstellungsmerkmal/\" target=\"_blank\">FreshPlaza DE -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">Dominance of Spanish and Italian citrus on the European market -- <span class=\"news-date\">24/12/2026 09:43</span></div><div class=\"news-body\">The current European market is mainly supplied by the Spanish varieties Clemenules and Clemenvilla. The offer is supplemented by Italian clementines presented with leaves and Moroccan imports appreciated for their firmness. Turkey maintains its specific presence with Satsumas as the transition period between different seasonal varieties settles in. <span class=\"news-reason\">Analysis of the competitive positioning of clementines and mandarins on the European market by origin.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9905599/im-bereich-der-satsumas-hatten-turkische-partien-ein-alleinstellungsmerkmal/\" target=\"_blank\">FreshPlaza DE -- Read article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות לפי מקורות</div><div class=\"news-title\">שליטה של פירות הדר ספרדיים ואיטלקיים בשוק האירופי -- <span class=\"news-date\">24/12/2026 09:43</span></div><div class=\"news-body\">השוק האירופי הנוכחי מוזן בעיקר על ידי הזנים הספרדיים Clemenules ו-Clemenvilla. ההיצע מושלם על ידי קלמנטינות איטלקיות המוגשות עם עלים וייבוא ממרוקו המוערך בשל מוצקותו. טורקיה שומרת על נוכחות ספציפית עם ה-Satsumas בעוד שתקופת המעבר בין זני העונה השונים מתחילה. <span class=\"news-reason\">ניתוח המיצוב התחרותי של קלמנטינות ומנדרינות בשוק האירופי לפי מקור.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.de/article/9905599/im-bereich-der-satsumas-hatten-turkische-partien-ein-alleinstellungsmerkmal/\" target=\"_blank\">FreshPlaza DE -- קרא את הכתבה</a></div></div>"
     },
@@ -606,7 +635,7 @@
     {
       "id": "1798038528_8",
       "timestamp": "2026-12-23T15:08:48.089242+00:00",
-      "title": "Forte disparité entre les prix à la production et à la consommation des oranges Navelina",
+      "title": "Forte disparité entre les prix à la production et les prix à la consommation des oranges Navelina",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Nadia"
@@ -617,7 +646,7 @@
       "origins": [
         "ESP"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Forte disparité entre les prix à la production et à la consommation des oranges Navelina -- <span class=\"news-date\">23/12/2026 15:26</span></div><div class=\"news-body\">En Espagne, les producteurs d&#x27;oranges Navelina perçoivent en moyenne 0,22 euro par kilo, alors que le prix de vente en supermarché atteint 2 euros par kilo. Le syndicat La Unió Llauradora dénonce que seuls 11 % du prix payé par le consommateur reviennent à l&#x27;agriculteur. <span class=\"news-reason\">Analyse chiffrée des prix de l&#x27;orange et de la rentabilité pour les producteurs en Espagne.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9905645/por-cada-euro-que-paga-el-consumidor-por-las-naranjas-navelina-solo-llegan-11-centimos-al-agricultor/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Forte disparité entre les prix à la production et les prix à la consommation des oranges Navelina -- <span class=\"news-date\">23/12/2026 15:26</span></div><div class=\"news-body\">En Espagne, les producteurs d&#x27;oranges Navelina perçoivent en moyenne 0,22 euro par kilo, alors que le prix de vente en supermarché atteint 2 euros par kilo. Le syndicat La Unió Llauradora dénonce que seuls 11 % du prix payé par le consommateur reviennent à l&#x27;agriculteur. <span class=\"news-reason\">Analyse chiffrée des prix de l&#x27;orange et de la rentabilité pour les producteurs en Espagne.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9905645/por-cada-euro-que-paga-el-consumidor-por-las-naranjas-navelina-solo-llegan-11-centimos-al-agricultor/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Significant disparity between production and consumer prices for Navelina oranges -- <span class=\"news-date\">23/12/2026 15:26</span></div><div class=\"news-body\">In Spain, Navelina orange producers receive an average of 0.22 euros per kilo, while the supermarket selling price reaches 2 euros per kilo. The union La Unió Llauradora reports that only 11% of the price paid by the consumer returns to the farmer. <span class=\"news-reason\">Numerical analysis of orange prices and profitability for producers in Spain.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9905645/por-cada-euro-que-paga-el-consumidor-por-las-naranjas-navelina-solo-llegan-11-centimos-al-agricultor/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\" dir=\"rtl\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">פער משמעותי בין מחירי היצרן למחירי הצרכן של תפוזי נבלינה -- <span class=\"news-date\">23/12/2026 15:26</span></div><div class=\"news-body\">בספרד, מגדלי תפוזי נבלינה מקבלים בממוצע 0.22 אירו לקילוגרם, בעוד שמחיר המכירה בסופרמרקט מגיע ל-2 אירו לקילוגרם. איגוד La Unió Llauradora מציין כי רק 11% מהמחיר שמשלם הצרכן מגיע לחקלאי. <span class=\"news-reason\">ניתוח מספרי של מחירי התפוזים והרווחיות עבור המגדלים בספרד.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9905645/por-cada-euro-que-paga-el-consumidor-por-las-naranjas-navelina-solo-llegan-11-centimos-al-agricultor/\" target=\"_blank\">FreshPlaza ES -- לקריאת הכתבה</a></div></div>"
     },
@@ -947,7 +976,7 @@
     {
       "id": "1798006014_1",
       "timestamp": "2026-12-23T06:06:54.444503+00:00",
-      "title": "Italie : Les acheteurs dégustent les clémentines de Tarente lors d&#x27;un salon professionnel",
+      "title": "Italie : les acheteurs découvrent les clémentines de Tarente lors d&#x27;un salon professionnel",
       "category": "CONCURRENCE ORIGINES",
       "commercials": [],
       "products": [
@@ -956,7 +985,7 @@
       "origins": [
         "ITA"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Italie : Les acheteurs dégustent les clémentines de Tarente lors d&#x27;un salon professionnel -- <span class=\"news-date\">23/12/2026 06:05</span></div><div class=\"news-body\">La Grande Bellezza Italiana propose des clémentines Taranto Igp ainsi que d&#x27;autres produits horticoles pour des tests de dégustation en direct auprès des acheteurs et des clients lors d&#x27;événements professionnels. <span class=\"news-reason\">L&#x27;article mentionne la promotion et la dégustation de clémentines (produit Mehadrin) sur le marché italien.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9905162/la-prova-del-gusto-buyer-e-clienti-testeranno-in-fiera-i-prodotti-in-prima-persona/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Italie : les acheteurs découvrent les clémentines de Tarente lors d&#x27;un salon professionnel -- <span class=\"news-date\">23/12/2026 06:05</span></div><div class=\"news-body\">La Grande Bellezza Italiana propose des clémentines Taranto Igp ainsi que d&#x27;autres produits horticoles pour des tests de dégustation en direct auprès des acheteurs et des clients lors d&#x27;événements professionnels. <span class=\"news-reason\">L&#x27;article mentionne la promotion et la dégustation de clémentines (produit Mehadrin) sur le marché italien.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9905162/la-prova-del-gusto-buyer-e-clienti-testeranno-in-fiera-i-prodotti-in-prima-persona/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">Buyers taste Taranto clementines at a trade show in Italy -- <span class=\"news-date\">23/12/2026 06:05</span></div><div class=\"news-body\">La Grande Bellezza Italiana offers Taranto PGI clementines along with other horticultural products for live tasting tests with buyers and customers at professional events. <span class=\"news-reason\">The article mentions the promotion and tasting of clementines (Mehadrin product) on the Italian market.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9905162/la-prova-del-gusto-buyer-e-clienti-testeranno-in-fiera-i-prodotti-in-prima-persona/\" target=\"_blank\">FreshPlaza IT -- Read article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות לפי מקורות</div><div class=\"news-title\">קונים טועמים קלמנטינות מטרנטו במהלך תערוכה באיטליה -- <span class=\"news-date\">23/12/2026 06:05</span></div><div class=\"news-body\">La Grande Bellezza Italiana מציעה קלמנטינות Taranto Igp וכן מוצרים גנניים אחרים לבדיקות טעימה חיות עבור קונים ולקוחות באירועים מקצועיים. <span class=\"news-reason\">הכתבה מזכירה את הקידום והטעימה של קלמנטינות (מוצר מהדרין) בשוק האיטלקי.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9905162/la-prova-del-gusto-buyer-e-clienti-testeranno-in-fiera-i-prodotti-in-prima-persona/\" target=\"_blank\">FreshPlaza IT -- לקריאת הכתבה</a></div></div>"
     },
@@ -1002,7 +1031,7 @@
     {
       "id": "1797952045_10",
       "timestamp": "2026-12-22T15:07:25.439054+00:00",
-      "title": "Alerte sanitaire sur les mangues fraîches au Royaume-Uni",
+      "title": "Alerte de sécurité sanitaire relative aux mangues fraîches au Royaume-Uni",
       "category": "ALERTES SUPPLY",
       "commercials": [
         "Ophélie"
@@ -1011,7 +1040,7 @@
         "mango"
       ],
       "origins": [],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Alerte sanitaire sur les mangues fraîches au Royaume-Uni -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">L&#x27;agence sanitaire britannique UKHSA suspecte la mangue fraîche prédécoupée d&#x27;être à l&#x27;origine d&#x27;une épidémie de Salmonella Typhimurium ST1805 au Royaume-Uni. <span class=\"news-reason\">Information cruciale sur un problème de qualité (Salmonelle) touchant la mangue sur un marché européen majeur.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9904841/mango-pre-tagliato-sospettato-in-un-epidemia-di-salmonella-nel-regno-unito/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Alerte de sécurité sanitaire relative aux mangues fraîches au Royaume-Uni -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">L&#x27;agence sanitaire britannique UKHSA suspecte la mangue fraîche prédécoupée d&#x27;être à l&#x27;origine d&#x27;une épidémie de Salmonella Typhimurium ST1805 au Royaume-Uni. <span class=\"news-reason\">Information cruciale sur un problème de qualité (Salmonelle) touchant la mangue sur un marché européen majeur.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9904841/mango-pre-tagliato-sospettato-in-un-epidemia-di-salmonella-nel-regno-unito/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Health alert concerning fresh mangoes in the United Kingdom -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">The British health agency UKHSA suspects fresh pre-cut mango to be the source of a Salmonella Typhimurium ST1805 outbreak in the United Kingdom. <span class=\"news-reason\">Crucial information on a quality issue (Salmonella) affecting mangoes in a major European market.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9904841/mango-pre-tagliato-sospettato-in-un-epidemia-di-salmonella-nel-regno-unito/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">התראת בריאות בנוגע למנגו טרי בבריטניה -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">סוכנות הבריאות הבריטית UKHSA חושדת כי מנגו טרי חתוך מראש הוא המקור להתפרצות של Salmonella Typhimurium ST1805 בבריטניה. <span class=\"news-reason\">מידע חיוני על בעיית איכות (סלמונלה) המשפיעה על המנגו בשוק אירופי מרכזי.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9904841/mango-pre-tagliato-sospettato-in-un-epidemia-di-salmonella-nel-regno-unito/\" target=\"_blank\">FreshPlaza IT -- לקריאת הכתבה</a></div></div>"
     },
@@ -1070,7 +1099,7 @@
     {
       "id": "1797952045_4",
       "timestamp": "2026-12-22T15:07:25.439054+00:00",
-      "title": "Dynamiques du marché des dattes Deglet Nour de Tunisie",
+      "title": "Dynamique du marché des dattes Deglet Nour de Tunisie",
       "category": "CONCURRENCE ORIGINES",
       "commercials": [
         "Jessica"
@@ -1081,7 +1110,7 @@
       "origins": [
         "TUN"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Dynamiques du marché des dattes Deglet Nour de Tunisie -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">La campagne d&#x27;exportation des dattes tunisiennes est active avec une demande solide en Europe. Les exportateurs subissent une pression logistique pour livrer les volumes avant le Ramadan. <span class=\"news-reason\">Information sur la dynamique du marché européen pour un produit concurrent direct des dattes Mehadrin avant le Ramadan.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903937/mercato-vivace-per-i-datteri-deglet-nour-tunisini/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">CONCURRENCE ORIGINES</div><div class=\"news-title\">Dynamique du marché des dattes Deglet Nour de Tunisie -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">La campagne d&#x27;exportation des dattes tunisiennes est active avec une demande solide en Europe. Les exportateurs subissent une pression logistique pour livrer les volumes avant le Ramadan. <span class=\"news-reason\">Information sur la dynamique du marché européen pour un produit concurrent direct des dattes Mehadrin avant le Ramadan.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903937/mercato-vivace-per-i-datteri-deglet-nour-tunisini/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">ORIGIN COMPETITION</div><div class=\"news-title\">Dynamic market for Deglet Nour dates from Tunisia -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">The Tunisian date export campaign is active with solid demand in Europe. Exporters are facing logistical pressure to deliver volumes before Ramadan. <span class=\"news-reason\">Information on European market dynamics for a direct competitor to Mehadrin dates before Ramadan.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903937/mercato-vivace-per-i-datteri-deglet-nour-tunisini/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">תחרות מקורות</div><div class=\"news-title\">דינמיות בשוק תמרי הדגלת נור מתוניסיה -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">עונת הייצוא של התמרים התוניסאים פעילה עם ביקוש איתן באירופה. היצואנים נמצאים תחת לחץ לוגיסטי לספק את הכמויות לפני הרמדאן. <span class=\"news-reason\">מידע על הדינמיקה בשוק האירופי עבור מוצר המתחרה ישירות בתמרי מהדרין לפני הרמדאן.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903937/mercato-vivace-per-i-datteri-deglet-nour-tunisini/\" target=\"_blank\">FreshPlaza IT -- לקריאת הכתבה</a></div></div>"
     },
@@ -1143,7 +1172,7 @@
     {
       "id": "1797946584_11",
       "timestamp": "2026-12-22T13:36:24.692802+00:00",
-      "title": "Kenya : les volumes d’avocats devraient croître de 20 % en 2027",
+      "title": "Kenya : les volumes d’avocats devraient progresser de 20 % en 2027",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Ophélie"
@@ -1154,7 +1183,7 @@
       "origins": [
         "KEN"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Kenya : les volumes d’avocats devraient croître de 20 % en 2027 -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">La saison d&#x27;exportation maritime des avocats du Kenya s&#x27;est achevée en octobre. Pour la campagne 2027, les volumes devraient progresser d&#x27;au moins 20 % selon Konza Tropicals. L&#x27;entreprise se focalise actuellement sur l&#x27;entretien des vergers pour assurer la qualité de la future récolte. <span class=\"news-reason\">Prévisions de volumes pour une origine concurrente majeure de l&#x27;avocat avec chiffres précis.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903923/nel-2027-i-volumi-di-avocado-kenioti-dovrebbero-aumentare-di-almeno-il-20-per-cento/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Kenya : les volumes d’avocats devraient progresser de 20 % en 2027 -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">La saison d&#x27;exportation maritime des avocats du Kenya s&#x27;est achevée en octobre. Pour la campagne 2027, les volumes devraient progresser d&#x27;au moins 20 % selon Konza Tropicals. L&#x27;entreprise se focalise actuellement sur l&#x27;entretien des vergers pour assurer la qualité de la future récolte. <span class=\"news-reason\">Prévisions de volumes pour une origine concurrente majeure de l&#x27;avocat avec chiffres précis.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903923/nel-2027-i-volumi-di-avocado-kenioti-dovrebbero-aumentare-di-almeno-il-20-per-cento/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Kenya: Avocado volumes expected to grow by 20% in 2027 -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">Kenya's sea export season for avocados ended in October. For the 2027 campaign, volumes are expected to grow by at least 20% according to Konza Tropicals. The company is currently focusing on orchard maintenance to ensure the quality of the future harvest. <span class=\"news-reason\">Volume forecasts for a major competing origin of avocado with precise figures.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903923/nel-2027-i-volumi-di-avocado-kenioti-dovrebbero-aumentare-di-almeno-il-20-per-cento/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">קניה: כמויות האבוקדו צפויות לגדול ב-20% בשנת 2027 -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">עונת היצוא הימי של אבוקדו מקניה הסתיימה באוקטובר. עבור עונת 2027, הכמויות צפויות לגדול ב-20% לפחות לפי Konza Tropicals. החברה מתמקדת כיום בתחזוקת המטעים כדי להבטיח את איכות היבול העתידי. <span class=\"news-reason\">תחזיות כמויות עבור מקור תחרותי מרכזי של אבוקדו עם נתונים מדויקים.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903923/nel-2027-i-volumi-di-avocado-kenioti-dovrebbero-aumentare-di-almeno-il-20-per-cento/\" target=\"_blank\">FreshPlaza IT -- לקריאת הכתבה</a></div></div>"
     },
@@ -1413,66 +1442,6 @@
       "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Baisse du niveau de remplissage des barrages au Maroc -- <span class=\"news-date\">22/12/2026 09:10</span></div><div class=\"news-body\">Au 7 décembre 2026, le taux de remplissage des barrages au Maroc est tombé à 65,4 %, soit un volume de 11 141 millions de m³. Ce niveau marque une baisse de 0,4 point en une semaine. Le cumul des précipitations pour la campagne n&#x27;atteignait que 67 mm au 23 novembre selon les données officielles. <span class=\"news-reason\">La situation hydrique au Maroc impacte directement la production d&#x27;agrumes et de patates douces, origines clés pour Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/barrages-654-six-bassins-sur-neuf-reculent-en-une-semaine/\" target=\"_blank\">AgriMaroc -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Drop in dam filling levels in Morocco -- <span class=\"news-date\">22/12/2026 09:10</span></div><div class=\"news-body\">As of December 7, 2026, the filling rate of dams in Morocco fell to 65.4%, representing a volume of 11,141 million m³. This level marks a decrease of 0.4 points in one week. Cumulative rainfall for the season reached only 67 mm as of November 23 according to official data. <span class=\"news-reason\">The water situation in Morocco directly impacts the production of citrus and sweet potatoes, key origins for Mehadrin.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/barrages-654-six-bassins-sur-neuf-reculent-en-une-semaine/\" target=\"_blank\">AgriMaroc -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">ירידה במפלס מילוי הסכרים במרוקו -- <span class=\"news-date\">22/12/2026 09:10</span></div><div class=\"news-body\">נכון ל-7 בדצמבר 2026, שיעור מילוי הסכרים במרוקו ירד ל-65.4%, שהם נפח של 11,141 מיליון מ\"ק. רמה זו מסמנת ירידה של 0.4 נקודות בשבוע אחד. כמות המשקעים המצטברת לעונה עמדה על 67 מ\"מ בלבד נכון ל-23 בנובמבר, לפי נתונים רשמיים. <span class=\"news-reason\">מצב המים במרוקו משפיע ישירות על ייצור ההדרים והבטטות, מקורות מרכזיים עבור מהדרין.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/barrages-654-six-bassins-sur-neuf-reculent-en-une-semaine/\" target=\"_blank\">AgriMaroc -- לקריאת הכתבה</a></div></div>"
-    },
-    {
-      "id": "1797919430_2",
-      "timestamp": "2026-12-22T06:03:50.475804+00:00",
-      "title": "Baisse des volumes d&#x27;avocats cocktail turcs malgré une récolte record",
-      "category": "ALERTES SUPPLY",
-      "commercials": [
-        "Ophélie"
-      ],
-      "products": [
-        "avocat"
-      ],
-      "origins": [
-        "TUR"
-      ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">ALERTES SUPPLY</div><div class=\"news-title\">Baisse des volumes d&#x27;avocats cocktail turcs malgré une récolte record -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">L&#x27;entreprise turque Elpa Gida signale que les volumes d&#x27;avocats cocktail diminuent malgré une récolte record prévue cette saison en Turquie. Ce produit de niche est principalement exporté par voie aérienne vers les marchés asiatiques. <span class=\"news-reason\">Information sur la disponibilité d&#x27;une variété d&#x27;avocat chez un pays concurrent.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902515/calano-i-volumi-degli-avocado-cocktail-turchi-nonostante-le-previsioni-di-un-raccolto-record/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
-      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">SUPPLY ALERTS</div><div class=\"news-title\">Decrease in Turkish cocktail avocado volumes despite a record harvest -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">Turkish company Elpa Gida reports that cocktail avocado volumes are decreasing despite a record harvest forecast this season in Turkey. This niche product is mainly exported by air to Asian markets. <span class=\"news-reason\">Information on the availability of an avocado variety from a competing country.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902515/calano-i-volumi-degli-avocado-cocktail-turchi-nonostante-le-previsioni-di-un-raccolto-record/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
-      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">התראות אספקה</div><div class=\"news-title\">ירידה בכמויות של אבוקדו קוקטייל טורקי למרות יבול שיא -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">החברה הטורקית Elpa Gida מדווחת כי כמויות אבוקדו הקוקטייל פוחתות למרות יבול שיא שצפוי העונה בטורקיה. מוצר נישה זה מיוצא בעיקר בהובלה אווירית לשווקים באסיה. <span class=\"news-reason\">מידע על זמינות זן אבוקדו במדינה מתחרה.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9902515/calano-i-volumi-degli-avocado-cocktail-turchi-nonostante-le-previsioni-di-un-raccolto-record/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
-    },
-    {
-      "id": "1797919430_1",
-      "timestamp": "2026-12-22T06:03:50.475804+00:00",
-      "title": "Solide performance commerciale et stabilité des prix pour les mandarines espagnoles Havva",
-      "category": "PRIX &amp VOLUMES",
-      "commercials": [
-        "Nadia"
-      ],
-      "products": [
-        "mandarine"
-      ],
-      "origins": [
-        "ESP"
-      ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Solide performance commerciale et stabilité des prix pour les mandarines espagnoles Havva -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">La campagne de la mandarine Havva en Espagne dépasse les prévisions en termes de productivité et de qualité. Récoltée depuis novembre à Huelva et Murcie, cette variété premium obtient des prix jusqu&#x27;à 20 % plus élevés que d&#x27;autres variétés du marché. <span class=\"news-reason\">Article sur un produit de saison avec des données chiffrées sur les prix et la production en Espagne.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903042/supera-le-previsioni-di-produzione-e-spunta-prezzi-fino-al-20-per-cento-piu-alti-rispetto-ad-altre-varieta-premium/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
-      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Commercial success of Spanish Havva mandarins at high prices -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">The Havva mandarin campaign in Spain is exceeding forecasts in terms of productivity and quality. Harvested since November in Huelva and Murcia, this premium variety is fetching prices up to 20% higher than other market varieties. <span class=\"news-reason\">Article on a seasonal product with figures on prices and production in Spain.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903042/supera-le-previsioni-di-produzione-e-spunta-prezzi-fino-al-20-per-cento-piu-alti-rispetto-ad-altre-varieta-premium/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
-      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">הצלחה מסחרית למנדרינות Havva ספרדיות במחירים גבוהים -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">קמפיין מנדרינת ה-Havva בספרד עולה על התחזיות מבחינת פריון ואיכות. הזן המובחר, שנקטף מאז נובמבר בהואלבה (Huelva) ובמורסיה, משיג מחירים הגבוהים בעד 20% מזנים אחרים בשוק. <span class=\"news-reason\">כתבה על מוצר עונתי עם נתונים מספריים על מחירים וייצור בספרד.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903042/supera-le-previsioni-di-produzione-e-spunta-prezzi-fino-al-20-per-cento-piu-alti-rispetto-ad-altre-varieta-premium/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
-    },
-    {
-      "id": "1797919430_0",
-      "timestamp": "2026-12-22T06:03:50.475804+00:00",
-      "title": "Prédominance des clémentines espagnoles et marocaines sur le marché allemand",
-      "category": "PRIX &amp VOLUMES",
-      "commercials": [
-        "Nadia"
-      ],
-      "products": [
-        "mandarine"
-      ],
-      "origins": [
-        "ITA",
-        "ESP",
-        "DEU",
-        "MAR",
-        "ZAF",
-        "PRT",
-        "GRC"
-      ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Prédominance des clémentines espagnoles et marocaines sur le marché allemand -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">En semaine 50, les variétés espagnoles Clemenules et Oronules ont dominé le marché allemand des petits agrumes. Les arrivages en provenance du Maroc et d&#x27;Italie ont enregistré une progression notable, tandis que l&#x27;offre sud-africaine a presque totalement disparu en l&#x27;espace d&#x27;une semaine. Les volumes issus de Grèce et du Portugal sont restés marginaux. <span class=\"news-reason\">Analyse factuelle des volumes et origines de clémentines (Maroc, Espagne, Italie) sur le marché allemand en semaine 50.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903500/i-mandarini-sudafricani-sono-spariti-dal-mercato-tedesco-nel-giro-di-sette-giorni/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
-      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Predominance of Spanish and Moroccan clementines on the German market -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">In week 50, the Spanish varieties Clemenules and Oronules dominated the German small citrus market. Shipments from Morocco and Italy recorded a notable increase, while the South African supply almost completely disappeared within a week. Volumes from Greece and Portugal remained marginal. <span class=\"news-reason\">Factual analysis of clementine volumes and origins (Morocco, Spain, Italy) on the German market in week 50.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903500/i-mandarini-sudafricani-sono-spariti-dal-mercato-tedesco-nel-giro-di-sette-giorni/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
-      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">דומיננטיות של קלמנטינות ספרדיות ומרוקאיות בשוק הגרמני -- <span class=\"news-date\">22/12/2026 06:05</span></div><div class=\"news-body\">בשבוע 50, הזנים הספרדיים Clemenules ו-Oronules שלטו בשוק פירות ההדר הקטנים בגרמניה. המשלוחים ממרוקו ומאיטליה רשמו עלייה ניכרת, בעוד שההיצע מדרום אפריקה נעלם כמעט לחלוטין בתוך שבוע אחד. הכמויות מיוון ומפורטוגל נותרו שוליות. <span class=\"news-reason\">ניתוח עובדתי של כמויות ומקורות של קלמנטינות (מרוקו, ספרד, איטליה) בשוק הגרמני בשבוע 50.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9903500/i-mandarini-sudafricani-sono-spariti-dal-mercato-tedesco-nel-giro-di-sette-giorni/\" target=\"_blank\">FreshPlaza IT -- קרא את הכתבה</a></div></div>"
     }
   ]
 }
