@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-28T09:01:58.914442+00:00",
-  "article_count": 43,
+  "last_updated": "2026-12-28T13:34:23.829921+00:00",
+  "article_count": 45,
   "attention_points": [
     {
       "id": "attention-24a97c9e1e71c296",
@@ -19,14 +19,14 @@
       "products": [
         "mango"
       ],
-      "age_hours": 2
+      "age_hours": 7
     },
     {
       "id": "attention-09ce9f8f66e301ab",
       "article_id": "1798292187_0",
       "url": "https://www.freshplaza.es/article/9905242/se-preve-la-caida-del-55-en-exportaciones-peruanas-de-mango-y-la-perdida-de-300-000-empleos/",
       "source": "FreshPlaza ES",
-      "title": "Baisse de 55 % des exportations de mangues",
+      "title": "Exportations de mangues du Pérou chutent",
       "summary": "La production subit une forte diminution due aux conditions climatiques particulièrement défavorables.",
       "origin_code": "PER",
       "origin_label": "Pérou",
@@ -38,7 +38,7 @@
       "products": [
         "mango"
       ],
-      "age_hours": 89
+      "age_hours": 94
     },
     {
       "id": "attention-52a5d2e41a7bbf47",
@@ -57,7 +57,7 @@
       "products": [
         "mandarine"
       ],
-      "age_hours": 89
+      "age_hours": 94
     },
     {
       "id": "attention-0838b16e18db930e",
@@ -76,10 +76,46 @@
       "products": [
         "orange"
       ],
-      "age_hours": 92
+      "age_hours": 97
     }
   ],
   "articles": [
+    {
+      "id": "1798464863_1",
+      "timestamp": "2026-12-28T13:34:23.829921+00:00",
+      "title": "Bilan en repli pour la saison des pomelos sud-africains -- 23/12/2026 15:00",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [
+        "citrus_grapefruit"
+      ],
+      "origins": [
+        "ZAF"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Bilan en repli pour la saison des pomelos sud-africains -- <span class=\"news-date\">23/12/2026 15:00</span></div><div class=\"news-body\">La saison 2026 des pomelos en Afrique du Sud s&#x27;est terminée avec 13,5 millions de cartons, contre une prévision initiale de 15,7 millions. Ce recul s&#x27;explique par des perturbations météorologiques, des défis logistiques et des conditions de marché difficiles à l&#x27;exportation. <span class=\"news-reason\">L&#x27;article fournit des chiffres précis sur les volumes d&#x27;exportation d&#x27;un produit Mehadrin pour une origine clé.</span></div><div class=\"news-source\"><a href=\"https://citrusindustry.net/2026/12/23/southern-african-grapefruit-season-saw-struggles/\" target=\"_blank\">Citrus Industry -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Lower results for the South African grapefruit season -- <span class=\"news-date\">23/12/2026 15:00</span></div><div class=\"news-body\">The 2026 grapefruit season in South Africa ended with 13.5 million cartons, compared to an initial forecast of 15.7 million. This decline is explained by weather disruptions, logistical challenges, and difficult export market conditions. <span class=\"news-reason\">The article provides precise figures on export volumes of a Mehadrin product for a key origin.</span></div><div class=\"news-source\"><a href=\"https://citrusindustry.net/2026/12/23/southern-african-grapefruit-season-saw-struggles/\" target=\"_blank\">Citrus Industry -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">סיכום במגמת ירידה לעונת האשכוליות הדרום-אפריקאיות -- <span class=\"news-date\">23/12/2026 15:00</span></div><div class=\"news-body\">עונת האשכוליות של שנת 2026 בדרום אפריקה הסתיימה עם 13.5 מיליון קרטונים, לעומת תחזית ראשונית של 15.7 מיליון. הנסיגה הזו מוסברת על ידי שיבושים במזג האוויר, אתגרים לוגיסטיים ותנאי שוק קשים לייצוא. <span class=\"news-reason\">הכתבה מספקת נתונים מדויקים על נפחי הייצוא של מוצר מהדרין עבור מקור מרכזי.</span></div><div class=\"news-source\"><a href=\"https://citrusindustry.net/2026/12/23/southern-african-grapefruit-season-saw-struggles/\" target=\"_blank\">Citrus Industry -- קרא את הכתבה</a></div></div>"
+    },
+    {
+      "id": "1798464863_0",
+      "timestamp": "2026-12-28T13:34:23.829921+00:00",
+      "title": "Deux variétés concentrent l&#x27;essentiel des exportations d&#x27;agrumes marocaines -- 23/12/2026 15:03",
+      "category": "PRIX &amp VOLUMES",
+      "commercials": [
+        "Nadia"
+      ],
+      "products": [
+        "mandarine"
+      ],
+      "origins": [
+        "MAR"
+      ],
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Deux variétés concentrent l&#x27;essentiel des exportations d&#x27;agrumes marocaines -- <span class=\"news-date\">23/12/2026 15:03</span></div><div class=\"news-body\">L’Afourer et la clémentine concentrent désormais 83 % des exportations d’agrumes du Maroc, selon les données du Salon national de Sidi Kacem. Cette forte dépendance variétale intervient alors que le verger marocain a perdu 34 000 hectares en dix ans. Ces chiffres soulignent les défis de diversification pour les futures décisions de plantation dans le pays. <span class=\"news-reason\">Analyse stratégique de la répartition variétale des exportations d&#x27;agrumes au Maroc avec chiffres clés.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/agrumes-deux-varietes-font-83-des-exportations-marocaines/\" target=\"_blank\">AgriMaroc -- Lire l article</a></div></div>",
+      "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Two varieties account for the bulk of Moroccan citrus exports -- <span class=\"news-date\">23/12/2026 15:03</span></div><div class=\"news-body\">Afourer and clementine now account for 83% of Morocco's citrus exports, according to data from the Sidi Kacem National Fair. This strong varietal dependence comes at a time when Moroccan orchards have lost 34,000 hectares in ten years. These figures highlight the diversification challenges for future planting decisions in the country. <span class=\"news-reason\">Strategic analysis of the varietal distribution of citrus exports in Morocco with key figures.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/agrumes-deux-varietes-font-83-des-exportations-marocaines/\" target=\"_blank\">AgriMaroc -- Read the article</a></div></div>",
+      "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">שני זנים מרכזים את עיקר ייצוא ההדרים המרוקאי -- <span class=\"news-date\">23/12/2026 15:03</span></div><div class=\"news-body\">האפורר והקלמנטינה מרכזים כעת 83% מייצוא ההדרים של מרוקו, על פי נתוני התערוכה הלאומית של סידי קאסם. תלות זנית חזקה זו באה לידי ביטוי בשעה שמטעי ההדרים במרוקו איבדו 34,000 הקטר בתוך עשור. נתונים אלו מדגישים את אתגרי הגיוון בהחלטות נטיעה עתידיות במדינה. <span class=\"news-reason\">ניתוח אסטרטגי של התפלגות הזנים בייצוא ההדרים ממרוקו עם נתוני מפתח.</span></div><div class=\"news-source\"><a href=\"https://www.agrimaroc.ma/agrumes-deux-varietes-font-83-des-exportations-marocaines/\" target=\"_blank\">AgriMaroc -- קרא את הכתבה</a></div></div>"
+    },
     {
       "id": "1798448518_0",
       "timestamp": "2026-12-28T09:01:58.914442+00:00",
@@ -575,7 +611,7 @@
     {
       "id": "1798292187_0",
       "timestamp": "2026-12-26T13:36:27.698084+00:00",
-      "title": "Baisse de 55 % des exportations de mangues du Pérou",
+      "title": "Les exportations de mangues du Pérou chutent de 55 %",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Ophélie"
@@ -586,7 +622,7 @@
       "origins": [
         "PER"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Baisse de 55 % des exportations de mangues du Pérou -- <span class=\"news-date\">24/12/2026 16:06</span></div><div class=\"news-body\">L&#x27;Association péruvienne des producteurs et exportateurs de mangue prévoit que les exportations de mangues fraîches pour la campagne 2026/2027 s&#x27;élèveront à environ 100 000 tonnes. Cela représente une baisse de 55 % par rapport à la campagne 2025-2026. Cette réduction drastique est attribuée aux températures élevées et aux conditions climatiques extrêmes liées au phénomène El Niño. <span class=\"news-reason\">Baisse massive de production d&#x27;un produit Mehadrin dans une origine majeure avec chiffres précis.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9905242/se-preve-la-caida-del-55-en-exportaciones-peruanas-de-mango-y-la-perdida-de-300-000-empleos/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Les exportations de mangues du Pérou chutent de 55 % -- <span class=\"news-date\">24/12/2026 16:06</span></div><div class=\"news-body\">L&#x27;Association péruvienne des producteurs et exportateurs de mangue prévoit que les exportations de mangues fraîches pour la campagne 2026/2027 s&#x27;élèveront à environ 100 000 tonnes. Cela représente une baisse de 55 % par rapport à la campagne 2025-2026. Cette réduction drastique est attribuée aux températures élevées et aux conditions climatiques extrêmes liées au phénomène El Niño. <span class=\"news-reason\">Baisse massive de production d&#x27;un produit Mehadrin dans une origine majeure avec chiffres précis.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9905242/se-preve-la-caida-del-55-en-exportaciones-peruanas-de-mango-y-la-perdida-de-300-000-empleos/\" target=\"_blank\">FreshPlaza ES -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">55% drop in Peruvian mango exports -- <span class=\"news-date\">24/12/2026 16:06</span></div><div class=\"news-body\">The Peruvian Association of Mango Producers and Exporters forecasts that fresh mango exports for the 2026/2027 season will amount to approximately 100,000 tons. This represents a 55% decrease compared to the 2025-2026 season. This drastic reduction is attributed to high temperatures and extreme weather conditions related to the El Niño phenomenon. <span class=\"news-reason\">Massive drop in production of a Mehadrin product in a major origin with specific figures.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9905242/se-preve-la-caida-del-55-en-exportaciones-peruanas-de-mango-y-la-perdida-de-300-000-empleos/\" target=\"_blank\">FreshPlaza ES -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">צניחה של 55% בייצוא המנגו מפרו -- <span class=\"news-date\">24/12/2026 16:06</span></div><div class=\"news-body\">איגוד מגדלי ויצואני המנגו הפרואני צופה כי ייצוא המנגו הטרי לעונת 2026/2027 יסתכם בכ-100,000 טון. נתון זה מייצג ירידה של 55% לעומת עונת 2025-2026. צמצום דרסטי זה מיוחס לטמפרטורות הגבוהות ולתנאי אקלים קיצוניים הקשורים לתופעת אל ניניו. <span class=\"news-reason\">ירידה מאסיבית בייצור של מוצר מהדרין במקור עיקרי עם נתונים מדויקים.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.es/article/9905242/se-preve-la-caida-del-55-en-exportaciones-peruanas-de-mango-y-la-perdida-de-300-000-empleos/\" target=\"_blank\">FreshPlaza ES -- קרא את הכתבה</a></div></div>"
     },
@@ -755,7 +791,7 @@
     {
       "id": "1798265205_0",
       "timestamp": "2026-12-26T06:06:45.250918+00:00",
-      "title": "Israël table sur une production de 420 000 tonnes d&#x27;agrumes",
+      "title": "Israël prévoit une production de 420 000 tonnes d&#x27;agrumes",
       "category": "PRIX &amp VOLUMES",
       "commercials": [
         "Nadia"
@@ -766,7 +802,7 @@
       "origins": [
         "ISR"
       ],
-      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Israël table sur une production de 420 000 tonnes d&#x27;agrumes -- <span class=\"news-date\">23/12/2026 06:05</span></div><div class=\"news-body\">Le secteur des agrumes en Israël prévoit une production totale de 420 000 tonnes pour la saison 2026/27. La filière mise sur une forte demande européenne pour ses variétés premium, avec la mandarine Orri en tête des exportations. <span class=\"news-reason\">Article stratégique sur l&#x27;origine principale d&#x27;agrumes (Israël) avec des volumes prévisionnels chiffrés.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9904834/stagione-2026-27-al-via-con-una-forte-domanda-europea/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
+      "content_fr": "<div class=\"news-item\"><div class=\"news-cat\">PRIX &amp; VOLUMES</div><div class=\"news-title\">Israël prévoit une production de 420 000 tonnes d&#x27;agrumes -- <span class=\"news-date\">23/12/2026 06:05</span></div><div class=\"news-body\">Le secteur des agrumes en Israël prévoit une production totale de 420 000 tonnes pour la saison 2026/27. La filière mise sur une forte demande européenne pour ses variétés premium, avec la mandarine Orri en tête des exportations. <span class=\"news-reason\">Article stratégique sur l&#x27;origine principale d&#x27;agrumes (Israël) avec des volumes prévisionnels chiffrés.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9904834/stagione-2026-27-al-via-con-una-forte-domanda-europea/\" target=\"_blank\">FreshPlaza IT -- Lire l article</a></div></div>",
       "content_en": "<div class=\"news-item\"><div class=\"news-cat\">PRICES &amp; VOLUMES</div><div class=\"news-title\">Israel forecasts production of 420,000 tons of citrus -- <span class=\"news-date\">23/12/2026 06:05</span></div><div class=\"news-body\">The citrus sector in Israel expects a total production of 420,000 tons for the 2026/27 season. The industry is counting on strong European demand for its premium varieties, with the Orri mandarin leading exports. <span class=\"news-reason\">Strategic article on the main citrus origin (Israel) with numerical volume forecasts.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9904834/stagione-2026-27-al-via-con-una-forte-domanda-europea/\" target=\"_blank\">FreshPlaza IT -- Read the article</a></div></div>",
       "content_he": "<div class=\"news-item\"><div class=\"news-cat\">מחירים וכמויות</div><div class=\"news-title\">ישראל צופה ייצור של 420,000 טונות הדרים -- <span class=\"news-date\">23/12/2026 06:05</span></div><div class=\"news-body\">ענף ההדרים בישראל צופה ייצור כולל של 420,000 טונות לעונת 2026/27. המגזר מסתמך על ביקוש אירופי חזק לזני הפרימיום שלו, כאשר מנדרינת האור (Orri) מובילה את הייצוא. <span class=\"news-reason\">מאמר אסטרטגי על מקור ההדרים העיקרי (ישראל) הכולל נתוני כמויות חזויים.</span></div><div class=\"news-source\"><a href=\"https://www.freshplaza.it/article/9904834/stagione-2026-27-al-via-con-una-forte-domanda-europea/\" target=\"_blank\">FreshPlaza IT -- לקריאת הכתבה</a></div></div>"
     },
